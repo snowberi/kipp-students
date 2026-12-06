@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/19"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -18,8 +18,49 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Target map
 
-{{< include ../includes/evidence-template.md >}}
+| Person | Relevance | Authority | Current state |
+|---|---|---|---|
+| Koordinator praktikum / asisten lab | Menghadapi antrean dan bentrok jadwal sesi | Dapat mengatur alur antrean harian | Problem aware |
+| Mahasiswa peserta praktikum | Mengalami keterlambatan mulai dan berpindah slot | Dapat menguji alur antrean baru | Unaware/Netral |
+| Dosen pengampu mata kuliah | Menjaga ketercapaian target modul pertemuan | Dapat menyetujui perubahan teknis sesi | Belum dilibatkan |
+| Pengelola sarana & prasarana | Mengelola ketersediaan perangkat dan ruang | Diperlukan bila ada perubahan fasilitas | Belum dilibatkan |
+
+Saya memilih **koordinator praktikum / asisten lab** sebagai target awal karena mereka melihat langsung hambatan alur di lapangan dan dapat menguji perubahan urutan antrean harian. Saya tidak langsung meminta perubahan aturan formal kepada dosen pengampu sebelum penyebab utamanya divalidasi dengan data yang cukup.
+
+## Attention pitch
+
+> “Dalam empat catatan pengamatan sesi minggu ini, tiga sesi dimulai lebih lambat 10–20 menit karena antrean pengecekan awal dan perpindahan kelompok belum sinkron. Log bantuan singkat juga mencatat lima permintaan pindah jadwal dalam enam hari. Saya belum menyimpulkan bahwa jumlah perangkat kurang atau alur ini pasti menjadi penyebab tunggalnya. Bolehkah kita periksa bersama apakah hambatan utamanya ada pada urutan antrean dan kejelasan giliran?”
+
+Evidence yang dipakai: empat catatan pengamatan sesi teranonymisasi dan rekap singkat permintaan pindah jadwal. Saya menyebutkan ukuran pengamatan secara eksplisit agar tidak menggeneralisasi satu periode sebagai kesimpulan tetap.
+
+## Response dan state assessment
+
+Koordinator praktikum menjawab, “Permintaan pindah memang muncul, tetapi lima kasus itu terjadi saat pekan tugas besar; di minggu biasa biasanya lebih teratur.” Respons ini menunjukkan target mengakui adanya gejala masalah, namun meragukan cakupan atau besaran frekuensinya. State berpindah dari **problem aware** menjadi **attention dengan reservation**, belum masuk ke Interest.
+
+Saya mengadaptasi:
+
+> “Masuk akal kalau pekan tugas besar punya beban berbeda. Bolehkah saya membandingkan catatan dua minggu reguler sebelum menyusun usulan alur baru?”
+
+Koordinator menyetujui akses rekap jumlah sesi dan keterlambatan tanpa mencantumkan identitas mahasiswa. Objective percakapan bergeser dari mencari persetujuan uji coba menjadi menyepakati pengumpulan evidence komparatif yang lebih seimbang.
+
+## Evidence dan refleksi
+
+- Target map versi sebelum dan sesudah percakapan.
+- Catatan observasi percakapan serta ringkasan respons target.
+- Agreement: koordinator membagikan rekap agregat jumlah keterlambatan dan pindah jadwal dua minggu reguler pada hari Jumat; saya tidak mengakses atau mencatat data identitas pribadi mahasiswa.
+- AI digunakan untuk memeriksa pemisahan antara fakta observasi dan kesimpulan sementara dalam pitch. AI tidak dipakai untuk membuat angka fiktif maupun mengklaim hubungan sebab-akibat yang belum teruji.
+- Next practice: menyampaikan relevansi masalah secara ringkas dalam 30 detik sambil mempertahankan batas ukuran sampel dan kehati-hatian klaim kausalitas.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Target dipilih berdasarkan relevance dan authority operasional serta pemetaan empat peran |
+| Objective & State | 4 | State sebelum dan sesudah pitch dinilai serta pembaruan objective terdokumentasi |
+| Repertoire, Language & AI | 4 | Pitch ringkas, ukuran sampel dan batas non-kausalitas dinyatakan, serta AI dibatasi |
+| Response & Adaptation | 3 | Keberatan target menggeser objective ke validasi data; masih perlu latihan merespons keberatan di bawah 30 detik |
+| Agreement, Action & Relationship | 3 | Rekap agregat dua minggu dan batas privasi data disepakati jelas |
+
+**Total: 18/19 — Sangat Kompeten.**
