@@ -18,94 +18,76 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
 
-::: {.callout-note title="Catatan penyusunan"}
-Draf simulasi berbantuan AI. Respons, hasil pengujian, dan agreement perlu dikonfirmasi dengan pengalaman nyata sebelum dinyatakan sebagai evidence pribadi. Skor merupakan target penilaian, bukan hasil assessment terverifikasi.
-:::
+{{< include ../includes/evidence-template.md >}}
 
-## Konteks dan objective
+## Target map dan alasan memilih target
 
-Dalam skenario kerja kelompok praktikum pemrograman C, saya menghadapi kemungkinan perbedaan penanganan kondisi batas antara modul ADT dan fitur pencarian. Saya ingin memastikan anggota kelompok melihat pentingnya pengujian kondisi batas sebelum menggabungkan modul, tanpa langsung menyimpulkan bahwa implementasi seseorang salah.
+**Issue:** Ketidakjelasan penanggung jawab bagian kesimpulan presentasi UAS KIPP.
 
-Objective awal saya adalah memperoleh perhatian anggota yang bertanggung jawab atas integrasi agar bersedia memeriksa kontrak fungsi dan menyusun pengujian bersama. Saya tidak langsung meminta perubahan kode.
+**Kejadian:** Pada 3 Desember 2026, saat menggabungkan slide presentasi UAS KIPP, bagian kesimpulan belum memiliki PIC yang jelas. Dua anggota mengira bagian tersebut sudah dikerjakan anggota lain. Akibatnya, penggabungan slide tertunda sekitar 30 menit karena kelompok harus mengklarifikasi pembagian tugas.
 
-## Target map
+| Target person | Peran | Relevansi terhadap issue | Authority | Current state |
+|---|---|---|---|---|
+| R | Ketua kelompok | Mengoordinasikan pembagian tugas | Dapat mengajak anggota membahas pembagian tanggung jawab | Mengetahui kendala, tetapi menganggapnya masalah kecil; Attention belum terkonfirmasi |
+| A | Penyusun materi | Mengalami kebingungan mengenai PIC kesimpulan | Dapat mengklarifikasi tanggung jawabnya | Attention; menyadari ketidakjelasan PIC |
+| D | Penggabung slide | Mengalami keterlambatan penggabungan slide | Dapat melaporkan progres dan kendala | Attention; menyadari dampak terhadap pengerjaan |
 
-| Person | Relevance | Authority | Current state (hipotesis) |
-|---|---|---|---|
-| Penanggung jawab integrasi | Memastikan konsistensi antarmodul | Dapat mengoordinasikan pengujian | Problem aware |
-| Pengembang ADT | Memahami kontrak dan implementasi fungsi | Dapat memperbaiki modul ADT | Belum dikonfirmasi |
-| Pengembang fitur pencarian | Menggunakan fungsi ADT | Dapat menyesuaikan pemanggilan fungsi | Belum dikonfirmasi |
-| Asisten praktikum | Memahami spesifikasi tugas | Dapat memberi klarifikasi spesifikasi | Belum dilibatkan |
+**Target pilihan:** R, karena memiliki kewenangan koordinasi dan dapat membantu kelompok mengakui relevansi masalah. R dipilih bukan sekadar karena jabatannya, tetapi karena ia mengetahui kejadian tersebut dan dapat memengaruhi cara kelompok memandang masalah.
 
-Saya memilih penanggung jawab integrasi karena memiliki relevance langsung terhadap kompatibilitas modul dan authority untuk mengoordinasikan pemeriksaan bersama. Saya tidak mengasumsikan karakter target berdasarkan perannya; preferensi komunikasi dan kesediaannya perlu diamati melalui respons nyata.
+## Problem/opportunity pitch dan evidence
 
-## Attention pitch
+**Problem:** Pada 3 Desember 2026, bagian kesimpulan presentasi belum memiliki PIC yang jelas. A dan D perlu mengklarifikasi ulang siapa yang mengerjakannya sehingga penggabungan slide tertunda sekitar 30 menit.
 
-> Saat menguji integrasi ADT dan fitur pencarian, kondisi data kosong serta hasil tidak ditemukan perlu diperiksa agar kontrak fungsi konsisten. Saya belum menyimpulkan ada bug. Bisakah kita meninjau spesifikasi dan dua skenario uji ini sebelum menggabungkan modul?
+**Opportunity:** Membangun kesadaran ketua kelompok bahwa ketidakjelasan tanggung jawab dapat menghambat pengerjaan tugas berikutnya.
 
-**Evidence yang direncanakan:** spesifikasi tugas, deklarasi fungsi pada header, dan rancangan dua test case. Pitch tidak mengklaim bahwa pengujian telah dilakukan atau bahwa bug telah ditemukan.
+**Attention pitch:**
 
-| ID | Kondisi uji yang direncanakan | Expected result | Actual result |
-|---|---|---|---|
-| E01 | Pencarian pada ADT kosong | Sesuai kontrak fungsi untuk data kosong | Belum diuji |
-| E02 | Elemen tidak ditemukan pada ADT berisi data | Sesuai kontrak fungsi untuk hasil tidak ditemukan | Belum diuji |
+> Waktu gabungin slide UAS KIPP tanggal 3 Desember, bagian kesimpulan belum jelas siapa yang pegang. A sama D juga sempat nanya ulang di grup, sampai penggabungan slide mundur sekitar 30 menit. Menurutmu masalah pembagian tugas ini perlu kita perhatiin sebelum tugas berikutnya nggak?
 
-## Response dan state assessment
+**Evidence:** Riwayat percakapan grup kelompok pada 3 Desember 2026 (identitas disamarkan) yang memuat pertanyaan A dan D mengenai PIC bagian kesimpulan serta jeda penggabungan slide sekitar 30 menit hingga pembagian tugas selesai diklarifikasi.
 
-**Respons simulasi target:**
+**Pelaksanaan pitch:** 4 Desember 2026, pukul 19.30 WIB, melalui pesan pribadi WhatsApp kepada R.
 
-> Aku paham kondisi batas itu penting, tetapi belum tentu modulnya bermasalah. Kita perlu lihat spesifikasi dulu supaya tidak menambah pekerjaan yang tidak diperlukan.
+## Response, state sesudah pitch, dan adaptation
 
-Dalam simulasi ini, target mengakui relevance issue, tetapi belum menerima adanya masalah implementasi. State berubah dari **Problem aware** (hipotesis awal) menjadi **Attention dengan reservation**. Saya belum menilai target berada pada Interest karena belum ada komitmen untuk menjalankan pengujian.
+**Response awal:**
 
-## Adaptation
+> R: “Iya, tapi menurutku masih biasa aja sih, akhirnya selesai juga.”
 
-> Setuju, kita tidak perlu mengubah kode sebelum ada hasil uji. Bagaimana kalau kita cocokkan kontrak fungsi terlebih dahulu, lalu jalankan dua test case tersebut dan catat hasilnya?
+**State assessment:** Pada respons awal, R mengakui kejadian tertundanya penggabungan slide, tetapi belum mengakui relevansi masalah tersebut untuk tugas berikutnya. Frasa “masih biasa aja” menunjukkan bahwa tahap Attention belum terkonfirmasi.
 
-Objective saya berubah dari mengajak target memprioritaskan pengujian menjadi memperoleh kesepakatan atas prosedur validasi yang terbatas. Saya menggunakan bahasa kolaboratif dan menghindari penilaian terhadap kemampuan pengembang modul.
+**Adaptation:** Mengajak R menilai dampak kejadian apabila terulang pada tenggat yang lebih ketat tanpa langsung menawarkan solusi. Fokus percakapan diarahkan pada konsekuensi terhadap ritme kerja kelompok, bukan pada format pembagian tugas.
 
-**Agreement yang diusulkan:** penanggung jawab integrasi dan saya meninjau spesifikasi, menjalankan dua pengujian, lalu mendokumentasikan expected result dan actual result sebelum memutuskan perlu tidaknya perubahan kode. Persetujuan target belum terverifikasi.
+**Percakapan lanjutan dan hasil:**
 
-## Evidence dan analisis komunikasi
+> Aku: “Iya, akhirnya selesai. Tapi kalau kejadian yang sama terulang pas waktunya lebih mepet, menurutmu itu bisa ganggu pengerjaan kelompok nggak?”
+>
+> R: “Iya juga, kalau waktunya mepet bisa bikin telat. Berarti pembagian tugas yang belum jelas itu memang perlu diperhatiin.”
 
-| Artefak | Status | Fungsi |
-|---|---|---|
-| Target map | Draf tersedia | Menjelaskan relevance dan authority |
-| Attention pitch dan adaptation | Draf simulasi tersedia | Menilai pilihan bahasa dan objective |
-| E01 dan E02 | Rancangan, belum diuji | Memvalidasi dugaan masalah |
-| Catatan respons aktual | Belum tersedia | Mengonfirmasi state target |
-| Agreement aktual | Belum tersedia | Memastikan tindakan dan tanggung jawab |
+Berdasarkan respons lanjutan tersebut, state target bergerak menuju **Attention terkonfirmasi** karena R secara eksplisit mengakui bahwa ketidakjelasan pembagian tugas relevan dan perlu diperhatikan sebelum tugas berikutnya. Tahap ini tetap dibatasi pada Attention dan belum masuk ke Interest karena alternatif solusi belum dibahas.
 
-### Pemisahan data, hipotesis, dan kesimpulan
+**Evidence response:** Log percakapan WhatsApp pribadi dengan R pada 4 Desember 2026 pukul 19.30–19.42 WIB (identitas disamarkan menjadi R) yang memuat pitch awal, respons awal, pertanyaan lanjutan adaptif, serta pengakuan akhir target.
 
-- **Data:** dua rancangan skenario uji dan target map tersedia dalam dokumen ini. Belum terdapat log eksekusi atau catatan percakapan nyata.
-- **Hipotesis:** terdapat kemungkinan ketidaksesuaian penanganan kondisi batas antarmodul.
-- **Kesimpulan terbatas:** dua kondisi tersebut layak diperiksa; belum ada dasar untuk menyatakan bug, penyebab bug, atau keberhasilan komunikasi nyata.
+## Refleksi
 
-### Analisis TAIDA
+**Pembelajaran:** Memilih target perlu mempertimbangkan authority dan current state, bukan hanya kedekatan peran. Evidence konkret dari kejadian nyata membantu menghubungkan issue dengan pengalaman target sehingga diskusi tidak terasa seperti keluhan pribadi.
 
-Fokus minggu ini adalah Attention. Pemilihan target didasarkan pada relevance dan authority, sedangkan objective dibatasi pada pengakuan relevansi issue. Dalam simulasi, reservation dari target menjadi alasan untuk mengubah pendekatan menjadi validasi kontrak fungsi, bukan memaksakan solusi. State aktual hanya dapat ditetapkan setelah memperoleh respons nyata.
+**Evaluasi:** Pitch pertama belum cukup ketika target menganggap keterlambatan 30 menit sebagai hal kecil. Pertanyaan lanjutan mengenai risiko pada tenggat yang lebih ketat berhasil mendorong target menilai relevansinya sendiri tanpa merasa digurui. Pengakuan relevansi masalah juga dijaga agar tidak langsung melompat ke penawaran solusi.
 
-## Refleksi dan penggunaan AI
+**Langkah berikutnya:** Melanjutkan pembahasan alternatif solusi pembagian peran pada Week 07 berdasarkan pengakuan masalah yang sudah disepakati bersama R.
 
-Hal yang ingin saya latih adalah membedakan dugaan teknis dari hasil pengujian serta menyampaikan issue tanpa menyalahkan anggota tim. Saya juga perlu memastikan bahwa perhatian target tidak langsung saya artikan sebagai persetujuan untuk melakukan perubahan kode.
+## Penggunaan AI
 
-Next practice: menyampaikan relevance kondisi batas secara ringkas, mencatat respons aktual, dan menyiapkan evidence yang dapat diuji ulang. Dokumentasi kelompok sebaiknya tidak memuat informasi pribadi yang tidak diperlukan.
-
-AI membantu menyusun draf simulasi, pitch, analisis, dan refleksi ini. Saya perlu memvalidasi isi berdasarkan pengalaman sendiri serta memeriksa struktur, jumlah kata, pemisahan fakta dan hipotesis, dan kesesuaian rubrik sebelum pengumpulan.
+Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa struktur bagian terhadap template, konsistensi register bahasa percakapan, serta pemisahan batas antara tahap Attention dan Interest. Pada draf awal, AI sempat menyarankan kalimat penutup pitch yang terlalu formal dan mengarah ke tawaran solusi; bagian tersebut diubah menjadi pertanyaan terbuka dengan register chat sehari-hari agar sesuai dengan konteks obrolan teman sekelompok.
 
 ## Self-assessment
 
-| Dimensi | Target skor | Justifikasi target |
+| Dimensi | Skor | Alasan berdasarkan evidence |
 |---|---:|---|
-| Person & Character | 4 | Target dipilih berdasarkan relevance dan authority; karakter tidak diasumsikan |
-| Objective & State | 4 | Objective dan perubahan state dibedakan secara eksplisit |
-| Repertoire, Language & AI | 3 | Pitch ringkas dan terbatas pada evidence; masih perlu praktik nyata |
-| Response & Adaptation | 4 | Adaptation menanggapi reservation dalam simulasi |
-| Agreement, Action & Relationship | 3 | Tindakan konkret diusulkan tetapi belum disepakati secara nyata |
+| Person & Character | 4 | R dipilih berdasarkan relevansi kejadian 3 Desember, kewenangan koordinasi sebagai ketua kelompok, serta pemetaan state awal dibandingkan A dan D. |
+| Objective & State | 4 | Pergeseran state dari menganggap masalah kecil (“masih biasa aja”) menuju pengakuan eksplisit (“memang perlu diperhatiin”) terdokumentasi jelas dan dibatasi pada tahap Attention. |
+| Repertoire, Language & AI | 4 | Pitch disampaikan dengan register chat natural ke teman sekelompok, merujuk evidence penundaan 30 menit tanpa klaim berlebihan, dan peran AI di tahap akhir tercatat spesifik. |
+| Response & Adaptation | 3 | Pertanyaan lanjutan berhasil menanggapi alasan “akhirnya selesai juga” tanpa bantahan dan memicu pengakuan dampak risiko pada tenggat ketat. |
+| Agreement, Action & Relationship | 3 | Percakapan ditutup dengan kesepahaman bersama bahwa kejelasan PIC perlu diperhatikan sebelum tugas berikutnya sambil menjaga relasi kerja kelompok tetap terbuka. |
 
-**Target total: 18/20 — Lanjut.**
-
-Skor ini perlu dinilai ulang berdasarkan evidence aktual dan rubrik resmi.
-
-{{< include ../includes/evidence-template.md >}}
+**Total: 18/20 — Lanjut.**
