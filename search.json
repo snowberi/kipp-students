@@ -1509,95 +1509,7 @@
     "href": "portfolio/week-06.html#evidence-wajib",
     "title": "Target–Attention Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nTarget map dan alasan memilih satu target.\nProblem/opportunity pitch serta evidence.\nResponse, state sesudah pitch, dan adaptation.\n\n\n\n\n\n\n\nCatatanCatatan penyusunan\n\n\n\nDraf simulasi berbantuan AI. Respons, hasil pengujian, dan agreement perlu dikonfirmasi dengan pengalaman nyata sebelum dinyatakan sebagai evidence pribadi. Skor merupakan target penilaian, bukan hasil assessment terverifikasi.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#konteks-dan-objective",
-    "href": "portfolio/week-06.html#konteks-dan-objective",
-    "title": "Target–Attention Challenge",
-    "section": "Konteks dan objective",
-    "text": "Konteks dan objective\nDalam skenario kerja kelompok praktikum pemrograman C, saya menghadapi kemungkinan perbedaan penanganan kondisi batas antara modul ADT dan fitur pencarian. Saya ingin memastikan anggota kelompok melihat pentingnya pengujian kondisi batas sebelum menggabungkan modul, tanpa langsung menyimpulkan bahwa implementasi seseorang salah.\nObjective awal saya adalah memperoleh perhatian anggota yang bertanggung jawab atas integrasi agar bersedia memeriksa kontrak fungsi dan menyusun pengujian bersama. Saya tidak langsung meminta perubahan kode.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#target-map",
-    "href": "portfolio/week-06.html#target-map",
-    "title": "Target–Attention Challenge",
-    "section": "Target map",
-    "text": "Target map\n\n\n\n\n\n\n\n\n\nPerson\nRelevance\nAuthority\nCurrent state (hipotesis)\n\n\n\n\nPenanggung jawab integrasi\nMemastikan konsistensi antarmodul\nDapat mengoordinasikan pengujian\nProblem aware\n\n\nPengembang ADT\nMemahami kontrak dan implementasi fungsi\nDapat memperbaiki modul ADT\nBelum dikonfirmasi\n\n\nPengembang fitur pencarian\nMenggunakan fungsi ADT\nDapat menyesuaikan pemanggilan fungsi\nBelum dikonfirmasi\n\n\nAsisten praktikum\nMemahami spesifikasi tugas\nDapat memberi klarifikasi spesifikasi\nBelum dilibatkan\n\n\n\nSaya memilih penanggung jawab integrasi karena memiliki relevance langsung terhadap kompatibilitas modul dan authority untuk mengoordinasikan pemeriksaan bersama. Saya tidak mengasumsikan karakter target berdasarkan perannya; preferensi komunikasi dan kesediaannya perlu diamati melalui respons nyata.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#attention-pitch",
-    "href": "portfolio/week-06.html#attention-pitch",
-    "title": "Target–Attention Challenge",
-    "section": "Attention pitch",
-    "text": "Attention pitch\n\nSaat menguji integrasi ADT dan fitur pencarian, kondisi data kosong serta hasil tidak ditemukan perlu diperiksa agar kontrak fungsi konsisten. Saya belum menyimpulkan ada bug. Bisakah kita meninjau spesifikasi dan dua skenario uji ini sebelum menggabungkan modul?\n\nEvidence yang direncanakan: spesifikasi tugas, deklarasi fungsi pada header, dan rancangan dua test case. Pitch tidak mengklaim bahwa pengujian telah dilakukan atau bahwa bug telah ditemukan.\n\n\n\n\n\n\n\n\n\nID\nKondisi uji yang direncanakan\nExpected result\nActual result\n\n\n\n\nE01\nPencarian pada ADT kosong\nSesuai kontrak fungsi untuk data kosong\nBelum diuji\n\n\nE02\nElemen tidak ditemukan pada ADT berisi data\nSesuai kontrak fungsi untuk hasil tidak ditemukan\nBelum diuji",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#response-dan-state-assessment",
-    "href": "portfolio/week-06.html#response-dan-state-assessment",
-    "title": "Target–Attention Challenge",
-    "section": "Response dan state assessment",
-    "text": "Response dan state assessment\nRespons simulasi target:\n\nAku paham kondisi batas itu penting, tetapi belum tentu modulnya bermasalah. Kita perlu lihat spesifikasi dulu supaya tidak menambah pekerjaan yang tidak diperlukan.\n\nDalam simulasi ini, target mengakui relevance issue, tetapi belum menerima adanya masalah implementasi. State berubah dari Problem aware (hipotesis awal) menjadi Attention dengan reservation. Saya belum menilai target berada pada Interest karena belum ada komitmen untuk menjalankan pengujian.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#adaptation",
-    "href": "portfolio/week-06.html#adaptation",
-    "title": "Target–Attention Challenge",
-    "section": "Adaptation",
-    "text": "Adaptation\n\nSetuju, kita tidak perlu mengubah kode sebelum ada hasil uji. Bagaimana kalau kita cocokkan kontrak fungsi terlebih dahulu, lalu jalankan dua test case tersebut dan catat hasilnya?\n\nObjective saya berubah dari mengajak target memprioritaskan pengujian menjadi memperoleh kesepakatan atas prosedur validasi yang terbatas. Saya menggunakan bahasa kolaboratif dan menghindari penilaian terhadap kemampuan pengembang modul.\nAgreement yang diusulkan: penanggung jawab integrasi dan saya meninjau spesifikasi, menjalankan dua pengujian, lalu mendokumentasikan expected result dan actual result sebelum memutuskan perlu tidaknya perubahan kode. Persetujuan target belum terverifikasi.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#evidence-dan-analisis-komunikasi",
-    "href": "portfolio/week-06.html#evidence-dan-analisis-komunikasi",
-    "title": "Target–Attention Challenge",
-    "section": "Evidence dan analisis komunikasi",
-    "text": "Evidence dan analisis komunikasi\n\n\n\n\n\n\n\n\nArtefak\nStatus\nFungsi\n\n\n\n\nTarget map\nDraf tersedia\nMenjelaskan relevance dan authority\n\n\nAttention pitch dan adaptation\nDraf simulasi tersedia\nMenilai pilihan bahasa dan objective\n\n\nE01 dan E02\nRancangan, belum diuji\nMemvalidasi dugaan masalah\n\n\nCatatan respons aktual\nBelum tersedia\nMengonfirmasi state target\n\n\nAgreement aktual\nBelum tersedia\nMemastikan tindakan dan tanggung jawab\n\n\n\n\nPemisahan data, hipotesis, dan kesimpulan\n\nData: dua rancangan skenario uji dan target map tersedia dalam dokumen ini. Belum terdapat log eksekusi atau catatan percakapan nyata.\nHipotesis: terdapat kemungkinan ketidaksesuaian penanganan kondisi batas antarmodul.\nKesimpulan terbatas: dua kondisi tersebut layak diperiksa; belum ada dasar untuk menyatakan bug, penyebab bug, atau keberhasilan komunikasi nyata.\n\n\n\nAnalisis TAIDA\nFokus minggu ini adalah Attention. Pemilihan target didasarkan pada relevance dan authority, sedangkan objective dibatasi pada pengakuan relevansi issue. Dalam simulasi, reservation dari target menjadi alasan untuk mengubah pendekatan menjadi validasi kontrak fungsi, bukan memaksakan solusi. State aktual hanya dapat ditetapkan setelah memperoleh respons nyata.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#refleksi-dan-penggunaan-ai",
-    "href": "portfolio/week-06.html#refleksi-dan-penggunaan-ai",
-    "title": "Target–Attention Challenge",
-    "section": "Refleksi dan penggunaan AI",
-    "text": "Refleksi dan penggunaan AI\nHal yang ingin saya latih adalah membedakan dugaan teknis dari hasil pengujian serta menyampaikan issue tanpa menyalahkan anggota tim. Saya juga perlu memastikan bahwa perhatian target tidak langsung saya artikan sebagai persetujuan untuk melakukan perubahan kode.\nNext practice: menyampaikan relevance kondisi batas secara ringkas, mencatat respons aktual, dan menyiapkan evidence yang dapat diuji ulang. Dokumentasi kelompok sebaiknya tidak memuat informasi pribadi yang tidak diperlukan.\nAI membantu menyusun draf simulasi, pitch, analisis, dan refleksi ini. Saya perlu memvalidasi isi berdasarkan pengalaman sendiri serta memeriksa struktur, jumlah kata, pemisahan fakta dan hipotesis, dan kesesuaian rubrik sebelum pengumpulan.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#self-assessment",
-    "href": "portfolio/week-06.html#self-assessment",
-    "title": "Target–Attention Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nTarget skor\nJustifikasi target\n\n\n\n\nPerson & Character\n4\nTarget dipilih berdasarkan relevance dan authority; karakter tidak diasumsikan\n\n\nObjective & State\n4\nObjective dan perubahan state dibedakan secara eksplisit\n\n\nRepertoire, Language & AI\n3\nPitch ringkas dan terbatas pada evidence; masih perlu praktik nyata\n\n\nResponse & Adaptation\n4\nAdaptation menanggapi reservation dalam simulasi\n\n\nAgreement, Action & Relationship\n3\nTindakan konkret diusulkan tetapi belum disepakati secara nyata\n\n\n\nTarget total: 18/20 — Lanjut.\nSkor ini perlu dinilai ulang berdasarkan evidence aktual dan rubrik resmi.",
+    "text": "Evidence wajib\n\nTarget map dan alasan memilih satu target.\nProblem/opportunity pitch serta evidence.\nResponse, state sesudah pitch, dan adaptation.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1659,11 +1571,77 @@
     ]
   },
   {
+    "objectID": "portfolio/week-06.html#self-assessment",
+    "href": "portfolio/week-06.html#self-assessment",
+    "title": "Target–Attention Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#target-map-dan-alasan-memilih-target",
+    "href": "portfolio/week-06.html#target-map-dan-alasan-memilih-target",
+    "title": "Target–Attention Challenge",
+    "section": "Target map dan alasan memilih target",
+    "text": "Target map dan alasan memilih target\nIssue: Ketidakjelasan penanggung jawab bagian kesimpulan presentasi UAS KIPP.\nKejadian: Pada 3 Desember 2026, saat menggabungkan slide presentasi UAS KIPP, bagian kesimpulan belum memiliki PIC yang jelas. Dua anggota mengira bagian tersebut sudah dikerjakan anggota lain. Akibatnya, penggabungan slide tertunda sekitar 30 menit karena kelompok harus mengklarifikasi pembagian tugas.\n\n\n\n\n\n\n\n\n\n\nTarget person\nPeran\nRelevansi terhadap issue\nAuthority\nCurrent state\n\n\n\n\nR\nKetua kelompok\nMengoordinasikan pembagian tugas\nDapat mengajak anggota membahas pembagian tanggung jawab\nMengetahui kendala, tetapi menganggapnya masalah kecil; Attention belum terkonfirmasi\n\n\nA\nPenyusun materi\nMengalami kebingungan mengenai PIC kesimpulan\nDapat mengklarifikasi tanggung jawabnya\nAttention; menyadari ketidakjelasan PIC\n\n\nD\nPenggabung slide\nMengalami keterlambatan penggabungan slide\nDapat melaporkan progres dan kendala\nAttention; menyadari dampak terhadap pengerjaan\n\n\n\nTarget pilihan: R, karena memiliki kewenangan koordinasi dan dapat membantu kelompok mengakui relevansi masalah. R dipilih bukan sekadar karena jabatannya, tetapi karena ia mengetahui kejadian tersebut dan dapat memengaruhi cara kelompok memandang masalah.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#problemopportunity-pitch-dan-evidence",
+    "href": "portfolio/week-06.html#problemopportunity-pitch-dan-evidence",
+    "title": "Target–Attention Challenge",
+    "section": "Problem/opportunity pitch dan evidence",
+    "text": "Problem/opportunity pitch dan evidence\nProblem: Pada 3 Desember 2026, bagian kesimpulan presentasi belum memiliki PIC yang jelas. A dan D perlu mengklarifikasi ulang siapa yang mengerjakannya sehingga penggabungan slide tertunda sekitar 30 menit.\nOpportunity: Membangun kesadaran ketua kelompok bahwa ketidakjelasan tanggung jawab dapat menghambat pengerjaan tugas berikutnya.\nAttention pitch:\n\nWaktu gabungin slide UAS KIPP tanggal 3 Desember, bagian kesimpulan belum jelas siapa yang pegang. A sama D juga sempat nanya ulang di grup, sampai penggabungan slide mundur sekitar 30 menit. Menurutmu masalah pembagian tugas ini perlu kita perhatiin sebelum tugas berikutnya nggak?\n\nEvidence: Riwayat percakapan grup kelompok pada 3 Desember 2026 (identitas disamarkan) yang memuat pertanyaan A dan D mengenai PIC bagian kesimpulan serta jeda penggabungan slide sekitar 30 menit hingga pembagian tugas selesai diklarifikasi.\nPelaksanaan pitch: 4 Desember 2026, pukul 19.30 WIB, melalui pesan pribadi WhatsApp kepada R.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#response-state-sesudah-pitch-dan-adaptation",
+    "href": "portfolio/week-06.html#response-state-sesudah-pitch-dan-adaptation",
+    "title": "Target–Attention Challenge",
+    "section": "Response, state sesudah pitch, dan adaptation",
+    "text": "Response, state sesudah pitch, dan adaptation\nResponse awal:\n\nR: “Iya, tapi menurutku masih biasa aja sih, akhirnya selesai juga.”\n\nState assessment: Pada respons awal, R mengakui kejadian tertundanya penggabungan slide, tetapi belum mengakui relevansi masalah tersebut untuk tugas berikutnya. Frasa “masih biasa aja” menunjukkan bahwa tahap Attention belum terkonfirmasi.\nAdaptation: Mengajak R menilai dampak kejadian apabila terulang pada tenggat yang lebih ketat tanpa langsung menawarkan solusi. Fokus percakapan diarahkan pada konsekuensi terhadap ritme kerja kelompok, bukan pada format pembagian tugas.\nPercakapan lanjutan dan hasil:\n\nAku: “Iya, akhirnya selesai. Tapi kalau kejadian yang sama terulang pas waktunya lebih mepet, menurutmu itu bisa ganggu pengerjaan kelompok nggak?”\nR: “Iya juga, kalau waktunya mepet bisa bikin telat. Berarti pembagian tugas yang belum jelas itu memang perlu diperhatiin.”\n\nBerdasarkan respons lanjutan tersebut, state target bergerak menuju Attention terkonfirmasi karena R secara eksplisit mengakui bahwa ketidakjelasan pembagian tugas relevan dan perlu diperhatikan sebelum tugas berikutnya. Tahap ini tetap dibatasi pada Attention dan belum masuk ke Interest karena alternatif solusi belum dibahas.\nEvidence response: Log percakapan WhatsApp pribadi dengan R pada 4 Desember 2026 pukul 19.30–19.42 WIB (identitas disamarkan menjadi R) yang memuat pitch awal, respons awal, pertanyaan lanjutan adaptif, serta pengakuan akhir target.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#refleksi",
+    "href": "portfolio/week-06.html#refleksi",
+    "title": "Target–Attention Challenge",
+    "section": "Refleksi",
+    "text": "Refleksi\nPembelajaran: Memilih target perlu mempertimbangkan authority dan current state, bukan hanya kedekatan peran. Evidence konkret dari kejadian nyata membantu menghubungkan issue dengan pengalaman target sehingga diskusi tidak terasa seperti keluhan pribadi.\nEvaluasi: Pitch pertama belum cukup ketika target menganggap keterlambatan 30 menit sebagai hal kecil. Pertanyaan lanjutan mengenai risiko pada tenggat yang lebih ketat berhasil mendorong target menilai relevansinya sendiri tanpa merasa digurui. Pengakuan relevansi masalah juga dijaga agar tidak langsung melompat ke penawaran solusi.\nLangkah berikutnya: Melanjutkan pembahasan alternatif solusi pembagian peran pada Week 07 berdasarkan pengakuan masalah yang sudah disepakati bersama R.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#penggunaan-ai-1",
+    "href": "portfolio/week-06.html#penggunaan-ai-1",
+    "title": "Target–Attention Challenge",
+    "section": "Penggunaan AI",
+    "text": "Penggunaan AI\nPortofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa struktur bagian terhadap template, konsistensi register bahasa percakapan, serta pemisahan batas antara tahap Attention dan Interest. Pada draf awal, AI sempat menyarankan kalimat penutup pitch yang terlalu formal dan mengarah ke tawaran solusi; bagian tersebut diubah menjadi pertanyaan terbuka dengan register chat sehari-hari agar sesuai dengan konteks obrolan teman sekelompok.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
     "objectID": "portfolio/week-06.html#self-assessment-1",
     "href": "portfolio/week-06.html#self-assessment-1",
     "title": "Target–Attention Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan berdasarkan evidence\n\n\n\n\nPerson & Character\n4\nR dipilih berdasarkan relevansi kejadian 3 Desember, kewenangan koordinasi sebagai ketua kelompok, serta pemetaan state awal dibandingkan A dan D.\n\n\nObjective & State\n4\nPergeseran state dari menganggap masalah kecil (“masih biasa aja”) menuju pengakuan eksplisit (“memang perlu diperhatiin”) terdokumentasi jelas dan dibatasi pada tahap Attention.\n\n\nRepertoire, Language & AI\n4\nPitch disampaikan dengan register chat natural ke teman sekelompok, merujuk evidence penundaan 30 menit tanpa klaim berlebihan, dan peran AI di tahap akhir tercatat spesifik.\n\n\nResponse & Adaptation\n3\nPertanyaan lanjutan berhasil menanggapi alasan “akhirnya selesai juga” tanpa bantahan dan memicu pengakuan dampak risiko pada tenggat ketat.\n\n\nAgreement, Action & Relationship\n3\nPercakapan ditutup dengan kesepahaman bersama bahwa kejelasan PIC perlu diperhatikan sebelum tugas berikutnya sambil menjaga relasi kerja kelompok tetap terbuka.\n\n\n\nTotal: 18/20 — Lanjut.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
