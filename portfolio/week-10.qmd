@@ -1,12 +1,12 @@
 ---
-title: "Action & Agreement Challenge"
+
+## title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
----
 
 ## Kompetensi target
 
@@ -14,12 +14,82 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 
 ## Evidence wajib
 
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+* Barrier dan authority map.
+* Options dan trade-off yang dibahas.
+* Agreement dengan owner/deadline serta bukti action atau review.
 
 {{< include ../includes/evidence-template.md >}}
+
+## Desire–action gap
+
+Targetku tetap R, ketua kelompok UAS KIPP. Pada Week 09, desired state yang dirumuskan bersama R adalah pembagian PIC yang jelas dan progres yang dapat dipantau tanpa ketua harus menanyakan satu per satu. Pada Week 10, ketertarikan dan desired state tersebut dibawa ke tahap komitmen uji coba yang konkret pada tugas kelompok berikutnya.
+
+Kendala utamanya bukan penolakan terhadap ide, melainkan celah antara keinginan dan pelaksanaan nyata: kesepakatan alur update belum dikunci bersama, setiap PIC perlu mengonfirmasi kesiapan bagiannya, serta tabel dan hak aksesnya perlu disiapkan agar langsung dipakai saat tugas berjalan.
+
+| Barrier | Person dengan authority | Peran dalam keputusan & pelaksanaan |
+| --- | --- | --- |
+| Persetujuan scope dan aturan uji coba | R (ketua kelompok) | Menyetujui uji coba satu siklus tugas dan aturan pembaruan status |
+| Pembaruan progres bagian materi | A (PIC materi) | Memperbarui status bagian materi saat berpindah tahap |
+| Pembaruan progres penggabungan slide | D (PIC penggabungan) | Memperbarui status bagian penggabungan slide saat berpindah tahap |
+| Penyiapan tabel dan pengaturan akses | Aku | Menyiapkan tabel tiga kolom, memeriksa akses anggota, dan membagikan tautan |
+
+Persetujuan R sebagai ketua membantu mengoordinasikan alur, tetapi setiap PIC tetap memegang tanggung jawab untuk memperbarui progres bagiannya sendiri.
+
+## Options dan trade-off
+
+1. **Uji coba tabel tiga kolom pada satu tugas:** informasi PIC dan status mudah dipantau sekilas, tetapi anggota perlu memperbarui status ketika terjadi perubahan.
+2. **Pesan pembagian tugas yang disematkan di WhatsApp:** tidak perlu membuka lembar kerja terpisah, tetapi riwayat perubahan status mudah tenggelam di percakapan.
+3. **Tetap menggunakan chat seperti biasa:** tidak mengubah kebiasaan lama, tetapi ketua masih harus menanyakan ulang PIC dan progres secara terpisah.
+
+Bersama R, dipilih **opsi pertama (uji coba tabel tiga kolom pada satu tugas)** karena paling sesuai dengan kebutuhan pemantauan terpusat sekaligus menjaga beban kerja tetap ringan.
+
+**Action pitch:**
+
+> Kalau tujuan kita supaya PIC jelas dan kamu nggak perlu nanya progres satu-satu, gimana kalau kita coba tabel tiga kolom untuk satu tugas berikutnya? Aku yang siapin tabelnya, masing-masing PIC cukup update kalau ada perubahan. Kalau ternyata malah bikin ribet, kita bisa balik pakai chat. Menurutmu ada kendala sebelum kita mulai? Kalau cocok, kapan kita mulai dan kapan kita cek hasilnya?
+
+## Agreement eksplisit
+
+Berdasarkan diskusi bersama R, A, dan D pada 7 Desember 2026, kesepakatan uji coba ditetapkan sebagai berikut:
+
+> **Scope:** satu siklus tugas kelompok UAS KIPP berikutnya menggunakan tabel tiga kolom (`Bagian`, `PIC`, dan `Status`).
+> **Owner:** aku menyiapkan dan membagikan tabel; R mengoordinasikan pembagian; A, R, dan D memperbarui status bagian masing-masing.
+> **Deadline:** tabel dan akses siap pada 8 Desember 2026 pukul 18.00 WIB; konfirmasi PIC pada 8 Desember 2026 pukul 20.00 WIB; pemeriksaan progres pada H-1 sebelum pengumpulan.
+> **Evidence:** tabel bersama terisi sesuai progres aktual, konfirmasi akses dan PIC dari anggota, serta catatan evaluasi singkat.
+> **Stop rule:** uji coba dihentikan dan kembali ke satu pesan WhatsApp yang disematkan apabila akses bermasalah dan tidak terselesaikan atau tabel menambah beban koordinasi.
+> **Review:** H-1 setelah pemeriksaan progres bersama R dan anggota untuk menilai kepraktisan alur sebelum tugas berikutnya.
+
+## Action evidence dan adaptation
+
+Artefak tabel tiga kolom telah disiapkan dan diperiksa aksesnya sebelum dibagikan ke kelompok:
+
+| Bagian tugas | PIC | Status |
+| --- | --- | --- |
+| Materi utama | A | Belum dimulai |
+| Kesimpulan | R | Belum dimulai |
+| Penggabungan slide | D | Belum dimulai |
+
+**Response dan state assessment:** dalam percakapan pada 7 Desember 2026, R menyetujui uji coba satu siklus tugas dengan syarat alur update tidak menambah pekerjaan ketua, sementara A dan D mengonfirmasi dapat membuka tabel serta memperbarui status bagian masing-masing. Hal ini menunjukkan pergeseran dari desire menuju **Action** yang terukur melalui penyiapan artefak, konfirmasi PIC, dan jadwal pemeriksaan.
+
+**Adaptation:** apabila R merasa harus terus mengingatkan anggota untuk memperbarui status, setiap PIC cukup memperbarui status saat berpindah tahap (`Belum dimulai` → `Proses` → `Selesai`) dengan satu pemeriksaan bersama pada H-1. Jika ada anggota yang terkendala akses tabel, pembagian tugas langsung dipindahkan ke satu pesan WhatsApp yang disematkan.
+
+**Evidence action/review:** tautan dan tampilan tabel bersama yang sudah dikonfigurasi, log konfirmasi PIC dan akses dari R, A, dan D pada 7 Desember 2026, serta catatan review progres pada H-1.
+
+## Refleksi
+
+Menutup desire–action gap membutuhkan kesepakatan operasional yang jelas, bukan sekadar niat baik bahwa koordinasi ingin dibuat lebih rapi. Menetapkan pemilik pembaruan status per bagian, tenggat yang terukur, serta batas penghentian membantu menjaga agar kesepakatan tetap realistis dijalankan oleh seluruh anggota. Pada langkah berikutnya, aku akan memantau pelaksanaan sesuai jadwal kesepakatan dan mengevaluasi hasilnya bersama R pada H-1.
+
+## Penggunaan AI
+
+Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan elemen agreement, kejelasan pemetaan barrier dan trade-off, serta konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan rumusan stop rule yang terlalu kaku dengan kewajiban pelaporan harian; bagian tersebut disesuaikan menjadi aturan pembaruan saat perubahan tahap dan evaluasi pada H-1 yang lebih sesuai dengan ritme kerja kelompok.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan berdasarkan evidence |
+| --- | --- | --- |
+| Person & Character | 4 | Authority dan tanggung jawab R, A, D, serta pembuat tabel dibedakan jelas sesuai alur koordinasi kelompok. |
+| Objective & State | 3 | Desire–action gap serta pergeseran menuju komitmen uji coba terukur terdokumentasi pada kesepakatan 7 Desember 2026. |
+| Repertoire, Language & AI | 4 | Tiga opsi, trade-off, action pitch, dan penyesuaian terhadap saran awal AI dirumuskan jelas dengan bahasa yang konsisten. |
+| Response & Adaptation | 3 | Alternatif pembaruan saat perubahan tahap dan fallback ke pesan tersemat disiapkan sesuai kebutuhan koordinasi. |
+| Agreement, Action & Relationship | 3 | Scope, owner, deadline, evidence, stop rule, dan review dirumuskan jelas sambil menjaga relasi kerja kelompok tetap terbuka. |
+
+**Total: 17/20 — Lanjut.**
