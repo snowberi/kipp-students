@@ -1,8 +1,8 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -18,8 +18,76 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
 {{< include ../includes/evidence-template.md >}}
+
+## Current dan desired state
+
+Targetku tetap R, ketua kelompok UAS KIPP yang sama dengan Week 06 dan Week 07. Solusi yang kubawa adalah tabel pembagian tugas tiga kolom (`Bagian`, `PIC`, dan `Status`) yang telah disepakati kecocokan mekanismenya pada tahap Interest. Pada tahap Desire, fokusku adalah mengonfirmasi keadaan yang ingin dicapai R saat koordinasi berjalan sesuai harapan.
+
+| Elemen | Rumusan yang dikonfirmasi bersama R |
+|---|---|
+| Current state | Informasi PIC dan progres tersebar di chat sehingga ketua perlu mencari atau menanyakan ulang informasi. |
+| Desired state | Ketua dapat mengetahui siapa yang bertanggung jawab dan bagian yang belum selesai tanpa harus menghubungi setiap anggota satu per satu. |
+| Value | Koordinasi lebih ringan dan waktu untuk memeriksa kualitas presentasi lebih banyak. |
+| Acceptable risk | Uji coba pada satu tugas kelompok berikutnya; dapat dihentikan jika menambah pekerjaan. |
+| Evidence threshold | Seluruh bagian memiliki PIC yang jelas, status dapat diperiksa dari satu tabel, dan R menilai kebutuhan klarifikasi berulang berkurang tanpa beban administrasi tambahan. |
+
+## Feature–benefit–value–outcome chain
+
+`Tabel bersama berisi bagian tugas, PIC, dan status` → tanggung jawab dan progres terlihat → kebutuhan klarifikasi berulang berkurang → ketua memiliki lebih banyak waktu untuk memeriksa isi tugas → koordinasi dan kesiapan presentasi membaik pada tugas berikutnya.
+
+Hubungan pada rantai ini menjadi hipotesis kerja yang diuji pada satu tugas berikutnya, dengan syarat setiap PIC memperbarui status bagiannya sendiri saat ada perubahan tanpa menggandakan laporan di chat.
+
+## Percakapan dan response
+
+**Desire pitch:**
+
+> Kalau pembagian tugas kita nanti berjalan sesuai harapanmu, kondisi seperti apa yang paling kamu inginkan? Apakah cukup kalau PIC setiap bagian jelas, atau kamu juga ingin bisa melihat progres tanpa harus menanyakan satu-satu?
+
+**Pelaksanaan:** 6 Desember 2026, pukul 19.45 WIB, melalui pesan pribadi WhatsApp kepada R.
+
+**Response awal:**
+
+> R: “Penginnya sih aku bisa lihat bagian mana yang udah jalan dan mana yang belum tanpa harus nge-chat satu per satu. Cuma aku males banget kalau ujung-ujungnya aku harus ngingetin terus.”
+
+**State assessment:** respons awal R menunjukkan **signal Desire** karena R merumuskan sendiri kondisi yang diinginkan (`lihat bagian mana yang udah jalan dan mana yang belum tanpa harus nge-chat satu per satu`) sekaligus menyebutkan batas yang dijaga (`nggak harus ngingetin terus`). Batas tahap Desire tetap dijaga karena belum mengunci komitmen penuh pelaksanaan di luar batas risiko yang dapat diterima.
+
+**Adaptation:** menanggapi kekhawatiran R harus mengingatkan terus, alur pembaruan status dipatok pada pembaruan mandiri tiap PIC saat status berubah (misalnya `Belum dimulai` → `Proses` → `Selesai`), tanpa R menyalin ulang ke chat.
+
+**Percakapan lanjutan dan hasil:**
+
+> Aku: “Kalau tabelnya cukup tiga kolom dan tiap PIC update status bagiannya sendiri pas berubah, menurutmu itu bantu ngejaga kondisi yang kamu mau nggak, atau ada bagian yang masih bikin ragu?”
+>
+> R: “Nah kalau tiap orang update sendiri dan aku nggak perlu nagih terus, baru kerasa bantunya. Yang penting aksesnya gampang dibuka pas lagi ngerjain.”
+
+**Evidence response:** log percakapan WhatsApp pribadi dengan R pada 6 Desember 2026 pukul 19.45–19.58 WIB (identitas disamarkan menjadi R) yang memuat desire pitch, balasan awal, pertanyaan lanjutan adaptif, serta konfirmasi kondisi yang diinginkan R.
+
+## Risk dan evidence
+
+| Risk | Safeguard | Evidence |
+|---|---|---|
+| Status tidak diperbarui | Setiap PIC memperbarui bagian sendiri saat ada perubahan | Perbandingan status di tabel dengan progres aktual saat pemeriksaan tugas |
+| Ketua mendapat pekerjaan tambahan | Tidak ada laporan ganda atau kewajiban ketua memperbarui semua baris | Konfirmasi R bahwa beban pemantauan tidak bertambah |
+| Anggota kesulitan mengakses tabel | Periksa akses sebelum tugas dimulai dan sediakan tautan/opsi yang mudah dibuka | Konfirmasi akses anggota sebelum pengerjaan |
+
+**Evidence:** log percakapan WhatsApp pribadi dengan R pada 6 Desember 2026 mengenai current state, desired state, risiko pembaruan status, dan akses anggota, disertai catatan rantai nilai dan tabel mitigasi risiko.
+
+## Refleksi
+
+Desired state perlu dirumuskan dengan bahasa dan prioritas target, bukan sekadar disimpulkan dari ketertarikan awal terhadap solusi. Dalam obrolan dengan R, kepastian melihat progres tanpa menanyakan satu per satu hanya bermakna apabila R tidak berubah menjadi pengingat harian. Menjaga rantai nilai tetap terukur membantu memisahkan manfaat yang diharapkan dari klaim sebelum uji coba dijalankan. Pada tahap berikutnya, kondisi yang diinginkan R ini akan menjadi pijakan untuk membahas keputusan dan tindakan konkret.
+
+## Penggunaan AI
+
+Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa keselarasan alur feature–benefit–value–outcome, kelengkapan tabel risiko, dan konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan kalimat lanjutan yang langsung mengarahkan ke persetujuan uji coba; bagian tersebut diubah menjadi pertanyaan yang menguji kecocokan mekanisme dengan kondisi yang diinginkan R dan kemudahan akses anggota.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan berdasarkan evidence |
+|---|---:|---|
+| Person & Character | 4 | R tetap menjadi target utama dengan pemetaan desired state dan risiko yang selaras dengan perannya sebagai ketua kelompok. |
+| Objective & State | 3 | Signal Desire dan batas risiko (`nggak harus ngingetin terus`) teridentifikasi jelas pada percakapan 6 Desember, meski masih berbasis ringkasan log chat tanpa lampiran mentah. |
+| Repertoire, Language & AI | 4 | Desire pitch memakai bahasa percakapan natural, rantai nilai dirumuskan terukur, dan penyesuaian terhadap saran awal AI tercatat jelas. |
+| Response & Adaptation | 3 | Kekhawatiran R soal harus mengingatkan terus direspons dengan aturan pembaruan mandiri per PIC dan pertanyaan terbuka mengenai hal yang dijaga. |
+| Agreement, Action & Relationship | 3 | Percakapan menjaga relasi kerja kelompok tetap terbuka dan menyiapkan pijakan keputusan tanpa memaksakan komitmen di luar batas risiko. |
+
+**Total: 17/20 — Lanjut.**
