@@ -1,8 +1,8 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -18,8 +18,81 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
 {{< include ../includes/evidence-template.md >}}
+
+## Attention evidence dan solution hypothesis
+
+Pada Week 06, R (ketua kelompok) telah mengakui bahwa ketidakjelasan penanggung jawab bagian kesimpulan presentasi UAS KIPP pada 3 Desember 2026 perlu diperhatikan sebelum tugas berikutnya karena dapat menghambat pengerjaan saat tenggat semakin dekat. Targetku tetap R agar mekanisme koordinasi yang diusulkan selaras dengan peran koordinasi ketua kelompok.
+
+**Solution hypothesis:** satu tabel pembagian tugas bersama yang ringkas dapat memperjelas PIC, deadline, dan status pengerjaan tanpa menambah beban administratif berlebih.
+
+| Problem | Mechanism | Expected benefit | Value bagi target |
+|---|---|---|---|
+| PIC kesimpulan tidak jelas | Satu PIC untuk setiap bagian pada tabel bersama | Tanggung jawab lebih mudah diketahui | R tidak perlu mengklarifikasi pembagian tugas berulang kali |
+| Progres tersebar di chat | Kolom status dan deadline | Bagian yang belum selesai dapat diketahui lebih awal | R lebih mudah memantau kesiapan presentasi |
+
+## Pitch dan demonstration
+
+> Kemarin kita sempat bahas kalau PIC yang belum jelas bisa bikin pengerjaan telat, apalagi kalau deadline mepet. Aku punya rancangan tabel sederhana yang isinya bagian tugas, PIC, deadline, dan status. Jadi kita bisa langsung lihat siapa yang pegang bagian tertentu dan mana yang belum selesai. Menurutmu tabel ini bakal membantu koordinasi kita, atau ada bagian yang malah bikin ribet?
+
+**Prototype:** rancangan tabel berikut diperlihatkan kepada R melalui WhatsApp pada 5 Desember 2026 sebagai usulan struktur pembagian tugas berikutnya.
+
+| Bagian | PIC | Deadline | Status |
+|---|---|---|---|
+| Materi utama | A | H-2 | Belum dimulai |
+| Kesimpulan | R | H-2 | Belum dimulai |
+| Penggabungan slide | D | H-1 | Belum dimulai |
+
+Dalam pesan yang sama, aku menjelaskan alur pengisian PIC dan pembaruan status secara singkat agar R dapat menilai keterkaitan tabel dengan masalah keterlambatan klarifikasi tanpa mewajibkan adopsi langsung saat itu juga.
+
+**Pelaksanaan:** 5 Desember 2026, pukul 20.15 WIB, melalui pesan pribadi WhatsApp kepada R.
+
+**Response awal:**
+
+> R: “Menarik sih kalau buat ngecek siapa yang megang apa. Cuma kalau anggotanya lupa update status, siapa yang bakal ngecek terus?”
+
+## Hidden concern dan adaptation
+
+Respons awal R menunjukkan bahwa kendala utamanya bukan sekadar format tabel, melainkan **beban pemantauan tambahan pada ketua kelompok dan kedisiplinan anggota memperbarui status**.
+
+**Adaptation:** menyederhanakan tabel menjadi tiga kolom (`Bagian`, `PIC`, `Status`), mencantumkan tenggat umum di bagian atas catatan, serta menetapkan setiap PIC memperbarui status bagiannya sendiri agar R tidak menanggung pemantauan sendirian.
+
+| Bagian | PIC | Status |
+|---|---|---|
+| Materi utama | A | Belum dimulai |
+| Kesimpulan | R | Belum dimulai |
+| Penggabungan slide | D | Belum dimulai |
+
+**Percakapan lanjutan dan hasil:**
+
+> Aku: “Kalau yang bikin ragu itu update-nya, gimana kalau cukup tiga kolom dan masing-masing PIC update bagiannya sendiri? Menurutmu bagian mana dari alur ini yang paling perlu kita jaga?”
+>
+> R: “Nah itu lebih masuk akal, jadi nggak numpuk di aku. Yang penting tiap PIC jujur update statusnya pas udah jalan.”
+
+**State assessment:** respons R yang menilai versi tiga kolom lebih masuk akal dan menyoroti kejujuran pembaruan status tiap PIC menunjukkan **signal Interest** terhadap mekanisme solusi yang disesuaikan. Batas tahap Interest tetap dijaga karena baru membahas kecocokan mekanisme dan belum menetapkan kesepakatan penerapan penuh ke seluruh anggota.
+
+**Response dan hasil adaptation:** log percakapan WhatsApp pribadi dengan R pada 5 Desember 2026 pukul 20.15–20.28 WIB (identitas disamarkan menjadi R) yang memuat pitch, prototype awal, pertanyaan R terkait pembaruan status, serta respons setelah penyederhanaan tabel.
+
+## Evidence, AI, dan feedback
+
+- **Attention evidence:** log percakapan WhatsApp pribadi dengan R pada 4 Desember 2026 yang mencatat pengakuan relevansi masalah pembagian tugas oleh R pada Week 06.
+- **Evidence demonstration:** dua versi rancangan tabel pembagian tugas (empat kolom awal dan tiga kolom hasil adaptasi) beserta penjelasan singkat alur pengisian status.
+- **Evidence response:** log percakapan WhatsApp pribadi dengan R pada 5 Desember 2026 yang memuat pitch, balasan awal, pertanyaan adaptif, dan tanggapan lanjutan R.
+- **Feedback observer:** catatan diskusi tinjauan rekan sejawat pada 6 Desember 2026 yang menyoroti kejelasan hubungan antara kolom tabel dan masalah keterlambatan klarifikasi.
+- **Penggunaan AI:** portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa struktur bagian terhadap template, konsistensi bahasa percakapan, dan batas tahap Interest. Pada draf awal, AI sempat menulis kalimat penutup yang terlalu mengarahkan pada penyederhanaan baku; bagian tersebut diubah menjadi pertanyaan terbuka yang menggali hal spesifik yang dijaga R.
+
+## Refleksi
+
+Interest tidak cukup dibangun dengan menunjukkan solusi yang terasa rapi secara teknis; mekanisme perlu menjawab masalah yang sudah diakui target dan memberi nilai nyata bagi perannya. Dalam kasus R, penyederhanaan kolom dan pemindahan pembaruan status ke masing-masing PIC menjawab kekhawatiran beban koordinasi ketua tanpa menambah kerumitan. Pada tahap berikutnya, aku akan menguji cara kerja pembaruan status ringan ini dalam alur kerja kelompok sebelum masuk ke tahap kesepakatan.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan berdasarkan evidence |
+|---|---:|---|
+| Person & Character | 4 | R dipilih konsisten dengan kewenangan koordinasi dan pengakuan masalah pada Week 06, serta mempertimbangkan beban kerja ketua kelompok. |
+| Objective & State | 3 | Signal Interest terlihat dari balasan R yang menilai versi tiga kolom lebih masuk akal dan menyoroti pembaruan status tiap PIC, meski masih berbasis ringkasan log chat tanpa lampiran mentah. |
+| Repertoire, Language & AI | 4 | Pitch dan pertanyaan lanjutan memakai bahasa chat natural, merujuk prototype tabel yang relevan, serta mencatat perubahan spesifik terhadap saran awal AI. |
+| Response & Adaptation | 3 | Pertanyaan R soal lupa update status ditanggapi dengan penyederhanaan tabel tiga kolom dan pertanyaan terbuka mengenai hal yang dijaga. |
+| Agreement, Action & Relationship | 3 | Percakapan menjaga relasi kerja yang terbuka dan mengarah pada kecocokan mekanisme tanpa memaksakan adopsi sepihak. |
+
+**Total: 17/20 — Lanjut.**
