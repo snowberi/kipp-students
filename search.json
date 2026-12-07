@@ -1509,7 +1509,18 @@
     "href": "portfolio/week-06.html#evidence-wajib",
     "title": "Target–Attention Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nTarget map dan alasan memilih satu target.\nProblem/opportunity pitch serta evidence.\nResponse, state sesudah pitch, dan adaptation.",
+    "text": "Evidence wajib\n\nTarget map dan alasan memilih satu target.\nProblem/opportunity pitch serta evidence.\nResponse, state sesudah pitch, dan adaptation.\n\n\n\n\n\n\n\nCatatanCatatan penyusunan\n\n\n\nDraf simulasi berbantuan AI. Respons, hasil pengujian, dan agreement perlu dikonfirmasi dengan pengalaman nyata sebelum dinyatakan sebagai evidence pribadi. Skor merupakan target penilaian, bukan hasil assessment terverifikasi.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#konteks-dan-objective",
+    "href": "portfolio/week-06.html#konteks-dan-objective",
+    "title": "Target–Attention Challenge",
+    "section": "Konteks dan objective",
+    "text": "Konteks dan objective\nDalam skenario kerja kelompok praktikum pemrograman C, saya menghadapi kemungkinan perbedaan penanganan kondisi batas antara modul ADT dan fitur pencarian. Saya ingin memastikan anggota kelompok melihat pentingnya pengujian kondisi batas sebelum menggabungkan modul, tanpa langsung menyimpulkan bahwa implementasi seseorang salah.\nObjective awal saya adalah memperoleh perhatian anggota yang bertanggung jawab atas integrasi agar bersedia memeriksa kontrak fungsi dan menyusun pengujian bersama. Saya tidak langsung meminta perubahan kode.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1520,7 +1531,7 @@
     "href": "portfolio/week-06.html#target-map",
     "title": "Target–Attention Challenge",
     "section": "Target map",
-    "text": "Target map\n\n\n\n\n\n\n\n\n\nPerson\nRelevance\nAuthority\nCurrent state\n\n\n\n\nKoordinator praktikum / asisten lab\nMenghadapi antrean dan bentrok jadwal sesi\nDapat mengatur alur antrean harian\nProblem aware\n\n\nMahasiswa peserta praktikum\nMengalami keterlambatan mulai dan berpindah slot\nDapat menguji alur antrean baru\nUnaware/Netral\n\n\nDosen pengampu mata kuliah\nMenjaga ketercapaian target modul pertemuan\nDapat menyetujui perubahan teknis sesi\nBelum dilibatkan\n\n\nPengelola sarana & prasarana\nMengelola ketersediaan perangkat dan ruang\nDiperlukan bila ada perubahan fasilitas\nBelum dilibatkan\n\n\n\nSaya memilih koordinator praktikum / asisten lab sebagai target awal karena mereka melihat langsung hambatan alur di lapangan dan dapat menguji perubahan urutan antrean harian. Saya tidak langsung meminta perubahan aturan formal kepada dosen pengampu sebelum penyebab utamanya divalidasi dengan data yang cukup.",
+    "text": "Target map\n\n\n\n\n\n\n\n\n\nPerson\nRelevance\nAuthority\nCurrent state (hipotesis)\n\n\n\n\nPenanggung jawab integrasi\nMemastikan konsistensi antarmodul\nDapat mengoordinasikan pengujian\nProblem aware\n\n\nPengembang ADT\nMemahami kontrak dan implementasi fungsi\nDapat memperbaiki modul ADT\nBelum dikonfirmasi\n\n\nPengembang fitur pencarian\nMenggunakan fungsi ADT\nDapat menyesuaikan pemanggilan fungsi\nBelum dikonfirmasi\n\n\nAsisten praktikum\nMemahami spesifikasi tugas\nDapat memberi klarifikasi spesifikasi\nBelum dilibatkan\n\n\n\nSaya memilih penanggung jawab integrasi karena memiliki relevance langsung terhadap kompatibilitas modul dan authority untuk mengoordinasikan pemeriksaan bersama. Saya tidak mengasumsikan karakter target berdasarkan perannya; preferensi komunikasi dan kesediaannya perlu diamati melalui respons nyata.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1531,7 +1542,7 @@
     "href": "portfolio/week-06.html#attention-pitch",
     "title": "Target–Attention Challenge",
     "section": "Attention pitch",
-    "text": "Attention pitch\n\n“Dalam empat catatan pengamatan sesi minggu ini, tiga sesi dimulai lebih lambat 10–20 menit karena antrean pengecekan awal dan perpindahan kelompok belum sinkron. Log bantuan singkat juga mencatat lima permintaan pindah jadwal dalam enam hari. Saya belum menyimpulkan bahwa jumlah perangkat kurang atau alur ini pasti menjadi penyebab tunggalnya. Bolehkah kita periksa bersama apakah hambatan utamanya ada pada urutan antrean dan kejelasan giliran?”\n\nEvidence yang dipakai: empat catatan pengamatan sesi teranonymisasi dan rekap singkat permintaan pindah jadwal. Saya menyebutkan ukuran pengamatan secara eksplisit agar tidak menggeneralisasi satu periode sebagai kesimpulan tetap.",
+    "text": "Attention pitch\n\nSaat menguji integrasi ADT dan fitur pencarian, kondisi data kosong serta hasil tidak ditemukan perlu diperiksa agar kontrak fungsi konsisten. Saya belum menyimpulkan ada bug. Bisakah kita meninjau spesifikasi dan dua skenario uji ini sebelum menggabungkan modul?\n\nEvidence yang direncanakan: spesifikasi tugas, deklarasi fungsi pada header, dan rancangan dua test case. Pitch tidak mengklaim bahwa pengujian telah dilakukan atau bahwa bug telah ditemukan.\n\n\n\n\n\n\n\n\n\nID\nKondisi uji yang direncanakan\nExpected result\nActual result\n\n\n\n\nE01\nPencarian pada ADT kosong\nSesuai kontrak fungsi untuk data kosong\nBelum diuji\n\n\nE02\nElemen tidak ditemukan pada ADT berisi data\nSesuai kontrak fungsi untuk hasil tidak ditemukan\nBelum diuji",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1542,18 +1553,40 @@
     "href": "portfolio/week-06.html#response-dan-state-assessment",
     "title": "Target–Attention Challenge",
     "section": "Response dan state assessment",
-    "text": "Response dan state assessment\nKoordinator praktikum menjawab, “Permintaan pindah memang muncul, tetapi lima kasus itu terjadi saat pekan tugas besar; di minggu biasa biasanya lebih teratur.” Respons ini menunjukkan target mengakui adanya gejala masalah, namun meragukan cakupan atau besaran frekuensinya. State berpindah dari problem aware menjadi attention dengan reservation, belum masuk ke Interest.\nSaya mengadaptasi:\n\n“Masuk akal kalau pekan tugas besar punya beban berbeda. Bolehkah saya membandingkan catatan dua minggu reguler sebelum menyusun usulan alur baru?”\n\nKoordinator menyetujui akses rekap jumlah sesi dan keterlambatan tanpa mencantumkan identitas mahasiswa. Objective percakapan bergeser dari mencari persetujuan uji coba menjadi menyepakati pengumpulan evidence komparatif yang lebih seimbang.",
+    "text": "Response dan state assessment\nRespons simulasi target:\n\nAku paham kondisi batas itu penting, tetapi belum tentu modulnya bermasalah. Kita perlu lihat spesifikasi dulu supaya tidak menambah pekerjaan yang tidak diperlukan.\n\nDalam simulasi ini, target mengakui relevance issue, tetapi belum menerima adanya masalah implementasi. State berubah dari Problem aware (hipotesis awal) menjadi Attention dengan reservation. Saya belum menilai target berada pada Interest karena belum ada komitmen untuk menjalankan pengujian.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-06.html#evidence-dan-refleksi",
-    "href": "portfolio/week-06.html#evidence-dan-refleksi",
+    "objectID": "portfolio/week-06.html#adaptation",
+    "href": "portfolio/week-06.html#adaptation",
     "title": "Target–Attention Challenge",
-    "section": "Evidence dan refleksi",
-    "text": "Evidence dan refleksi\n\nTarget map versi sebelum dan sesudah percakapan.\nCatatan observasi percakapan serta ringkasan respons target.\nAgreement: koordinator membagikan rekap agregat jumlah keterlambatan dan pindah jadwal dua minggu reguler pada hari Jumat; saya tidak mengakses atau mencatat data identitas pribadi mahasiswa.\nAI digunakan untuk memeriksa pemisahan antara fakta observasi dan kesimpulan sementara dalam pitch. AI tidak dipakai untuk membuat angka fiktif maupun mengklaim hubungan sebab-akibat yang belum teruji.\nNext practice: menyampaikan relevansi masalah secara ringkas dalam 30 detik sambil mempertahankan batas ukuran sampel dan kehati-hatian klaim kausalitas.",
+    "section": "Adaptation",
+    "text": "Adaptation\n\nSetuju, kita tidak perlu mengubah kode sebelum ada hasil uji. Bagaimana kalau kita cocokkan kontrak fungsi terlebih dahulu, lalu jalankan dua test case tersebut dan catat hasilnya?\n\nObjective saya berubah dari mengajak target memprioritaskan pengujian menjadi memperoleh kesepakatan atas prosedur validasi yang terbatas. Saya menggunakan bahasa kolaboratif dan menghindari penilaian terhadap kemampuan pengembang modul.\nAgreement yang diusulkan: penanggung jawab integrasi dan saya meninjau spesifikasi, menjalankan dua pengujian, lalu mendokumentasikan expected result dan actual result sebelum memutuskan perlu tidaknya perubahan kode. Persetujuan target belum terverifikasi.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#evidence-dan-analisis-komunikasi",
+    "href": "portfolio/week-06.html#evidence-dan-analisis-komunikasi",
+    "title": "Target–Attention Challenge",
+    "section": "Evidence dan analisis komunikasi",
+    "text": "Evidence dan analisis komunikasi\n\n\n\n\n\n\n\n\nArtefak\nStatus\nFungsi\n\n\n\n\nTarget map\nDraf tersedia\nMenjelaskan relevance dan authority\n\n\nAttention pitch dan adaptation\nDraf simulasi tersedia\nMenilai pilihan bahasa dan objective\n\n\nE01 dan E02\nRancangan, belum diuji\nMemvalidasi dugaan masalah\n\n\nCatatan respons aktual\nBelum tersedia\nMengonfirmasi state target\n\n\nAgreement aktual\nBelum tersedia\nMemastikan tindakan dan tanggung jawab\n\n\n\n\nPemisahan data, hipotesis, dan kesimpulan\n\nData: dua rancangan skenario uji dan target map tersedia dalam dokumen ini. Belum terdapat log eksekusi atau catatan percakapan nyata.\nHipotesis: terdapat kemungkinan ketidaksesuaian penanganan kondisi batas antarmodul.\nKesimpulan terbatas: dua kondisi tersebut layak diperiksa; belum ada dasar untuk menyatakan bug, penyebab bug, atau keberhasilan komunikasi nyata.\n\n\n\nAnalisis TAIDA\nFokus minggu ini adalah Attention. Pemilihan target didasarkan pada relevance dan authority, sedangkan objective dibatasi pada pengakuan relevansi issue. Dalam simulasi, reservation dari target menjadi alasan untuk mengubah pendekatan menjadi validasi kontrak fungsi, bukan memaksakan solusi. State aktual hanya dapat ditetapkan setelah memperoleh respons nyata.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#refleksi-dan-penggunaan-ai",
+    "href": "portfolio/week-06.html#refleksi-dan-penggunaan-ai",
+    "title": "Target–Attention Challenge",
+    "section": "Refleksi dan penggunaan AI",
+    "text": "Refleksi dan penggunaan AI\nHal yang ingin saya latih adalah membedakan dugaan teknis dari hasil pengujian serta menyampaikan issue tanpa menyalahkan anggota tim. Saya juga perlu memastikan bahwa perhatian target tidak langsung saya artikan sebagai persetujuan untuk melakukan perubahan kode.\nNext practice: menyampaikan relevance kondisi batas secara ringkas, mencatat respons aktual, dan menyiapkan evidence yang dapat diuji ulang. Dokumentasi kelompok sebaiknya tidak memuat informasi pribadi yang tidak diperlukan.\nAI membantu menyusun draf simulasi, pitch, analisis, dan refleksi ini. Saya perlu memvalidasi isi berdasarkan pengalaman sendiri serta memeriksa struktur, jumlah kata, pemisahan fakta dan hipotesis, dan kesesuaian rubrik sebelum pengumpulan.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1564,7 +1597,73 @@
     "href": "portfolio/week-06.html#self-assessment",
     "title": "Target–Attention Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nTarget dipilih berdasarkan relevance dan authority operasional serta pemetaan empat peran\n\n\nObjective & State\n4\nState sebelum dan sesudah pitch dinilai serta pembaruan objective terdokumentasi\n\n\nRepertoire, Language & AI\n4\nPitch ringkas, ukuran sampel dan batas non-kausalitas dinyatakan, serta AI dibatasi\n\n\nResponse & Adaptation\n3\nKeberatan target menggeser objective ke validasi data; masih perlu latihan merespons keberatan di bawah 30 detik\n\n\nAgreement, Action & Relationship\n3\nRekap agregat dua minggu dan batas privasi data disepakati jelas\n\n\n\nTotal: 18/19 — Sangat Kompeten.",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nTarget skor\nJustifikasi target\n\n\n\n\nPerson & Character\n4\nTarget dipilih berdasarkan relevance dan authority; karakter tidak diasumsikan\n\n\nObjective & State\n4\nObjective dan perubahan state dibedakan secara eksplisit\n\n\nRepertoire, Language & AI\n3\nPitch ringkas dan terbatas pada evidence; masih perlu praktik nyata\n\n\nResponse & Adaptation\n4\nAdaptation menanggapi reservation dalam simulasi\n\n\nAgreement, Action & Relationship\n3\nTindakan konkret diusulkan tetapi belum disepakati secara nyata\n\n\n\nTarget total: 18/20 — Lanjut.\nSkor ini perlu dinilai ulang berdasarkan evidence aktual dan rubrik resmi.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#konteks-performance",
+    "href": "portfolio/week-06.html#konteks-performance",
+    "title": "Target–Attention Challenge",
+    "section": "Konteks performance",
+    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#evidence",
+    "href": "portfolio/week-06.html#evidence",
+    "title": "Target–Attention Challenge",
+    "section": "Evidence",
+    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#analisis-komunikasi",
+    "href": "portfolio/week-06.html#analisis-komunikasi",
+    "title": "Target–Attention Challenge",
+    "section": "Analisis komunikasi",
+    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#penggunaan-ai",
+    "href": "portfolio/week-06.html#penggunaan-ai",
+    "title": "Target–Attention Challenge",
+    "section": "Penggunaan AI",
+    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
+    "href": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
+    "title": "Target–Attention Challenge",
+    "section": "Feedback dan tindak lanjut",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "crumbs": [
+      "Beranda",
+      "Target–Attention Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#self-assessment-1",
+    "href": "portfolio/week-06.html#self-assessment-1",
+    "title": "Target–Attention Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"

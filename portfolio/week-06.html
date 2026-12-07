@@ -279,11 +279,27 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
+  <li><a href="#konteks-dan-objective" id="toc-konteks-dan-objective" class="nav-link" data-scroll-target="#konteks-dan-objective">Konteks dan objective</a></li>
   <li><a href="#target-map" id="toc-target-map" class="nav-link" data-scroll-target="#target-map">Target map</a></li>
   <li><a href="#attention-pitch" id="toc-attention-pitch" class="nav-link" data-scroll-target="#attention-pitch">Attention pitch</a></li>
   <li><a href="#response-dan-state-assessment" id="toc-response-dan-state-assessment" class="nav-link" data-scroll-target="#response-dan-state-assessment">Response dan state assessment</a></li>
-  <li><a href="#evidence-dan-refleksi" id="toc-evidence-dan-refleksi" class="nav-link" data-scroll-target="#evidence-dan-refleksi">Evidence dan refleksi</a></li>
+  <li><a href="#adaptation" id="toc-adaptation" class="nav-link" data-scroll-target="#adaptation">Adaptation</a></li>
+  <li><a href="#evidence-dan-analisis-komunikasi" id="toc-evidence-dan-analisis-komunikasi" class="nav-link" data-scroll-target="#evidence-dan-analisis-komunikasi">Evidence dan analisis komunikasi</a>
+  <ul class="collapse">
+  <li><a href="#pemisahan-data-hipotesis-dan-kesimpulan" id="toc-pemisahan-data-hipotesis-dan-kesimpulan" class="nav-link" data-scroll-target="#pemisahan-data-hipotesis-dan-kesimpulan">Pemisahan data, hipotesis, dan kesimpulan</a></li>
+  <li><a href="#analisis-taida" id="toc-analisis-taida" class="nav-link" data-scroll-target="#analisis-taida">Analisis TAIDA</a></li>
+  </ul></li>
+  <li><a href="#refleksi-dan-penggunaan-ai" id="toc-refleksi-dan-penggunaan-ai" class="nav-link" data-scroll-target="#refleksi-dan-penggunaan-ai">Refleksi dan penggunaan AI</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a></li>
+  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
+  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
+  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
+  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
+  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
+  <li><a href="#self-assessment-1" id="toc-self-assessment-1" class="nav-link" data-scroll-target="#self-assessment-1">Self-assessment</a>
+  <ul class="collapse">
+  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -329,6 +345,24 @@ ul.task-list li input[type="checkbox"] {
 <li>Problem/opportunity pitch serta evidence.</li>
 <li>Response, state sesudah pitch, dan adaptation.</li>
 </ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Catatan</span>Catatan penyusunan
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Draf simulasi berbantuan AI. Respons, hasil pengujian, dan agreement perlu dikonfirmasi dengan pengalaman nyata sebelum dinyatakan sebagai evidence pribadi. Skor merupakan target penilaian, bukan hasil assessment terverifikasi.</p>
+</div>
+</div>
+</section>
+<section id="konteks-dan-objective" class="level2">
+<h2 class="anchored" data-anchor-id="konteks-dan-objective">Konteks dan objective</h2>
+<p>Dalam skenario kerja kelompok praktikum pemrograman C, saya menghadapi kemungkinan perbedaan penanganan kondisi batas antara modul ADT dan fitur pencarian. Saya ingin memastikan anggota kelompok melihat pentingnya pengujian kondisi batas sebelum menggabungkan modul, tanpa langsung menyimpulkan bahwa implementasi seseorang salah.</p>
+<p>Objective awal saya adalah memperoleh perhatian anggota yang bertanggung jawab atas integrasi agar bersedia memeriksa kontrak fungsi dan menyusun pengujian bersama. Saya tidak langsung meminta perubahan kode.</p>
 </section>
 <section id="target-map" class="level2">
 <h2 class="anchored" data-anchor-id="target-map">Target map</h2>
@@ -344,63 +378,152 @@ ul.task-list li input[type="checkbox"] {
 <th>Person</th>
 <th>Relevance</th>
 <th>Authority</th>
-<th>Current state</th>
+<th>Current state (hipotesis)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Koordinator praktikum / asisten lab</td>
-<td>Menghadapi antrean dan bentrok jadwal sesi</td>
-<td>Dapat mengatur alur antrean harian</td>
+<td>Penanggung jawab integrasi</td>
+<td>Memastikan konsistensi antarmodul</td>
+<td>Dapat mengoordinasikan pengujian</td>
 <td>Problem aware</td>
 </tr>
 <tr class="even">
-<td>Mahasiswa peserta praktikum</td>
-<td>Mengalami keterlambatan mulai dan berpindah slot</td>
-<td>Dapat menguji alur antrean baru</td>
-<td>Unaware/Netral</td>
+<td>Pengembang ADT</td>
+<td>Memahami kontrak dan implementasi fungsi</td>
+<td>Dapat memperbaiki modul ADT</td>
+<td>Belum dikonfirmasi</td>
 </tr>
 <tr class="odd">
-<td>Dosen pengampu mata kuliah</td>
-<td>Menjaga ketercapaian target modul pertemuan</td>
-<td>Dapat menyetujui perubahan teknis sesi</td>
-<td>Belum dilibatkan</td>
+<td>Pengembang fitur pencarian</td>
+<td>Menggunakan fungsi ADT</td>
+<td>Dapat menyesuaikan pemanggilan fungsi</td>
+<td>Belum dikonfirmasi</td>
 </tr>
 <tr class="even">
-<td>Pengelola sarana &amp; prasarana</td>
-<td>Mengelola ketersediaan perangkat dan ruang</td>
-<td>Diperlukan bila ada perubahan fasilitas</td>
+<td>Asisten praktikum</td>
+<td>Memahami spesifikasi tugas</td>
+<td>Dapat memberi klarifikasi spesifikasi</td>
 <td>Belum dilibatkan</td>
 </tr>
 </tbody>
 </table>
-<p>Saya memilih <strong>koordinator praktikum / asisten lab</strong> sebagai target awal karena mereka melihat langsung hambatan alur di lapangan dan dapat menguji perubahan urutan antrean harian. Saya tidak langsung meminta perubahan aturan formal kepada dosen pengampu sebelum penyebab utamanya divalidasi dengan data yang cukup.</p>
+<p>Saya memilih penanggung jawab integrasi karena memiliki relevance langsung terhadap kompatibilitas modul dan authority untuk mengoordinasikan pemeriksaan bersama. Saya tidak mengasumsikan karakter target berdasarkan perannya; preferensi komunikasi dan kesediaannya perlu diamati melalui respons nyata.</p>
 </section>
 <section id="attention-pitch" class="level2">
 <h2 class="anchored" data-anchor-id="attention-pitch">Attention pitch</h2>
 <blockquote class="blockquote">
-<p>“Dalam empat catatan pengamatan sesi minggu ini, tiga sesi dimulai lebih lambat 10–20 menit karena antrean pengecekan awal dan perpindahan kelompok belum sinkron. Log bantuan singkat juga mencatat lima permintaan pindah jadwal dalam enam hari. Saya belum menyimpulkan bahwa jumlah perangkat kurang atau alur ini pasti menjadi penyebab tunggalnya. Bolehkah kita periksa bersama apakah hambatan utamanya ada pada urutan antrean dan kejelasan giliran?”</p>
+<p>Saat menguji integrasi ADT dan fitur pencarian, kondisi data kosong serta hasil tidak ditemukan perlu diperiksa agar kontrak fungsi konsisten. Saya belum menyimpulkan ada bug. Bisakah kita meninjau spesifikasi dan dua skenario uji ini sebelum menggabungkan modul?</p>
 </blockquote>
-<p>Evidence yang dipakai: empat catatan pengamatan sesi teranonymisasi dan rekap singkat permintaan pindah jadwal. Saya menyebutkan ukuran pengamatan secara eksplisit agar tidak menggeneralisasi satu periode sebagai kesimpulan tetap.</p>
+<p><strong>Evidence yang direncanakan:</strong> spesifikasi tugas, deklarasi fungsi pada header, dan rancangan dua test case. Pitch tidak mengklaim bahwa pengujian telah dilakukan atau bahwa bug telah ditemukan.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Kondisi uji yang direncanakan</th>
+<th>Expected result</th>
+<th>Actual result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>E01</td>
+<td>Pencarian pada ADT kosong</td>
+<td>Sesuai kontrak fungsi untuk data kosong</td>
+<td>Belum diuji</td>
+</tr>
+<tr class="even">
+<td>E02</td>
+<td>Elemen tidak ditemukan pada ADT berisi data</td>
+<td>Sesuai kontrak fungsi untuk hasil tidak ditemukan</td>
+<td>Belum diuji</td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="response-dan-state-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="response-dan-state-assessment">Response dan state assessment</h2>
-<p>Koordinator praktikum menjawab, “Permintaan pindah memang muncul, tetapi lima kasus itu terjadi saat pekan tugas besar; di minggu biasa biasanya lebih teratur.” Respons ini menunjukkan target mengakui adanya gejala masalah, namun meragukan cakupan atau besaran frekuensinya. State berpindah dari <strong>problem aware</strong> menjadi <strong>attention dengan reservation</strong>, belum masuk ke Interest.</p>
-<p>Saya mengadaptasi:</p>
+<p><strong>Respons simulasi target:</strong></p>
 <blockquote class="blockquote">
-<p>“Masuk akal kalau pekan tugas besar punya beban berbeda. Bolehkah saya membandingkan catatan dua minggu reguler sebelum menyusun usulan alur baru?”</p>
+<p>Aku paham kondisi batas itu penting, tetapi belum tentu modulnya bermasalah. Kita perlu lihat spesifikasi dulu supaya tidak menambah pekerjaan yang tidak diperlukan.</p>
 </blockquote>
-<p>Koordinator menyetujui akses rekap jumlah sesi dan keterlambatan tanpa mencantumkan identitas mahasiswa. Objective percakapan bergeser dari mencari persetujuan uji coba menjadi menyepakati pengumpulan evidence komparatif yang lebih seimbang.</p>
+<p>Dalam simulasi ini, target mengakui relevance issue, tetapi belum menerima adanya masalah implementasi. State berubah dari <strong>Problem aware</strong> (hipotesis awal) menjadi <strong>Attention dengan reservation</strong>. Saya belum menilai target berada pada Interest karena belum ada komitmen untuk menjalankan pengujian.</p>
 </section>
-<section id="evidence-dan-refleksi" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-dan-refleksi">Evidence dan refleksi</h2>
+<section id="adaptation" class="level2">
+<h2 class="anchored" data-anchor-id="adaptation">Adaptation</h2>
+<blockquote class="blockquote">
+<p>Setuju, kita tidak perlu mengubah kode sebelum ada hasil uji. Bagaimana kalau kita cocokkan kontrak fungsi terlebih dahulu, lalu jalankan dua test case tersebut dan catat hasilnya?</p>
+</blockquote>
+<p>Objective saya berubah dari mengajak target memprioritaskan pengujian menjadi memperoleh kesepakatan atas prosedur validasi yang terbatas. Saya menggunakan bahasa kolaboratif dan menghindari penilaian terhadap kemampuan pengembang modul.</p>
+<p><strong>Agreement yang diusulkan:</strong> penanggung jawab integrasi dan saya meninjau spesifikasi, menjalankan dua pengujian, lalu mendokumentasikan expected result dan actual result sebelum memutuskan perlu tidaknya perubahan kode. Persetujuan target belum terverifikasi.</p>
+</section>
+<section id="evidence-dan-analisis-komunikasi" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-dan-analisis-komunikasi">Evidence dan analisis komunikasi</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Artefak</th>
+<th>Status</th>
+<th>Fungsi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Target map</td>
+<td>Draf tersedia</td>
+<td>Menjelaskan relevance dan authority</td>
+</tr>
+<tr class="even">
+<td>Attention pitch dan adaptation</td>
+<td>Draf simulasi tersedia</td>
+<td>Menilai pilihan bahasa dan objective</td>
+</tr>
+<tr class="odd">
+<td>E01 dan E02</td>
+<td>Rancangan, belum diuji</td>
+<td>Memvalidasi dugaan masalah</td>
+</tr>
+<tr class="even">
+<td>Catatan respons aktual</td>
+<td>Belum tersedia</td>
+<td>Mengonfirmasi state target</td>
+</tr>
+<tr class="odd">
+<td>Agreement aktual</td>
+<td>Belum tersedia</td>
+<td>Memastikan tindakan dan tanggung jawab</td>
+</tr>
+</tbody>
+</table>
+<section id="pemisahan-data-hipotesis-dan-kesimpulan" class="level3">
+<h3 class="anchored" data-anchor-id="pemisahan-data-hipotesis-dan-kesimpulan">Pemisahan data, hipotesis, dan kesimpulan</h3>
 <ul>
-<li>Target map versi sebelum dan sesudah percakapan.</li>
-<li>Catatan observasi percakapan serta ringkasan respons target.</li>
-<li>Agreement: koordinator membagikan rekap agregat jumlah keterlambatan dan pindah jadwal dua minggu reguler pada hari Jumat; saya tidak mengakses atau mencatat data identitas pribadi mahasiswa.</li>
-<li>AI digunakan untuk memeriksa pemisahan antara fakta observasi dan kesimpulan sementara dalam pitch. AI tidak dipakai untuk membuat angka fiktif maupun mengklaim hubungan sebab-akibat yang belum teruji.</li>
-<li>Next practice: menyampaikan relevansi masalah secara ringkas dalam 30 detik sambil mempertahankan batas ukuran sampel dan kehati-hatian klaim kausalitas.</li>
+<li><strong>Data:</strong> dua rancangan skenario uji dan target map tersedia dalam dokumen ini. Belum terdapat log eksekusi atau catatan percakapan nyata.</li>
+<li><strong>Hipotesis:</strong> terdapat kemungkinan ketidaksesuaian penanganan kondisi batas antarmodul.</li>
+<li><strong>Kesimpulan terbatas:</strong> dua kondisi tersebut layak diperiksa; belum ada dasar untuk menyatakan bug, penyebab bug, atau keberhasilan komunikasi nyata.</li>
 </ul>
+</section>
+<section id="analisis-taida" class="level3">
+<h3 class="anchored" data-anchor-id="analisis-taida">Analisis TAIDA</h3>
+<p>Fokus minggu ini adalah Attention. Pemilihan target didasarkan pada relevance dan authority, sedangkan objective dibatasi pada pengakuan relevansi issue. Dalam simulasi, reservation dari target menjadi alasan untuk mengubah pendekatan menjadi validasi kontrak fungsi, bukan memaksakan solusi. State aktual hanya dapat ditetapkan setelah memperoleh respons nyata.</p>
+</section>
+</section>
+<section id="refleksi-dan-penggunaan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="refleksi-dan-penggunaan-ai">Refleksi dan penggunaan AI</h2>
+<p>Hal yang ingin saya latih adalah membedakan dugaan teknis dari hasil pengujian serta menyampaikan issue tanpa menyalahkan anggota tim. Saya juga perlu memastikan bahwa perhatian target tidak langsung saya artikan sebagai persetujuan untuk melakukan perubahan kode.</p>
+<p>Next practice: menyampaikan relevance kondisi batas secara ringkas, mencatat respons aktual, dan menyiapkan evidence yang dapat diuji ulang. Dokumentasi kelompok sebaiknya tidak memuat informasi pribadi yang tidak diperlukan.</p>
+<p>AI membantu menyusun draf simulasi, pitch, analisis, dan refleksi ini. Saya perlu memvalidasi isi berdasarkan pengalaman sendiri serta memeriksa struktur, jumlah kata, pemisahan fakta dan hipotesis, dan kesesuaian rubrik sebelum pengumpulan.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
@@ -413,39 +536,153 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th style="text-align: right;">Skor</th>
-<th>Evidence singkat</th>
+<th style="text-align: right;">Target skor</th>
+<th>Justifikasi target</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
 <td style="text-align: right;">4</td>
-<td>Target dipilih berdasarkan relevance dan authority operasional serta pemetaan empat peran</td>
+<td>Target dipilih berdasarkan relevance dan authority; karakter tidak diasumsikan</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
 <td style="text-align: right;">4</td>
-<td>State sebelum dan sesudah pitch dinilai serta pembaruan objective terdokumentasi</td>
+<td>Objective dan perubahan state dibedakan secara eksplisit</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">4</td>
-<td>Pitch ringkas, ukuran sampel dan batas non-kausalitas dinyatakan, serta AI dibatasi</td>
+<td style="text-align: right;">3</td>
+<td>Pitch ringkas dan terbatas pada evidence; masih perlu praktik nyata</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">3</td>
-<td>Keberatan target menggeser objective ke validasi data; masih perlu latihan merespons keberatan di bawah 30 detik</td>
+<td style="text-align: right;">4</td>
+<td>Adaptation menanggapi reservation dalam simulasi</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
 <td style="text-align: right;">3</td>
-<td>Rekap agregat dua minggu dan batas privasi data disepakati jelas</td>
+<td>Tindakan konkret diusulkan tetapi belum disepakati secara nyata</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total: 18/19 — Sangat Kompeten.</strong></p>
+<p><strong>Target total: 18/20 — Lanjut.</strong></p>
+<p>Skor ini perlu dinilai ulang berdasarkan evidence aktual dan rubrik resmi.</p>
+</section>
+<section id="konteks-performance" class="level2">
+<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
+<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
+<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
+<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+</section>
+<section id="evidence" class="level2">
+<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
+<div class="evidence-block">
+<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+</div>
+</section>
+<section id="analisis-komunikasi" class="level2">
+<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Elemen</th>
+<th>Evidence dan analisis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Person &amp; character</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+<tr class="even">
+<td>Objective &amp; state</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+<tr class="odd">
+<td>Repertoire &amp; language</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+<tr class="even">
+<td>Response &amp; adaptation</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+<tr class="odd">
+<td>Agreement/action</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+<tr class="even">
+<td>Relationship outcome</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="penggunaan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
+<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<ul>
+<li>alat dan peran AI;</li>
+<li>prompt atau instruksi penting;</li>
+<li>bagian output yang digunakan, diubah, atau ditolak;</li>
+<li>pemeriksaan accuracy, privacy, dan authority;</li>
+<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+</ul>
+</section>
+<section id="feedback-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
+<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
+<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
+<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+</section>
+<section id="self-assessment-1" class="level2">
+<h2 class="anchored" data-anchor-id="self-assessment-1">Self-assessment</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Dimensi</th>
+<th style="text-align: right;">Skor 1–4</th>
+<th>Evidence singkat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Person &amp; Character</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Objective &amp; State</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Repertoire, Language &amp; AI</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Response &amp; Adaptation</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Agreement, Action &amp; Relationship</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Total:</strong> — / 20</p>
+<section id="assessment-dosen" class="level3 assessor-only">
+<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
+<p><strong>Skor:</strong> — / 20<br>
+<strong>Evidence yang mendukung:</strong> —<br>
+<strong>Prioritas perbaikan:</strong> —<br>
+<strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
+</section>
 
 
 </section>
