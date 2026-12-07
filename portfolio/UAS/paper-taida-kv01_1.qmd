@@ -1,0 +1,69 @@
+---
+title: "K-V01 Prinsip Komunikasi Visual Ilmiah"
+subtitle: "Supaya grafik di tugas akademik tidak menyesatkan pembacanya"
+author: "Natasha Aurellia (18225101) · Tim 09, tema 05 Visualisasi dan Presentasi"
+date: 2026-12-07
+lang: id
+format:
+  html:
+    toc: false
+    number-sections: true
+  typst:
+    papersize: a4
+    margin:
+      x: 2cm
+      y: 1.5cm
+    fontsize: 11pt
+    number-sections: true
+---
+
+Seorang mahasiswa membandingkan rata-rata nilai kuis dua kelas (78,4 dan 81,2) dengan grafik batang Excel yang sumbu y-nya mulai dari 77. Batang Kelas B terlihat tiga kali lebih tinggi, padahal selisih nilainya hanya sekitar 3,6%. Angkanya benar, tetapi grafiknya menyampaikan kesimpulan yang salah. Contoh fiktif ini adalah Contoh 1 di **K-V01 Prinsip Komunikasi Visual Ilmiah**, artefak pengetahuan Tim 09 di Triune Academic Commons. Paper ini memperkenalkan K-V01 dengan kerangka TAIDA (Target, Audience, Intent, Design, Action).
+
+## Target: problem akademik yang ingin diubah
+
+Banyak mahasiswa membuat grafik dengan pengaturan bawaan Excel, Google Sheets, atau Canva, lalu langsung memakainya. Rougier, Droettboom, dan Bourne (2014) menjadikan ini aturan tersendiri: jangan percaya pengaturan bawaan, karena pengaturan itu tidak tahu pesan yang mau disampaikan. Akibatnya banyak kesalahan grafik bukan salah hitung, melainkan salah sajian: sumbu dipotong, rata-rata tanpa sebaran data, pie chart 3D untuk selisih tipis, warna merah-hijau, dan grafik tanpa caption. AI menambah masalah, karena infografik buatan AI bisa memotong sumbu atau memuat angka yang tidak ada di sumber. Responden wawancara R03 (mahasiswa Teknik Industri 2025) mengalami keduanya: salah menyalin angka dari paper, dan ringkasan AI yang memuat angka berbeda dari teks asli.
+
+Target K-V01: **mahasiswa mampu memeriksa grafik buatan sendiri maupun buatan AI dengan tujuh butir daftar periksa, lalu menunjuk bagian yang menyesatkan beserta alasannya.**
+
+## Audience: siapa yang dituju
+
+Pengguna utama adalah mahasiswa S1 yang menyajikan data atau temuan paper dalam laporan praktikum, tugas besar, poster, atau slide. Prasyaratnya rendah: bisa membaca grafik batang dan garis, serta tahu arti rata-rata dan simpangan baku, tanpa perlu coding. Waktu belajarnya sekitar 30 menit membaca dan 20 menit latihan. Bentuk K-V01 mengikuti permintaan responden R03: panduan langkah yang bisa diikuti sendiri, contoh visual benar dan keliru, serta daftar periksa untuk mencocokkan angka dengan paper.
+
+## Intent: pesan yang ingin ditanamkan
+
+Pesan utamanya: **angka yang benar belum tentu menghasilkan grafik yang jujur.** Grafik buatan AI diperiksa dengan cara yang sama, ditambah satu langkah di awal: cocokkan dulu setiap angka dengan sumbernya. K-V01 juga terbuka soal batasnya. Tujuh prinsipnya adalah rangkuman Tim 09 dari enam sumber, bukan standar baku, dan artefak ini tidak membahas cara teknis membuat grafik (S-V01), desain presentasi (K-V02), maupun uji statistik.
+
+## Design: isi K-V01 dan cara mengujinya
+
+| Prinsip | Isi singkat | Dasar utama |
+|---|---|---|
+| P1 | Tulis pesan figur dalam satu kalimat; pilih maksimal tiga angka kunci | Rougier dkk. (2014) |
+| P2 | Pilih jenis visual sesuai pertanyaan; bandingkan nilai lewat posisi atau panjang | Cleveland & McGill (1984) |
+| P3 | Grafik batang mulai dari nol, tanpa efek 3D | Rougier dkk. (2014) |
+| P4 | Untuk sampel kecil, tampilkan semua titik data | Weissgerber dkk. (2015) |
+| P5 | Warna punya fungsi dan ramah buta warna | Wong (2011) |
+| P6 | Buang elemen yang tidak membawa informasi | Rougier dkk. (2014) |
+| P7 | Caption dan sumber wajib; setiap angka bisa ditunjuk lokasinya di sumber | Rumusan Tim 09 |
+
+Prinsip itu diterapkan lewat tiga contoh (sumbu terpotong, rata-rata sama dengan sebaran berbeda, dan pemeriksaan visual buatan AI), peta konsep, daftar periksa tujuh butir, dan empat soal berkunci.
+
+K-V01 sudah diuji dan direview. **U01**, mahasiswa STI di luar Tim 09 dan 10, mengerjakan Soal 1 dan 2 tanpa AI dan memenuhi indikator nilai penuh. **U02**, Suci dari Tim 08, menjawab keempat soal dengan benar setelah membaca sekitar 18 menit. **Review** Fayza (Tim 10) menghasilkan dua belas catatan, dan setiap catatan dijawab dengan perbaikan atau penjelasan. Salah satunya menemukan bahwa figur K-V01 sendiri sempat melanggar butir 7 daftar periksanya karena caption belum menyebut n dan arti error bar. Dua pengguna dan satu review belum cukup untuk mengklaim efektivitas secara umum, tetapi menunjukkan bahwa isinya bisa dipahami pengguna di luar tim. AI (Claude) membantu review draf dan revisi; DOI rujukan dan hasil revisi AI diperiksa ulang oleh penulis.
+
+## Action: apa yang bisa dilakukan sekarang
+
+1. Baca K-V01 di pull request #25 repositori Triune, atau di portal tema 05 setelah di-merge.
+2. Sebelum mengumpulkan laporan atau slide berikutnya, jalankan daftar periksa pada satu grafik terpenting.
+3. Untuk grafik buatan AI, cocokkan dulu setiap angka dengan sumbernya.
+4. Beri masukan lewat komentar di PR #25 atau GitHub Discussions.
+
+## Daftar Pustaka {.unnumbered}
+
+Cleveland, W. S., & McGill, R. (1984). Graphical perception: Theory, experimentation, and application to the development of graphical methods. *Journal of the American Statistical Association, 79*(387), 531–554. <https://doi.org/10.1080/01621459.1984.10478080>
+
+Rougier, N. P., Droettboom, M., & Bourne, P. E. (2014). Ten simple rules for better figures. *PLOS Computational Biology, 10*(9), e1003833. <https://doi.org/10.1371/journal.pcbi.1003833>
+
+Tim 09. (2026). *K-V01 Prinsip komunikasi visual ilmiah* [Artefak pengetahuan, draf]. KIPP Triune Academic Commons. <https://github.com/azral1962/kipp-triune-academic-commons/pull/25>
+
+Weissgerber, T. L., Milic, N. M., Winham, S. J., & Garovic, V. D. (2015). Beyond bar and line graphs: Time for a new data presentation paradigm. *PLOS Biology, 13*(4), e1002128. <https://doi.org/10.1371/journal.pbio.1002128>
+
+Wong, B. (2011). Points of view: Color blindness. *Nature Methods, 8*, 441. <https://doi.org/10.1038/nmeth.1618>

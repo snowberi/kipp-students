@@ -1,0 +1,125 @@
+---
+pagetitle: "K-V01 Prinsip Komunikasi Visual Ilmiah · TAIDA"
+author: "Natasha Aurellia (18225101)"
+lang: id
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    width: 1280
+    height: 720
+    include-in-header:
+      text: |
+        <style>
+        .reveal { font-size: 32px; }
+        .reveal h2 { font-size: 1.45em; line-height: 1.15; margin-bottom: 0.15em; }
+        .eyebrow { font-size: 0.55em; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #B4561F; margin: 0 0 0.1em 0; }
+        .big { font-size: 1.1em; line-height: 1.35; }
+        .muted { color: #5A6472; font-size: 0.62em; line-height: 1.35; }
+        .card { background: #F4F1EA; border-left: 6px solid #E07A3F; padding: 0.45em 0.7em; margin-bottom: 0.4em; font-size: 0.72em; line-height: 1.35; }
+        .card b { color: #1B2A3A; }
+        .quote { font-style: italic; border-left: 6px solid #1B2A3A; padding: 0.3em 0.7em; font-size: 0.78em; line-height: 1.4; margin-bottom: 0.5em; }
+        .pr { font-size: 0.68em; line-height: 1.3; margin: 0.05em 0; }
+        .pr b { color: #B4561F; }
+        .ev { display: flex; gap: 0.4em; margin-top: 0.3em; }
+        .ev div { flex: 1; background: #E6F0EC; border-top: 5px solid #1F7A5C; padding: 0.4em 0.55em; font-size: 0.6em; line-height: 1.35; }
+        .step { font-size: 0.82em; margin-bottom: 0.45em; line-height: 1.35; }
+        .step b { color: #B4561F; }
+        .fig img { display: block; margin: 0.2em auto 0.1em auto; }
+        </style>
+    footer: "K-V01 Prinsip Komunikasi Visual Ilmiah · Natasha Aurellia · Tim 09 · UAS II2100 KIPP 2026"
+---
+
+## Angkanya benar. Grafiknya menyesatkan.
+
+<p class="eyebrow">T · Target</p>
+
+::: {.fig}
+![](images/05-01-01-k-v01-sumbu-terpotong.png){width="830" fig-alt="Dua grafik batang. Kiri: sumbu y dari 77, batang merah Kelas A 78,4 dan batang hijau Kelas B 81,2 yang terlihat tiga kali lebih tinggi. Kanan: sumbu y dari 0, dua batang abu-abu yang tingginya hampir sama dengan label 78,4 dan 81,2."}
+:::
+
+<p class="muted">Kiri: sumbu y mulai dari 77, Kelas B terlihat 3× lebih tinggi. Kanan: sumbu dari 0, selisih sebenarnya hanya sekitar 3,6%. Data fiktif, Contoh 1 K-V01. <b>Target:</b> mahasiswa bisa memeriksa grafik buatan sendiri maupun AI dengan 7 butir daftar periksa.</p>
+
+::: notes
+(± 1 menit) Dua grafik ini memakai angka yang sama persis: rata-rata kuis Kelas A 78,4, Kelas B 81,2. Yang kiri dibuat dengan pengaturan bawaan Excel. Sumbunya mulai dari 77, jadi Kelas B kelihatan tiga kali lebih tinggi. Padahal selisihnya cuma sekitar 3,6 persen. Angkanya benar, hitungannya benar, tapi kesimpulan yang ditangkap pembaca salah. Ini problem akademik yang sering terjadi di laporan, poster, dan slide kita: kesalahannya bukan salah hitung, tapi salah sajian. Saya Natasha dari Tim 09. Target artefak saya, K-V01, adalah mahasiswa bisa memeriksa grafik, buatan sendiri atau buatan AI, dengan tujuh butir daftar periksa.
+:::
+
+## Untuk mahasiswa yang menyajikan data di tugasnya
+
+<p class="eyebrow">A · Audience</p>
+
+:::: {.columns}
+::: {.column width="52%"}
+<div class="card"><b>Pengguna utama:</b> mahasiswa S1 yang membuat grafik untuk laporan praktikum, tugas besar, poster, dan slide. Cukup bisa membaca grafik batang dan garis, tanpa coding. Sekitar 30 menit baca, 20 menit latihan.</div>
+<div class="card"><b>Pengguna kedua:</b> pemilik S-V01, P-V01, dan C-V01, yang memakai daftar periksa K-V01 sebagai standar bersama tema 05.</div>
+:::
+
+::: {.column width="48%"}
+<div class="quote">“Paling susah pas harus milih angka mana aja yang penting dari paper terus dimasukin ke satu halaman biar tetap enak dibaca dan nggak salah kutip datanya.”</div>
+<p class="muted">Responden R03, mahasiswa Teknik Industri 2025. Yang ia minta: panduan langkah, contoh benar dan keliru, daftar periksa angka. Ketiganya ada di K-V01.</p>
+:::
+::::
+
+::: notes
+(± 1 menit) Siapa yang saya tuju? Mahasiswa S1 yang harus menyajikan data atau temuan paper: laporan praktikum, tugas besar, poster, slide. Prasyaratnya sengaja rendah, cukup bisa membaca grafik batang dan garis, tidak perlu coding. Kebutuhannya saya ambil dari wawancara. Responden R03, mahasiswa Teknik Industri, bilang bagian tersulit adalah memilih angka penting dari paper tanpa salah kutip. Dia minta tiga hal: panduan langkah, contoh yang benar dan yang salah, dan daftar periksa untuk mencocokkan angka. Ketiganya saya jadikan bentuk K-V01. Satu responden memang belum mewakili semua, tapi itu titik awal yang nyata.
+:::
+
+## Angka yang benar belum tentu grafik yang jujur
+
+<p class="eyebrow">I · Intent</p>
+
+::: {.fig}
+![](images/05-01-01-k-v01-bar-vs-titik.png){width="800" fig-alt="Dua panel. Kiri: dua batang rata-rata sama tinggi di 75 dengan error bar. Kanan: titik data Metode X menyebar dari 62 sampai 88, titik Metode Y terbelah dua kelompok di sekitar 57 dan 92."}
+:::
+
+<p class="muted">Rata-rata kedua metode sama, 75,0 (data fiktif, n = 8). Batang menyembunyikan bahwa Metode Y membelah mahasiswa jadi dua kelompok. Grafik buatan AI diperiksa dengan cara yang sama, ditambah satu langkah: <b>cocokkan dulu setiap angka dengan sumbernya.</b></p>
+
+::: notes
+(± 1 menit) Pesan yang ingin saya tanamkan: angka yang benar belum tentu menghasilkan grafik yang jujur. Contoh kedua di K-V01: dua metode belajar, rata-ratanya sama-sama 75. Kalau cuma dilihat dari grafik batang di kiri, kesannya keduanya sama baik. Tapi begitu semua titik ditampilkan di kanan, kelihatan Metode Y membelah mahasiswa jadi dua kelompok, tidak ada yang nilainya dekat 75. Ini juga berlaku untuk grafik dari AI. AI bisa membuat infografik dalam hitungan detik, tapi juga bisa memotong sumbu atau menulis angka yang tidak ada di sumber. Jadi langkah pertamanya selalu sama: cocokkan angkanya dulu.
+:::
+
+## Tujuh prinsip, diuji pengguna di luar tim
+
+<p class="eyebrow">D · Design</p>
+
+:::: {.columns}
+::: {.column width="50%"}
+<p class="pr"><b>P1</b> Pesan dalam satu kalimat, maksimal tiga angka kunci</p>
+<p class="pr"><b>P2</b> Jenis visual sesuai pertanyaan; posisi dan panjang dulu</p>
+<p class="pr"><b>P3</b> Batang mulai dari nol, tanpa efek 3D</p>
+<p class="pr"><b>P4</b> Sampel kecil: tampilkan semua titik</p>
+:::
+
+::: {.column width="50%"}
+<p class="pr"><b>P5</b> Warna berfungsi dan ramah buta warna</p>
+<p class="pr"><b>P6</b> Buang yang tidak membawa informasi</p>
+<p class="pr"><b>P7</b> Caption, sumber, dan setiap angka bisa dilacak</p>
+<p class="muted">Plus 3 contoh, peta konsep, daftar periksa 7 butir, dan 4 soal berkunci.</p>
+:::
+::::
+
+<div class="ev">
+<div><b>U01</b> · mahasiswa STI<br>Soal 1–2 tanpa AI, memenuhi indikator nilai penuh</div>
+<div><b>U02</b> · Suci, Tim 08<br>4 dari 4 soal benar, baca sekitar 18 menit</div>
+<div><b>Review</b> · Fayza, Tim 10<br>12 catatan, semua dijawab; figur kami sendiri sempat melanggar P7</div>
+</div>
+
+::: notes
+(± 1 menit) Isinya tujuh prinsip, masing-masing ditautkan ke sumber: Rougier dan rekan untuk pesan, skala, dan caption, Cleveland dan McGill untuk pilihan encoding, Weissgerber untuk menampilkan titik data, dan Wong untuk warna. P7 tambahan dari tim kami: setiap angka harus bisa ditunjuk lokasinya di sumber. Ada tiga contoh, daftar periksa tujuh butir, dan empat soal latihan. Artefak ini sudah diuji dua pengguna di luar tim dan direview Fayza dari Tim 10. Review itu menemukan sesuatu yang memalukan tapi berguna: figur kami sendiri sempat melanggar butir tujuh karena caption-nya belum menyebut n. Sudah kami perbaiki. Dua pengguna belum cukup untuk klaim efektivitas umum, tapi cukup menunjukkan isinya bisa dipahami orang di luar tim.
+:::
+
+## Coba di grafik tugasmu berikutnya
+
+<p class="eyebrow">A · Action</p>
+
+<div class="step"><b>1.</b> Baca K-V01 di PR #25 repositori Triune, atau di portal tema 05 setelah di-merge</div>
+<div class="step"><b>2.</b> Sebelum mengumpulkan laporan atau slide, jalankan daftar periksa pada <b>satu</b> grafik terpenting</div>
+<div class="step"><b>3.</b> Grafik dari AI? Cocokkan dulu setiap angka dengan sumbernya. Angka yang tidak ditemukan tidak dipakai</div>
+<div class="step"><b>4.</b> Beri masukan lewat komentar di PR #25 atau GitHub Discussions</div>
+
+<p class="muted">github.com/azral1962/kipp-triune-academic-commons/pull/25</p>
+
+::: notes
+(± 1 menit) Ajakan saya kecil saja. Di tugas berikutnya, buka K-V01, lalu jalankan daftar periksa pada satu grafik, yang paling penting. Kalau grafiknya dibuat AI, cocokkan dulu angkanya dengan sumber sebelum mengurus tampilan, dan kalau angkanya tidak ketemu, jangan dipakai. Setelah itu beri masukan di PR 25 atau di Discussions, prinsip mana yang membantu dan mana yang membingungkan, karena itu yang akan saya pakai untuk revisi berikutnya. Grafik yang jujur itu bukan kerja tambahan, tapi cara supaya data kita sampai ke pembaca dengan benar. Terima kasih.
+:::
