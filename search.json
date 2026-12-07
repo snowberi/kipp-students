@@ -2243,6 +2243,41 @@
     "text": "Bobot dan nilai akhir UTS\n\n\n\n\n\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen belum tersedia dalam laporan ini\n\n\nSesi 1\n18%\nBelum tersedia\n\n\nSesi 2a\n18%\nBelum tersedia\n\n\nSesi 2b\n18%\nBelum tersedia\n\n\nSesi 3a\n18%\nBelum tersedia\n\n\nSesi 3b\n18%\nBelum tersedia\n\n\nTotal\n100%\nBelum dihitung\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Nilai akhir belum dihitung sampai nilai makalah dan kelima sesi tersedia. Komponen yang belum tersedia tidak dianggap nol dan bobot tidak dinormalisasi ulang. Rata-rata 2a/2b dan 3a/3b hanya ringkasan kasus, bukan komponen tambahan. Semua usulan penilaian AI memerlukan moderasi dosen.\n\nCatatan fasilitator\n\nNama laporan: hasil_2a_18225101.qmd.\nStatus: revisi administratif portofolio; seluruh giliran sesi tersedia disalin, konfirmasi tahap G khusus sesi 2a tidak tercatat.\nTarget: Elsa (K2-05), tokoh fiktif; ringkasan profil resmi dipisahkan dari dugaan mahasiswa.\nHasil: kesepahaman dan komitmen dalam simulasi; pelaksanaan belum diamati.\nKeterbatasan asesmen: profil resmi dibaca setelah sesi, jumlah giliran lebih singkat daripada panduan, dan deskriptor tingkat numerik tidak tersedia.\nPengumpulan laporan: mahasiswa mengunduh dan mengunggah QMD melalui portalnya sendiri; laporan ini belum dikirim ke portal."
   },
   {
+    "objectID": "portfolio/UAS/slide-taida-kv01_2.html#angkanya-benar.-grafiknya-menyesatkan.",
+    "href": "portfolio/UAS/slide-taida-kv01_2.html#angkanya-benar.-grafiknya-menyesatkan.",
+    "title": "Portfolio KIPP-2",
+    "section": "Angkanya benar. Grafiknya menyesatkan.",
+    "text": "Angkanya benar. Grafiknya menyesatkan.\n\nT · Target\n\n\n\n\n\nKiri: sumbu y mulai dari 77, Kelas B terlihat 3× lebih tinggi. Kanan: sumbu dari 0, selisih sebenarnya hanya sekitar 3,6%. Data fiktif, Contoh 1 K-V01. Target: mahasiswa bisa memeriksa grafik buatan sendiri maupun AI dengan 7 butir daftar periksa.\n\n\n(± 1 menit) Dua grafik ini memakai angka yang sama persis: rata-rata kuis Kelas A 78,4, Kelas B 81,2. Yang kiri dibuat dengan pengaturan bawaan Excel. Sumbunya mulai dari 77, jadi Kelas B kelihatan tiga kali lebih tinggi. Padahal selisihnya cuma sekitar 3,6 persen. Angkanya benar, hitungannya benar, tapi kesimpulan yang ditangkap pembaca salah. Ini problem akademik yang sering terjadi di laporan, poster, dan slide kita: kesalahannya bukan salah hitung, tapi salah sajian. Saya Natasha dari Tim 09. Target artefak saya, K-V01, adalah mahasiswa bisa memeriksa grafik, buatan sendiri atau buatan AI, dengan tujuh butir daftar periksa."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida-kv01_2.html#untuk-mahasiswa-yang-menyajikan-data-di-tugasnya",
+    "href": "portfolio/UAS/slide-taida-kv01_2.html#untuk-mahasiswa-yang-menyajikan-data-di-tugasnya",
+    "title": "Portfolio KIPP-2",
+    "section": "Untuk mahasiswa yang menyajikan data di tugasnya",
+    "text": "Untuk mahasiswa yang menyajikan data di tugasnya\n\nA · Audience\n\n\n\n\nPengguna utama: mahasiswa S1 yang membuat grafik untuk laporan praktikum, tugas besar, poster, dan slide. Cukup bisa membaca grafik batang dan garis, tanpa coding. Sekitar 30 menit baca, 20 menit latihan.\n\n\nPengguna kedua: pemilik S-V01, P-V01, dan C-V01, yang memakai daftar periksa K-V01 sebagai standar bersama tema 05.\n\n\n\n“Paling susah pas harus milih angka mana aja yang penting dari paper terus dimasukin ke satu halaman biar tetap enak dibaca dan nggak salah kutip datanya.”\n\n\nResponden R03, mahasiswa Teknik Industri 2025. Yang ia minta: panduan langkah, contoh benar dan keliru, daftar periksa angka. Ketiganya ada di K-V01.\n\n\n\n(± 1 menit) Siapa yang saya tuju? Mahasiswa S1 yang harus menyajikan data atau temuan paper: laporan praktikum, tugas besar, poster, slide. Prasyaratnya sengaja rendah, cukup bisa membaca grafik batang dan garis, tidak perlu coding. Kebutuhannya saya ambil dari wawancara. Responden R03, mahasiswa Teknik Industri, bilang bagian tersulit adalah memilih angka penting dari paper tanpa salah kutip. Dia minta tiga hal: panduan langkah, contoh yang benar dan yang salah, dan daftar periksa untuk mencocokkan angka. Ketiganya saya jadikan bentuk K-V01. Satu responden memang belum mewakili semua, tapi itu titik awal yang nyata."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida-kv01_2.html#angka-yang-benar-belum-tentu-grafik-yang-jujur",
+    "href": "portfolio/UAS/slide-taida-kv01_2.html#angka-yang-benar-belum-tentu-grafik-yang-jujur",
+    "title": "Portfolio KIPP-2",
+    "section": "Angka yang benar belum tentu grafik yang jujur",
+    "text": "Angka yang benar belum tentu grafik yang jujur\n\nI · Intent\n\n\n\n\n\nRata-rata kedua metode sama, 75,0 (data fiktif, n = 8). Batang menyembunyikan bahwa Metode Y membelah mahasiswa jadi dua kelompok. Grafik buatan AI diperiksa dengan cara yang sama, ditambah satu langkah: cocokkan dulu setiap angka dengan sumbernya.\n\n\n(± 1 menit) Pesan yang ingin saya tanamkan: angka yang benar belum tentu menghasilkan grafik yang jujur. Contoh kedua di K-V01: dua metode belajar, rata-ratanya sama-sama 75. Kalau cuma dilihat dari grafik batang di kiri, kesannya keduanya sama baik. Tapi begitu semua titik ditampilkan di kanan, kelihatan Metode Y membelah mahasiswa jadi dua kelompok, tidak ada yang nilainya dekat 75. Ini juga berlaku untuk grafik dari AI. AI bisa membuat infografik dalam hitungan detik, tapi juga bisa memotong sumbu atau menulis angka yang tidak ada di sumber. Jadi langkah pertamanya selalu sama: cocokkan angkanya dulu."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida-kv01_2.html#tujuh-prinsip-diuji-pengguna-di-luar-tim",
+    "href": "portfolio/UAS/slide-taida-kv01_2.html#tujuh-prinsip-diuji-pengguna-di-luar-tim",
+    "title": "Portfolio KIPP-2",
+    "section": "Tujuh prinsip, diuji pengguna di luar tim",
+    "text": "Tujuh prinsip, diuji pengguna di luar tim\n\nD · Design\n\n\n\n\nP1 Pesan dalam satu kalimat, maksimal tiga angka kunci\n\n\nP2 Jenis visual sesuai pertanyaan; posisi dan panjang dulu\n\n\nP3 Batang mulai dari nol, tanpa efek 3D\n\n\nP4 Sampel kecil: tampilkan semua titik\n\n\n\nP5 Warna berfungsi dan ramah buta warna\n\n\nP6 Buang yang tidak membawa informasi\n\n\nP7 Caption, sumber, dan setiap angka bisa dilacak\n\n\nPlus 3 contoh, peta konsep, daftar periksa 7 butir, dan 4 soal berkunci.\n\n\n\n\nU01 · mahasiswa STISoal 1–2 tanpa AI, memenuhi indikator nilai penuh\n\n\nU02 · Suci, Tim 084 dari 4 soal benar, baca sekitar 18 menit\n\n\nReview · Fayza, Tim 1012 catatan, semua dijawab; figur kami sendiri sempat melanggar P7\n\n\n\n(± 1 menit) Isinya tujuh prinsip, masing-masing ditautkan ke sumber: Rougier dan rekan untuk pesan, skala, dan caption, Cleveland dan McGill untuk pilihan encoding, Weissgerber untuk menampilkan titik data, dan Wong untuk warna. P7 tambahan dari tim kami: setiap angka harus bisa ditunjuk lokasinya di sumber. Ada tiga contoh, daftar periksa tujuh butir, dan empat soal latihan. Artefak ini sudah diuji dua pengguna di luar tim dan direview Fayza dari Tim 10. Review itu menemukan sesuatu yang memalukan tapi berguna: figur kami sendiri sempat melanggar butir tujuh karena caption-nya belum menyebut n. Sudah kami perbaiki. Dua pengguna belum cukup untuk klaim efektivitas umum, tapi cukup menunjukkan isinya bisa dipahami orang di luar tim."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida-kv01_2.html#coba-di-grafik-tugasmu-berikutnya",
+    "href": "portfolio/UAS/slide-taida-kv01_2.html#coba-di-grafik-tugasmu-berikutnya",
+    "title": "Portfolio KIPP-2",
+    "section": "Coba di grafik tugasmu berikutnya",
+    "text": "Coba di grafik tugasmu berikutnya\n\nA · Action\n\n\n1. Baca K-V01 di PR #25 repositori Triune, atau di portal tema 05 setelah di-merge\n\n\n2. Sebelum mengumpulkan laporan atau slide, jalankan daftar periksa pada satu grafik terpenting\n\n\n3. Grafik dari AI? Cocokkan dulu setiap angka dengan sumbernya. Angka yang tidak ditemukan tidak dipakai\n\n\n4. Beri masukan lewat komentar di PR #25 atau GitHub Discussions\n\n\ngithub.com/azral1962/kipp-triune-academic-commons/pull/25\n\n\n(± 1 menit) Ajakan saya kecil saja. Di tugas berikutnya, buka K-V01, lalu jalankan daftar periksa pada satu grafik, yang paling penting. Kalau grafiknya dibuat AI, cocokkan dulu angkanya dengan sumber sebelum mengurus tampilan, dan kalau angkanya tidak ketemu, jangan dipakai. Setelah itu beri masukan di PR 25 atau di Discussions, prinsip mana yang membantu dan mana yang membingungkan, karena itu yang akan saya pakai untuk revisi berikutnya. Grafik yang jujur itu bukan kerja tambahan, tapi cara supaya data kita sampai ke pembaca dengan benar. Terima kasih."
+  },
+  {
     "objectID": "portfolio/UAS/index.html",
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
@@ -6259,6 +6294,55 @@
     "title": "Refleksi Individual",
     "section": "[Nama — NIM]",
     "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kv01_1.html",
+    "href": "portfolio/UAS/paper-taida-kv01_1.html",
+    "title": "K-V01 Prinsip Komunikasi Visual Ilmiah",
+    "section": "",
+    "text": "Seorang mahasiswa membandingkan rata-rata nilai kuis dua kelas (78,4 dan 81,2) dengan grafik batang Excel yang sumbu y-nya mulai dari 77. Batang Kelas B terlihat tiga kali lebih tinggi, padahal selisih nilainya hanya sekitar 3,6%. Angkanya benar, tetapi grafiknya menyampaikan kesimpulan yang salah. Contoh fiktif ini adalah Contoh 1 di K-V01 Prinsip Komunikasi Visual Ilmiah, artefak pengetahuan Tim 09 di Triune Academic Commons. Paper ini memperkenalkan K-V01 dengan kerangka TAIDA (Target, Audience, Intent, Design, Action)."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kv01_1.html#target-problem-akademik-yang-ingin-diubah",
+    "href": "portfolio/UAS/paper-taida-kv01_1.html#target-problem-akademik-yang-ingin-diubah",
+    "title": "K-V01 Prinsip Komunikasi Visual Ilmiah",
+    "section": "1 Target: problem akademik yang ingin diubah",
+    "text": "1 Target: problem akademik yang ingin diubah\nBanyak mahasiswa membuat grafik dengan pengaturan bawaan Excel, Google Sheets, atau Canva, lalu langsung memakainya. Rougier, Droettboom, dan Bourne (2014) menjadikan ini aturan tersendiri: jangan percaya pengaturan bawaan, karena pengaturan itu tidak tahu pesan yang mau disampaikan. Akibatnya banyak kesalahan grafik bukan salah hitung, melainkan salah sajian: sumbu dipotong, rata-rata tanpa sebaran data, pie chart 3D untuk selisih tipis, warna merah-hijau, dan grafik tanpa caption. AI menambah masalah, karena infografik buatan AI bisa memotong sumbu atau memuat angka yang tidak ada di sumber. Responden wawancara R03 (mahasiswa Teknik Industri 2025) mengalami keduanya: salah menyalin angka dari paper, dan ringkasan AI yang memuat angka berbeda dari teks asli.\nTarget K-V01: mahasiswa mampu memeriksa grafik buatan sendiri maupun buatan AI dengan tujuh butir daftar periksa, lalu menunjuk bagian yang menyesatkan beserta alasannya."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kv01_1.html#audience-siapa-yang-dituju",
+    "href": "portfolio/UAS/paper-taida-kv01_1.html#audience-siapa-yang-dituju",
+    "title": "K-V01 Prinsip Komunikasi Visual Ilmiah",
+    "section": "2 Audience: siapa yang dituju",
+    "text": "2 Audience: siapa yang dituju\nPengguna utama adalah mahasiswa S1 yang menyajikan data atau temuan paper dalam laporan praktikum, tugas besar, poster, atau slide. Prasyaratnya rendah: bisa membaca grafik batang dan garis, serta tahu arti rata-rata dan simpangan baku, tanpa perlu coding. Waktu belajarnya sekitar 30 menit membaca dan 20 menit latihan. Bentuk K-V01 mengikuti permintaan responden R03: panduan langkah yang bisa diikuti sendiri, contoh visual benar dan keliru, serta daftar periksa untuk mencocokkan angka dengan paper."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kv01_1.html#intent-pesan-yang-ingin-ditanamkan",
+    "href": "portfolio/UAS/paper-taida-kv01_1.html#intent-pesan-yang-ingin-ditanamkan",
+    "title": "K-V01 Prinsip Komunikasi Visual Ilmiah",
+    "section": "3 Intent: pesan yang ingin ditanamkan",
+    "text": "3 Intent: pesan yang ingin ditanamkan\nPesan utamanya: angka yang benar belum tentu menghasilkan grafik yang jujur. Grafik buatan AI diperiksa dengan cara yang sama, ditambah satu langkah di awal: cocokkan dulu setiap angka dengan sumbernya. K-V01 juga terbuka soal batasnya. Tujuh prinsipnya adalah rangkuman Tim 09 dari enam sumber, bukan standar baku, dan artefak ini tidak membahas cara teknis membuat grafik (S-V01), desain presentasi (K-V02), maupun uji statistik."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kv01_1.html#design-isi-k-v01-dan-cara-mengujinya",
+    "href": "portfolio/UAS/paper-taida-kv01_1.html#design-isi-k-v01-dan-cara-mengujinya",
+    "title": "K-V01 Prinsip Komunikasi Visual Ilmiah",
+    "section": "4 Design: isi K-V01 dan cara mengujinya",
+    "text": "4 Design: isi K-V01 dan cara mengujinya\n\n\n\n\n\n\n\n\nPrinsip\nIsi singkat\nDasar utama\n\n\n\n\nP1\nTulis pesan figur dalam satu kalimat; pilih maksimal tiga angka kunci\nRougier dkk. (2014)\n\n\nP2\nPilih jenis visual sesuai pertanyaan; bandingkan nilai lewat posisi atau panjang\nCleveland & McGill (1984)\n\n\nP3\nGrafik batang mulai dari nol, tanpa efek 3D\nRougier dkk. (2014)\n\n\nP4\nUntuk sampel kecil, tampilkan semua titik data\nWeissgerber dkk. (2015)\n\n\nP5\nWarna punya fungsi dan ramah buta warna\nWong (2011)\n\n\nP6\nBuang elemen yang tidak membawa informasi\nRougier dkk. (2014)\n\n\nP7\nCaption dan sumber wajib; setiap angka bisa ditunjuk lokasinya di sumber\nRumusan Tim 09\n\n\n\nPrinsip itu diterapkan lewat tiga contoh (sumbu terpotong, rata-rata sama dengan sebaran berbeda, dan pemeriksaan visual buatan AI), peta konsep, daftar periksa tujuh butir, dan empat soal berkunci.\nK-V01 sudah diuji dan direview. U01, mahasiswa STI di luar Tim 09 dan 10, mengerjakan Soal 1 dan 2 tanpa AI dan memenuhi indikator nilai penuh. U02, Suci dari Tim 08, menjawab keempat soal dengan benar setelah membaca sekitar 18 menit. Review Fayza (Tim 10) menghasilkan dua belas catatan, dan setiap catatan dijawab dengan perbaikan atau penjelasan. Salah satunya menemukan bahwa figur K-V01 sendiri sempat melanggar butir 7 daftar periksanya karena caption belum menyebut n dan arti error bar. Dua pengguna dan satu review belum cukup untuk mengklaim efektivitas secara umum, tetapi menunjukkan bahwa isinya bisa dipahami pengguna di luar tim. AI (Claude) membantu review draf dan revisi; DOI rujukan dan hasil revisi AI diperiksa ulang oleh penulis."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kv01_1.html#action-apa-yang-bisa-dilakukan-sekarang",
+    "href": "portfolio/UAS/paper-taida-kv01_1.html#action-apa-yang-bisa-dilakukan-sekarang",
+    "title": "K-V01 Prinsip Komunikasi Visual Ilmiah",
+    "section": "5 Action: apa yang bisa dilakukan sekarang",
+    "text": "5 Action: apa yang bisa dilakukan sekarang\n\nBaca K-V01 di pull request #25 repositori Triune, atau di portal tema 05 setelah di-merge.\nSebelum mengumpulkan laporan atau slide berikutnya, jalankan daftar periksa pada satu grafik terpenting.\nUntuk grafik buatan AI, cocokkan dulu setiap angka dengan sumbernya.\nBeri masukan lewat komentar di PR #25 atau GitHub Discussions."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida-kv01_1.html#daftar-pustaka",
+    "href": "portfolio/UAS/paper-taida-kv01_1.html#daftar-pustaka",
+    "title": "K-V01 Prinsip Komunikasi Visual Ilmiah",
+    "section": "Daftar Pustaka",
+    "text": "Daftar Pustaka\nCleveland, W. S., & McGill, R. (1984). Graphical perception: Theory, experimentation, and application to the development of graphical methods. Journal of the American Statistical Association, 79(387), 531–554. https://doi.org/10.1080/01621459.1984.10478080\nRougier, N. P., Droettboom, M., & Bourne, P. E. (2014). Ten simple rules for better figures. PLOS Computational Biology, 10(9), e1003833. https://doi.org/10.1371/journal.pcbi.1003833\nTim 09. (2026). K-V01 Prinsip komunikasi visual ilmiah [Artefak pengetahuan, draf]. KIPP Triune Academic Commons. https://github.com/azral1962/kipp-triune-academic-commons/pull/25\nWeissgerber, T. L., Milic, N. M., Winham, S. J., & Garovic, V. D. (2015). Beyond bar and line graphs: Time for a new data presentation paradigm. PLOS Biology, 13(4), e1002128. https://doi.org/10.1371/journal.pbio.1002128\nWong, B. (2011). Points of view: Color blindness. Nature Methods, 8, 441. https://doi.org/10.1038/nmeth.1618"
   },
   {
     "objectID": "portfolio/UTS/hasil_1.html",
