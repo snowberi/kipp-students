@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -18,8 +18,87 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Communication design
 
-{{< include ../includes/evidence-template.md >}}
+**Konteks:** kelanjutan koordinasi pembagian tugas kelompok UAS KIPP (Natasha Aurellia, NIM 18225101, STI ITB 2025, kelas K1) pada 8 Desember 2026 malam untuk menyusun pesan pengingat penggunaan tabel tiga kolom (`Bagian`, `PIC`, `Status`) tanpa menambah beban koordinasi atau membuat anggota merasa diawasi.
+
+| Person | Character / role | Authority | Current state | Desired state |
+|---|---|---|---|---|
+| Aku | Anggota dan pengusul tabel | Menyusun usulan dan draf pesan | Menyiapkan komunikasi | Mampu menjelaskan aturan secara jelas |
+| R | Ketua kelompok | Mengoordinasikan dan mengonfirmasi kesepakatan | Menginginkan koordinasi praktis | Memahami manfaat dan batas usulan |
+| A | Anggota kelompok | Menentukan komitmen tugasnya sendiri | Membutuhkan kejelasan PIC dan pembaruan ringan | Memahami cara memperbarui status saat berubah |
+| D | Anggota kelompok | Menentukan komitmen tugasnya sendiri | Mempertimbangkan beban tambahan dan tenggat | Merasa aman menyampaikan keberatan dan kesiapan |
+
+**Objective:** menghasilkan pesan singkat yang menjelaskan penggunaan tabel tiga kolom, meminta konfirmasi anggota, dan membuka ruang keberatan tanpa menganggap usulan sudah disetujui sepihak.
+
+| Tugas | AI role | Human responsibility |
+|---|---|---|
+| Menata struktur pesan | Pattern assistant | Menentukan tujuan dan konteks |
+| Menyusun draf pengingat | Language assistant | Memastikan fakta, tone, dan batas usulan |
+| Memeriksa potensi salah tafsir | Review assistant | Menilai kecocokan dengan hubungan anggota |
+| Menentukan PIC dan menyetujui aturan | Tidak digunakan | Keputusan bersama anggota |
+| Mengirim pesan dan menangani keberatan | Tidak digunakan | Aku dan anggota berkomunikasi langsung |
+
+## Prompt dan output
+
+**Prompt yang digunakan untuk penyusunan draf:**
+
+> Susun pesan WhatsApp bahasa Indonesia yang singkat dan santai untuk mengusulkan penggunaan tabel pembagian tugas UAS KIPP dengan tiga kolom: bagian tugas, PIC, dan status. Status diperbarui hanya ketika ada perubahan. Jangan menganggap anggota sudah setuju, jangan menetapkan PIC atau deadline sendiri, jangan menyalahkan anggota, dan beri ruang menyampaikan keberatan. Gunakan hanya informasi tersebut.
+
+**Output AI (draf pesan):**
+
+> Teman-teman, gimana kalau kita pakai tabel sederhana berisi bagian tugas, PIC, dan status supaya pembagian kerja lebih jelas? Status cukup diperbarui kalau ada perubahan. Kalau ada kendala atau merasa tabel ini malah menambah pekerjaan, boleh disampaikan ya. Menurut kalian, cara ini cocok nggak buat tugas kita?
+
+## Human revision
+
+Berikut perubahan yang dilakukan setelah memeriksa draf sebelum pesan dikirim ke grup pada 8 Desember 2026:
+
+| Output AI | Revisi manusia | Alasan |
+|---|---|---|
+| “Teman-teman, gimana kalau kita pakai tabel sederhana” | “Guys, aku mau usul kita coba tabel tiga kolom buat tugas KIPP.” | Lebih langsung dan tetap berupa usulan |
+| “Status cukup diperbarui kalau ada perubahan.” | “Update status kalau ada perubahan aja, nggak perlu setiap hari.” | Mengurangi kemungkinan dianggap sebagai kewajiban laporan harian |
+| “Kalau ada kendala atau merasa tabel ini malah menambah pekerjaan” | “Kalau formatnya terasa ribet, bilang aja biar kita sesuaikan.” | Membuka ruang keberatan dengan bahasa ringkas |
+| “Menurut kalian, cara ini cocok nggak buat tugas kita?” | “Menurut kalian, bisa kita coba untuk tugas ini dulu nggak?” | Membatasi scope pada satu tugas dan meminta persetujuan eksplisit |
+
+**Pesan final yang dikirim:**
+
+> Guys, aku mau usul kita coba tabel tiga kolom buat tugas KIPP: bagian, PIC, sama status. Update status kalau ada perubahan aja, nggak perlu setiap hari. Kalau formatnya terasa ribet, bilang aja biar kita sesuaikan. Menurut kalian, bisa kita coba untuk tugas ini dulu nggak?
+
+**Review manusia dan response:** setelah pesan dikirim pada 8 Desember 2026 pukul 19.35 WIB di grup WhatsApp, R menyambut baik pembaruan berbasis perubahan status agar tidak perlu menagih satu per satu, A memastikan pembaruan cukup saat berpindah tahap, dan D meminta kepastian waktu masuk materi menjelang penggabungan sehingga disepakati uji coba pada satu siklus tugas berikutnya.
+
+## Privacy, authority, dan alasan berhenti
+
+- Tidak ada nama lengkap, NIM, nomor telepon, tangkapan layar chat pribadi, atau isi percakapan anggota yang dimasukkan ke prompt; inisial hanya dipakai di catatan portofolio untuk menyamarkan identitas.
+- AI tidak memiliki authority untuk menetapkan PIC, menentukan tenggat, atau menyatakan bahwa kelompok sudah sepakat.
+- Risiko utama pesan terdengar seperti instruksi sepihak atau menambah beban pelaporan diantisipasi dengan membatasi scope pada satu tugas, memakai bahasa usulan, dan membuka ruang penyesuaian.
+- Chatbot otomatis, analisis karakter dari chat, maupun balasan otomatis oleh AI tidak digunakan karena koordinasi kelompok kecil membutuhkan komunikasi langsung saat muncul keberatan atau penyesuaian.
+- Penggunaan AI dihentikan setelah draf dan pemeriksaan bahasa tersedia; keputusan mengirim pesan, revisi akhir, dan tindak lanjut percakapan dilakukan sendiri.
+
+## Evidence
+
+| Evidence | Isi |
+|---|---|
+| E1 — Persons, characters, objective, state | Pemetaan peran, kewenangan, dan kondisi R, A, D, serta aku pada koordinasi 8 Desember 2026 |
+| E2 — AI role, prompt/output, human revision | Prompt, output awal AI, tabel revisi manusia, pesan final, dan tanggapan anggota |
+| E3 — Privacy/authority/risk review | Batasan privasi, authority, mitigasi risiko, dan alasan berhenti menggunakan AI |
+| Evidence pendukung | Log prompt dan revisi draf, pesan terkirim di grup WhatsApp pada 8 Desember 2026 (nama disamarkan), serta catatan respons anggota |
+
+## Refleksi
+
+AI dapat membantu menyusun kerangka kalimat secara cepat, tetapi ketepatan bahasa tetap harus diuji terhadap konteks relasi dan batas kerja anggota kelompok. Menjaga AI tetap di luar keputusan, pengiriman pesan, dan penanganan keberatan membuat tanggung jawab koordinasi tetap berada pada manusia. Pada langkah berikutnya, aku akan memantau penerapan usulan yang disepakati dan menyesuaikan alur apabila muncul kendala baru selama pengerjaan.
+
+## Penggunaan AI
+
+Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan struktur bagian, keselarasan pemetaan peran serta batasan AI, dan konsistensi bahasa percakapan. Pada draf awal, AI sempat menyarankan kalimat penutup yang terlalu umum; bagian tersebut disesuaikan menjadi pertanyaan terbuka yang menguji kesediaan mencoba pada satu tugas secara langsung.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan berdasarkan evidence |
+|---|---:|---|
+| Person & Character | 4 | Peran, kewenangan, dan kondisi aku, R, A, serta D dipetakan jelas dengan batas otoritas AI yang tegas. |
+| Objective & State | 3 | Tujuan pesan, batasan usulan, serta tanggapan anggota pada 8 Desember 2026 terdokumentasi jelas, meski masih berbasis ringkasan catatan tanpa lampiran mentah. |
+| Repertoire, Language & AI | 4 | Prompt, output awal, tabel revisi manusia, dan penyesuaian terhadap saran awal AI dirumuskan jelas dengan bahasa yang konsisten. |
+| Response & Adaptation | 3 | Draf awal AI direvisi menjadi kalimat yang lebih ringkas dan eksplisit dalam meminta uji coba satu tugas, lalu ditindaklanjuti sesuai respons anggota. |
+| Agreement, Action & Relationship | 3 | Privasi dan ruang keberatan anggota dijaga sambil mengarahkan tindak lanjut koordinasi pada kesepakatan bersama. |
+
+**Total: 17/20 — Lanjut.**
