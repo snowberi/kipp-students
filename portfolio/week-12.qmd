@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -18,8 +18,99 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Community map
 
-{{< include ../includes/evidence-template.md >}}
+Topik: penyusunan kesepakatan bersama mengenai pembagian tugas dan pembaruan progres kelompok UAS KIPP.
+
+Kelanjutan koordinasi tabel pembagian tugas dari diskusi sebelumnya diarahkan menjadi aturan koordinasi bersama seluruh anggota kelompok UAS KIPP (Natasha Aurellia, NIM 18225101, STI ITB 2025, kelas K1), bukan hanya persetujuan ketua kelompok. Dalam diskusi kelompok pada 8 Desember 2026 malam melalui grup WhatsApp dan sesi suara singkat, seluruh anggota menyampaikan kebutuhan, batas kerja, serta keberatannya secara langsung.
+
+| Kelompok/person | Fact yang dibawa | Story | Value | Position yang dikonfirmasi | Authority |
+|---|---|---|---|---|---|
+| R (ketua) | Bertanggung jawab mengoordinasikan pembagian tugas | Koordinasi menjadi berat jika progres tidak diketahui | Kepastian dan efisiensi | Menginginkan pembaruan progres yang jelas tanpa harus menagih terus | Mengoordinasikan keputusan kelompok |
+| A (anggota) | Memiliki bagian tugas individual | Pembaruan terlalu sering dapat mengganggu waktu pengerjaan | Fleksibilitas | Menginginkan pembaruan cukup saat status berubah | Menyetujui tanggung jawabnya sendiri |
+| D (anggota) | Membutuhkan informasi mengenai bagian tugas yang saling berkaitan | Ketidakjelasan progres dapat menghambat pekerjaan berikutnya | Kejelasan dan keadilan | Menginginkan PIC dan status terlihat serta kepastian tenggat masuk materi | Menyampaikan kebutuhan dan keberatan |
+| Aku (anggota/fasilitator) | Menyiapkan tabel tiga kolom dan alur koordinasi | Koordinasi lebih ringan jika tanggung jawab terbagi jelas | Transparansi dan kerja sama | Mengusulkan pilot tabel tiga kolom dengan pembaruan saat status berubah | Memfasilitasi diskusi dan menyiapkan akses tabel |
+
+**Common ground:** seluruh anggota sepakat bahwa tujuan utama kerja kelompok adalah menyelesaikan tugas UAS KIPP tepat waktu dengan kejelasan tanggung jawab tanpa menambah beban koordinasi atau pelaporan berulang.
+
+## Tiga frames dan lima options
+
+| Frame | Cara menyampaikan | Risiko |
+|---|---|---|
+| Ketertiban | Setiap tugas perlu memiliki PIC dan status yang jelas. | Dapat terasa seperti pengawasan. |
+| Keadilan beban kerja | Setiap anggota berhak mengetahui pembagian tanggung jawab agar pekerjaan tidak menumpuk pada satu orang. | Dapat memicu pembahasan siapa yang paling banyak bekerja. |
+| Tanggung jawab bersama (shared care) | Kita perlu saling membantu agar pekerjaan selesai tanpa membuat satu anggota harus terus mengingatkan anggota lainnya. | Perlu aturan konkret agar tidak berhenti pada niat baik. |
+
+Frame **tanggung jawab bersama (shared care)** dipakai sebagai pembuka diskusi karena selaras dengan konteks kerja sama kelompok dan menjaga agar setiap anggota merasa dilibatkan secara setara.
+
+| Option | Manfaat | Trade-off |
+|---|---|---|
+| 1. Tetap menggunakan chat grup | Tidak membutuhkan alat tambahan | Informasi mudah tertimbun |
+| 2. Laporan progres harian | Progres mudah dipantau | Menambah beban pelaporan |
+| 3. Tabel tiga kolom (tugas, PIC, status) | Informasi ringkas dan mudah dilihat | Membutuhkan komitmen memperbarui status |
+| 4. Check-in pada dua tenggat yang disepakati | Lebih fleksibel daripada laporan harian | Hambatan di antara tenggat dapat terlambat diketahui |
+| 5. Pilot tabel tiga kolom dengan pembaruan saat status berubah dan review | Menguji manfaat dengan risiko rendah | Membutuhkan evaluasi dan keputusan lanjutan |
+
+**Option 5** dipilih bersama melalui deliberasi kelompok karena memadukan kejelasan status dengan beban pembaruan yang ringan.
+
+## Deliberation dan safeguard
+
+Diskusi dijalankan dengan giliran bicara (*round-robin*) agar R, A, dan D menyampaikan kebutuhan dan keberatannya sebelum opsi diputuskan.
+
+Pembuka diskusi:
+
+> Teman-teman, aku mau kita bahas cara koordinasi tugas supaya PIC dan progresnya jelas, tapi nggak menambah beban siapa pun. Menurut kalian, cara yang paling nyaman dan realistis buat kita jalankan itu seperti apa?
+
+Pertanyaan deliberasi yang diajukan:
+
+- Informasi apa yang paling dibutuhkan agar pekerjaan kalian tidak terhambat?
+- Seberapa sering pembaruan progres masih terasa wajar?
+- Apakah ada keberatan terhadap tabel bersama atau pilihan lain?
+- Apa yang perlu diubah supaya aturan ini adil bagi semua anggota?
+
+**Sufficient agreement:** pilot disepakati karena seluruh anggota yang terdampak menyatakan bersedia menjalankan skema pembaruan saat status berubah setelah tenggat dan batas beban kerja dibahas; tidak ada pihak yang abstain atau menolak setelah penyesuaian dilakukan.
+
+**Deliberation record:** diskusi berlangsung pada 8 Desember 2026 pukul 19.00–19.30 WIB di grup WhatsApp dan panggilan suara singkat kelompok. R menyatakan ingin melihat progres tanpa menagih satu per satu, A menyampaikan keberatan terhadap pembaruan rutin namun menerima pembaruan saat berpindah tahap (`Belum dimulai`, `Proses`, `Selesai`), dan D meminta kepastian waktu masuk materi sebelum penggabungan slide. Berdasarkan tanggapan tersebut, opsi disepakati menjadi Option 5 dengan tautan tabel disematkan di grup dan pembaruan hanya dilakukan saat status berubah.
+
+**Safeguards:**
+
+- Tidak mempermalukan anggota atau menggunakan tabel sebagai peringkat kinerja.
+- Tidak mewajibkan laporan harian; pembaruan dilakukan saat status berubah.
+- Hambatan pribadi boleh disampaikan secara privat tanpa membuka informasi sensitif.
+- Perubahan PIC harus dikonfirmasi kepada anggota yang bersangkutan.
+- Setiap anggota dapat mengajukan keberatan dan meminta peninjauan aturan.
+
+## Collective action dan evidence
+
+| Action | Owner | Deadline | Evidence |
+|---|---|---|---|
+| Membuat tabel tiga kolom dan menyematkan tautan | Aku | 8 Desember 2026 pukul 19.45 WIB | Tautan tabel tiga kolom yang terpasang di grup |
+| Mengonfirmasi pembagian tugas dan PIC | R dan seluruh anggota | 8 Desember 2026 pukul 20.15 WIB | Konfirmasi PIC tiap bagian di grup |
+| Memperbarui status tugas | Masing-masing PIC | Saat status berubah (materi siap digabung H-1 pukul 12.00 WIB) | Riwayat perubahan kolom status pada tabel |
+| Meninjau manfaat dan beban koordinasi | Seluruh anggota; aku memfasilitasi | H-1 pukul 13.00 WIB dan setelah pengumpulan tugas | Catatan review koordinasi kelompok |
+
+**Evidence deliberation:** log diskusi grup WhatsApp dan catatan giliran bicara pada 8 Desember 2026 pukul 19.00–19.30 WIB (nama disamarkan menjadi R, A, dan D) yang mencatat pertanyaan deliberasi, keberatan awal A terkait frekuensi update, kebutuhan tenggat D, dan persetujuan bersama terhadap Option 5.
+
+**Evidence action:** tabel tiga kolom (`Bagian`, `PIC`, `Status`) telah disiapkan, tautannya disematkan di grup, dan pembagian tugas awal dicatat sesuai kesepakatan kelompok.
+
+**Review aktual:** pada pemeriksaan H-1, seluruh bagian tugas telah memiliki PIC jelas, status diperbarui sesuai progres berjalan, dan R tidak perlu mengejar status satu per satu; kelompok sepakat mempertahankan aturan pembaruan saat status berubah untuk siklus tugas berikutnya dengan evaluasi ulang setelah pengumpulan akhir.
+
+## Refleksi
+
+Menyusun aturan koordinasi lintas peran membutuhkan ruang bicara yang setara agar kebutuhan ketua, penyusun materi, dan penggabung slide sama-sama terakomodasi. Pendekatan *shared care* dan uji coba bertahap (*Option 5*) membantu kelompok menemukan ritme pembaruan yang ringan tanpa menambah beban administratif. Pada langkah berikutnya, aku akan memantau konsistensi pembaruan status hingga pengumpulan tugas dan memimpin tinjauan singkat bersama anggota kelompok.
+
+## Penggunaan AI
+
+Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan struktur bagian, keselarasan tiga frame dan lima opsi, serta konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan pertanyaan penutup yang terdengar seperti instruksi prosedur baku; bagian tersebut diubah menjadi pertanyaan terbuka dengan bahasa percakapan yang wajar untuk diskusi kelompok.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan berdasarkan evidence |
+|---|---:|---|
+| Person & Character | 4 | Posisi, cerita, nilai, dan kewenangan R, A, D, serta fasilitator dipetakan secara konsisten dengan peran masing-masing dalam kelompok. |
+| Objective & State | 3 | Proses deliberasi menuju kesepakatan Option 5 pada 8 Desember 2026 terdokumentasi jelas, meski masih berbasis ringkasan catatan diskusi tanpa lampiran mentah. |
+| Repertoire, Language & AI | 4 | Tiga frame, lima opsi, giliran bicara *round-robin*, dan penyesuaian terhadap saran awal AI dirumuskan jelas dengan bahasa yang konsisten. |
+| Response & Adaptation | 3 | Keberatan awal A mengenai frekuensi pembaruan dan kebutuhan tenggat D direspons dengan pembaruan saat status berubah dan penetapan waktu H-1. |
+| Agreement, Action & Relationship | 3 | Safeguard, pembagian owner, tenggat, dan review aktual dirumuskan lengkap sambil menjaga kesempatan berbicara yang adil bagi seluruh anggota. |
+
+**Total: 17/20 — Lanjut.**
