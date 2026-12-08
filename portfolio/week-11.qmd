@@ -1,25 +1,75 @@
 ---
-title: "Multi-Person Negotiation Challenge"
-week: 11
-status: "Belum dimulai"
-self_score: "—"
+title: "Action & Agreement Challenge"
+week: 10
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
-categories: [Negotiation, Stakeholder]
+description: "Barrier, authority, negotiation, agreement, dan action evidence."
+categories: [TAIDA, Action]
 ---
 
 ## Kompetensi target
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
 
 ## Evidence wajib
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+- Barrier dan authority map.
+- Options dan trade-off yang dibahas.
+- Agreement dengan owner/deadline serta bukti action atau review.
 
 {{< include ../includes/evidence-template.md >}}
+
+## Desire–action gap dan authority map
+
+Meskipun R (ketua kelompok UAS KIPP) pada Week 09 telah menyatakan ingin melihat progres bagian tugas secara terpusat tanpa harus mengejar anggota satu per satu, penerapan tabel status tiga kolom (`Bagian`, `PIC`, dan `Status`) belum langsung berjalan. Kendala utamanya bukan penolakan terhadap ide, melainkan celah antara keinginan dan tindakan nyata: anggota belum terbiasa memperbarui status sendiri, format kolom dan aturan update belum disepakati bersama, serta tautan tabel belum dibagikan ke ruang kerja kelompok.
+
+| Barrier | Person dengan authority | Respons / peran dalam keputusan |
+|---|---|---|
+| Kesepakatan alur dan aturan update status | R (ketua kelompok) | Menyetujui mekanisme koordinasi dan menetapkan aturan pembaruan status |
+| Pembaruan status bagian tugas saat berjalan | A, D, dan anggota PIC masing-masing bagian | Memperbarui kolom `Status` bagian sendiri saat ada perubahan progres |
+| Penyiapan struktur dan tautan tabel bersama | Aku | Menyiapkan tabel tiga kolom, mengatur hak akses edit, dan membagikan ke grup |
+| Kesiapan akses sebelum mulai mengerjakan | Seluruh anggota kelompok | Memastikan tabel dapat dibuka dan diedit tanpa hambatan teknis |
+
+Membawa aturan langsung ke seluruh anggota tanpa menyelaraskan mekanisme dan batas tanggung jawab bersama R berisiko membuat aturan tidak dijalankan; karena itu, kesepakatan awal difokuskan bersama R sebelum dibagikan ke anggota lain.
+
+## Options dan trade-off
+
+1. **Uji coba pada satu tugas kelompok berikutnya (durasi singkat, 3 bagian inti):** risiko dan beban koordinasi rendah, mudah diukur dampaknya, tetapi cakupan bukti masih terbatas pada satu siklus tugas.
+2. **Penerapan langsung untuk seluruh tugas hingga akhir semester:** cakupan lebih luas, tetapi berisiko menimbulkan kelelahan pembaruan status apabila alur update belum terbiasa.
+3. **Catatan status manual di chat tanpa tabel bersama:** cepat dibuat, tetapi tidak menjawab masalah informasi progres yang tersebar dan sulit dipantau sekilas.
+
+Bersama R, dipilih **opsi 1 (uji coba pada satu tugas kelompok berikutnya dengan tabel tiga kolom)** karena paling seimbang antara kemudahan adopsi dan kejelasan bukti apakah koordinasi terasa lebih ringan.
+
+## Negosiasi, agreement eksplisit, dan action evidence
+
+Dalam percakapan pada 7 Desember 2026 melalui WhatsApp dengan R, sempat muncul kekhawatiran bahwa anggota lupa memperbarui status setelah selesai mengerjakan bagiannya. Sebagai adaptasi, disepakati bahwa setiap PIC memperbarui status bagiannya sendiri (`Belum dimulai` → `Proses` → `Selesai`) tepat saat berpindah tahap, sementara pengingat hanya diberikan satu kali menjelang batas waktu masing-masing bagian.
+
+> **Scope:** satu siklus tugas kelompok UAS KIPP berikutnya menggunakan tabel tiga kolom (`Bagian`, `PIC`, `Status`).  
+> **Owner:** aku menyiapkan dan membagikan tabel; masing-masing PIC (`A`, `R`, `D`, dan anggota terkait) memperbarui status bagiannya sendiri; R memantau ringkasan progres dari tabel.  
+> **Deadline:** tabel siap dan dibagikan pada 8 Desember 2026 pukul 18.00 WIB; pembaruan status dilakukan minimal H-1 sebelum penggabungan tugas.  
+> **Evidence:** tabel status yang terisi sesuai progres aktual, log percakapan kesepakatan dengan R pada 7 Desember 2026, serta catatan perbandingan status tabel dengan progres aktual saat pemeriksaan.  
+> **Stop rule:** uji coba dihentikan atau disederhanakan kembali jika pembaruan status tidak berjalan sama sekali selama dua hari berturut-turut atau justru menambah beban koordinasi ketua.  
+> **Review:** evaluasi singkat bersama R setelah tugas tersebut selesai dikumpulkan.
+
+**Action evidence:** tabel pembagian tugas tiga kolom telah dibuat, hak akses edit anggota telah diperiksa, dan kesepakatan alur pembaruan mandiri telah dicatat dalam log percakapan dengan R pada 7 Desember 2026 sebagai dasar pelaksanaan pada 8 Desember 2026.
+
+## Refleksi
+
+Menutup desire–action gap membutuhkan kesepakatan operasional yang jelas, bukan sekadar niat baik bahwa koordinasi ingin dibuat lebih rapi. Menetapkan pemilik pembaruan status per bagian, tenggat yang terukur, serta batas penghentian membantu menjaga agar kesepakatan tetap realistis dijalankan oleh seluruh anggota. Pada langkah berikutnya, aku akan memantau pelaksanaan sesuai jadwal kesepakatan dan mengevaluasi hasilnya bersama R setelah tugas berjalan.
+
+## Penggunaan AI
+
+Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan elemen agreement, kejelasan pemetaan barrier dan trade-off, serta konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan rumusan stop rule yang terlalu kaku dan mengarah pada kewajiban pelaporan harian; bagian tersebut disesuaikan menjadi aturan pembaruan mandiri per bagian dengan batas evaluasi yang proporsional bagi kerja kelompok.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan berdasarkan evidence |
+|---|---:|---|
+| Person & Character | 4 | Authority dan peran tiap pihak (`R`, `A`, `D`, serta pembuat tabel) dibedakan jelas sesuai alur koordinasi kelompok. |
+| Objective & State | 3 | Desire–action gap serta pergeseran menuju komitmen uji coba terukur terdokumentasi pada kesepakatan 7 Desember 2026. |
+| Repertoire, Language & AI | 4 | Opsi dan trade-off dijelaskan proporsional, bahasa percakapan konsisten, dan penyesuaian terhadap saran awal AI tercatat spesifik. |
+| Response & Adaptation | 3 | Kekhawatiran lupa update status ditanggapi dengan aturan pembaruan mandiri tiap PIC dan pengingat terjadwal yang terbatas. |
+| Agreement, Action & Relationship | 3 | Scope, owner, deadline, evidence, stop rule, dan review dirumuskan jelas sambil menjaga relasi kerja kelompok tetap terbuka. |
+
+**Total: 17/20 — Lanjut.**
