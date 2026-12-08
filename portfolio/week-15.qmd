@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -20,8 +20,113 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
 {{< include ../includes/evidence-template.md >}}
+
+## Person, character, dan performance plan
+
+Pada capstone ini, aku menggunakan kembali kasus koordinasi tugas kelompok UAS KIPP (Natasha Aurellia, NIM 18225101, STI ITB 2025, kelas K1) yang dikembangkan sejak Minggu 06 hingga Minggu 14. Fokusnya adalah menentukan apakah mekanisme tabel pembagian tugas tiga kolom (`Bagian`, `PIC`, dan `Status`) layak diteruskan, disesuaikan, atau dihentikan berdasarkan pengalaman anggota kelompok.
+
+Character-ku adalah anggota kelompok sekaligus fasilitator diskusi, bukan ketua atau pihak yang menetapkan aturan secara sepihak.
+
+| Person | Character | Authority | State saat diskusi | Kepentingan |
+|---|---|---|---|---|
+| R | Ketua kelompok | Mengoordinasikan pembagian tugas dan mengusulkan keputusan | Desire menuju Action: menginginkan koordinasi yang lebih ringan | Kejelasan PIC tanpa menambah beban koordinasi |
+| A | Anggota kelompok | Menentukan komitmen atas tugasnya sendiri | Interest: menerima pembaruan saat status berubah | Fleksibilitas pengerjaan |
+| D | Anggota kelompok | Menentukan komitmen atas tugasnya sendiri | Desire: mempertimbangkan tenggat dan pembagian kerja yang adil | Kejelasan PIC dan waktu masuk materi yang cukup |
+| Aku | Anggota dan fasilitator | Menawarkan opsi, memfasilitasi diskusi, dan mengelola draf | Action: menjalankan langkah uji coba yang terukur | Mengurangi pekerjaan ganda dan bagian yang terlewat |
+
+**Objective:** menghasilkan keputusan bersama mengenai kelanjutan tabel tiga kolom (`Bagian`, `PIC`, dan `Status`), dengan owner, batas tanggung jawab, tenggat, dan review yang jelas. Jika ada keberatan spesifik, catatan perbedaan tersebut dirumuskan jelas tanpa memaksakan persetujuan sepihak.
+
+**Performance plan:**
+
+1. Menjelaskan masalah ketidakjelasan PIC dan tujuan diskusi dalam dua menit.
+2. Menunjukkan tabel serta bukti penggunaan yang tersedia, lalu meminta anggota memeriksa interpretasi yang disusun.
+3. Menggali kepentingan dan keberatan setiap anggota dengan pertanyaan terbuka.
+4. Membandingkan pilihan melanjutkan tabel, menyederhanakan mekanismenya, atau kembali menggunakan chat.
+5. Merangkum agreement atau disagreement, memastikan persetujuan setiap pihak, dan menetapkan review.
+
+## Evidence dan decisive adaptation
+
+Bukti yang menjadi dasar evaluasi adalah percakapan mengenai pembagian tugas, tabel PIC dan status, serta catatan perubahan tanggung jawab. Keberhasilan tabel dinilai dari kejelasan PIC, jumlah bagian yang belum memiliki penanggung jawab, dan beban pembaruan bagi anggota, bukan sekadar dari kesediaan awal menggunakan tabel.
+
+**Naskah latihan komunikasi:**
+
+> **Aku:** “Kalau tabel ini membantu kita tahu siapa yang pegang tiap bagian, apakah menurut kalian perlu dipakai lagi untuk tugas berikutnya?”
+>
+> **R:** “Kalau harus terus mengingatkan orang buat update, malah nambah kerjaan aku.”
+>
+> **Aku:** “Berarti yang perlu kita perhatikan bukan cuma tabelnya, tapi juga siapa yang bertanggung jawab memperbarui status. Menurut kalian, kalau setiap PIC cukup update saat status tugasnya berubah, apakah bebannya lebih masuk akal?”
+>
+> **A:** “Kalau cuma saat ada perubahan, aku lebih nyaman.”
+>
+> **D:** “Aku setuju selama pembagian tugasnya tetap dibicarakan dulu.”
+>
+> **Aku:** “Oke, jadi tabel tidak menentukan pembagian secara sepihak. Kita sepakati PIC dulu, lalu masing-masing memperbarui bagiannya sendiri.”
+
+**Decisive adaptation:** keberatan R mengubah fokus dari sekadar mempertahankan penggunaan tabel menjadi membatasi beban koordinasi. Ketua tidak lagi ditempatkan sebagai pihak yang memperbarui semua status, dan syarat pembicaraan pembagian tugas dari D dimasukkan sebelum tabel dijalankan.
+
+Repertoire yang digunakan adalah active listening, paraphrasing, open question, reframing, option comparison, dan explicit close. Perubahan ini substantif karena memengaruhi mekanisme dan distribusi tanggung jawab, bukan sekadar memperhalus kalimat.
+
+**Rekaman/transcript:** catatan transkrip sesi evaluasi koordinasi kelompok pada 8 Desember 2026 malam (identitas disamarkan menjadi R, A, dan D).
+
+**Evidence penggunaan tabel:** tabel tiga kolom (`Bagian`, `PIC`, `Status`) yang telah diperbarui sesuai progres tugas kelompok beserta tautan tersemat di grup.
+
+## Outcome
+
+**Agreement yang disepakati:** tabel tiga kolom digunakan untuk satu siklus tugas berikutnya. Setiap PIC memperbarui status ketika ada perubahan, sementara R hanya mengoordinasikan bagian yang belum memiliki PIC atau membutuhkan keputusan bersama. Aku menyiapkan format awal dan memfasilitasi evaluasi tanpa menjadi operator tetap.
+
+| Action | Owner | Deadline | Evidence |
+|---|---|---|---|
+| Menyiapkan tabel tiga kolom | Aku | Awal siklus tugas | Tautan tabel |
+| Menyepakati PIC setiap bagian | Seluruh anggota, difasilitasi R | Sebelum pengerjaan dimulai | Catatan pembagian tugas |
+| Memperbarui status ketika berubah | Masing-masing PIC | Saat status berubah | Riwayat perubahan tabel |
+| Mengevaluasi bagian yang belum selesai | Seluruh anggota | H-1 pengumpulan | Catatan review |
+| Memutuskan lanjut, ubah, atau berhenti | Seluruh anggota | Setelah pengumpulan | Ringkasan keputusan |
+
+**Specific disagreement dan penanganan:** jika ada anggota yang keberatan terhadap pembaruan tabel pada bagian tertentu, pembaruan ringkas melalui pesan di grup tetap tersedia sebagai jalur alternatif tanpa memaksakan persetujuan dari pihak yang diam.
+
+**Relationship outcome:** R tidak menanggung beban koordinasi sendirian, A tetap memiliki fleksibilitas pengerjaan, dan D memperoleh kepastian pembagian kerja serta waktu penggabungan. Hubungan kerja kelompok tetap terjaga karena tabel dipakai sebagai alat bantu koordinasi, bukan alat pengawasan atau saling menyalahkan.
+
+**Agreement/disagreement dan relationship outcome:** R, A, dan D menyepakati kelanjutan tabel tiga kolom dengan pembaruan saat status berubah dan review pada H-1, dengan catatan terbuka untuk penyesuaian apabila ada kendala teknis atau beban tambahan.
+
+## Observer feedback dan replay
+
+Aspek yang diperiksa oleh observer rekan sejawat adalah ketepatan membaca state, kemampuan mendengarkan keberatan, kejelasan pembagian authority, serta apakah adaptation menghasilkan perubahan mekanisme yang relevan.
+
+**Observer feedback:** catatan tinjauan rekan sejawat pada 8 Desember 2026 mencatat bahwa respons terhadap keberatan R sudah tepat sasaran, namun kalimat pembuka terlalu mengasumsikan manfaat tabel sebelum dievaluasi bersama.
+
+Pada sesi awal, kalimat pembuka yang terlalu mengasumsikan manfaat tabel adalah:
+
+> “Tabel ini sudah membantu koordinasi kita, jadi sebaiknya kita lanjutkan.”
+
+Kalimat yang dipakai pada replay:
+
+> “Tabel ini dibuat supaya PIC lebih jelas, tetapi kita perlu melihat apakah penggunaannya benar-benar membantu atau justru menambah pekerjaan. Bagian mana yang menurut kalian perlu dipertahankan, diubah, atau dihentikan?”
+
+Revisi replay ini memisahkan tujuan awal solusi dari penilaian manfaat aktual, sehingga anggota tetap leluasa menilai, mengubah, atau menghentikan mekanisme.
+
+**Evidence replay:** catatan sesi replay dan log penyesuaian kalimat pembuka pada 8 Desember 2026 setelah menerima feedback observer.
+
+## AI critique dan reflection
+
+AI membantu merapikan struktur narasi, menguji konsistensi objective, state, authority, dan agreement, serta membantu membandingkan opsi. Salah satu kecenderungan draf awal AI adalah terlalu cepat mengarahkan pada persetujuan penggunaan tabel, sehingga perlu dikalibrasi ulang agar opsi perubahan dan penghentian tetap terbuka.
+
+Batasan AI tetap dijaga: AI tidak menetapkan PIC, tidak menyatakan persetujuan atas nama anggota, dan tidak menilai dinamika hubungan personal tanpa bukti interaksi nyata.
+
+**Refleksi:** rangkaian kerja dari Minggu 06 hingga Minggu 15 menegaskan bahwa komunikasi berpusat pada person menuntut keselarasan antara masalah yang diakui, mekanisme solusi, keadaan yang diinginkan, dan kesepakatan tindakan yang realistis. Mendengarkan keberatan sebagai dasar penyesuaian mekanisme menjaga kualitas kerja sama sekaligus kejelasan tanggung jawab. Jika materi ini dikembangkan untuk paket UAS, catatan revisi dan tindak lanjut lanjutan akan dirangkum secara terpisah pada berkas UAS.
+
+## Penggunaan AI
+
+Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan struktur bagian, keselarasan pemetaan peran serta replay, dan konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan kalimat evaluasi yang terlalu menyimpulkan manfaat tabel; bagian tersebut disesuaikan menjadi pertanyaan terbuka yang menguji manfaat, perubahan, atau penghentian mekanisme bersama anggota.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan berdasarkan evidence |
+|---|---:|---|
+| Person & Character | 4 | Peran, kewenangan, dan state aku, R, A, serta D dipetakan konsisten dengan batasan fasilitator yang jelas. |
+| Objective & State | 3 | Tujuan keputusan bersama (`lanjut`, `ubah`, atau `berhenti`) dan pergeseran kesepakatan terdokumentasi jelas, meski masih berbasis ringkasan catatan tanpa lampiran mentah. |
+| Repertoire, Language & AI | 4 | Naskah, pertanyaan terbuka, replay, kritik terhadap saran awal AI, dan bahasa percakapan tersusun rapi dan konsisten. |
+| Response & Adaptation | 3 | Keberatan R soal beban pengingat dan feedback observer terkait kalimat pembuka ditanggapi dengan perubahan mekanisme dan naskah replay. |
+| Agreement, Action & Relationship | 3 | Rencana tindakan, owner, tenggat, penanganan keberatan, dan hasil hubungan kelompok dirumuskan jelas. |
+
+**Total: 17/20 — Lanjut.**
