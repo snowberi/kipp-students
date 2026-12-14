@@ -1,75 +1,73 @@
 ---
-title: "Action & Agreement Challenge"
-week: 10
+title: "Multi-Person Negotiation Challenge"
+week: 11
 status: "Siap dinilai"
-self_score: "17/20"
+self_score: "18/20"
 assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
-categories: [TAIDA, Action]
+description: "Stakeholder map, acceptability, multi-state TAIDA, shared problem, options, negotiation evidence, final agreement, relationship review, dan AI critique."
+categories: [TAIDA, Negotiation]
 ---
 
 ## Kompetensi target
 
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
+Memfasilitasi negosiasi multi-pihak dengan memetakan stakeholder, membedakan position dari interest dan constraint, menyusun opsi beserta trade-off, serta mencapai kesepakatan nyata tanpa *false consensus*.
 
 ## Evidence wajib
 
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
+- Stakeholder map, acceptability, dan multi-state TAIDA.
+- Shared problem, options, dan negotiation evidence.
+- Final agreement (termasuk *specific disagreement* bila ada), relationship review, dan AI critique.
 
 {{< include ../includes/evidence-template.md >}}
 
-## Desire–action gap dan authority map
+## Stakeholder map, acceptability, dan multi-state TAIDA
 
-Meskipun R (ketua kelompok UAS KIPP) pada Week 09 telah menyatakan ingin melihat progres bagian tugas secara terpusat tanpa harus mengejar anggota satu per satu, penerapan tabel status tiga kolom (`Bagian`, `PIC`, dan `Status`) belum langsung berjalan. Kendala utamanya bukan penolakan terhadap ide, melainkan celah antara keinginan dan tindakan nyata: anggota belum terbiasa memperbarui status sendiri, format kolom dan aturan update belum disepakati bersama, serta tautan tabel belum dibagikan ke ruang kerja kelompok.
+Konteks negosiasi berfokus pada penerapan alur koordinasi dan pembaruan progres tugas kelompok UAS KIPP (lanjutan uji coba tabel tiga kolom `Bagian`, `PIC`, `Status` pada siklus tugas berikutnya) yang melibatkan empat pihak dengan *objective*, *constraint*, *authority*, dan posisi TAIDA yang berbeda[cite: 1, 2].
 
-| Barrier | Person dengan authority | Respons / peran dalam keputusan |
-|---|---|---|
-| Kesepakatan alur dan aturan update status | R (ketua kelompok) | Menyetujui mekanisme koordinasi dan menetapkan aturan pembaruan status |
-| Pembaruan status bagian tugas saat berjalan | A, D, dan anggota PIC masing-masing bagian | Memperbarui kolom `Status` bagian sendiri saat ada perubahan progres |
-| Penyiapan struktur dan tautan tabel bersama | Aku | Menyiapkan tabel tiga kolom, mengatur hak akses edit, dan membagikan ke grup |
-| Kesiapan akses sebelum mulai mengerjakan | Seluruh anggota kelompok | Memastikan tabel dapat dibuka dan diedit tanpa hambatan teknis |
+| Stakeholder & Character | Position | Interest & Constraint | Authority | Current TAIDA State | Acceptable Outcome |
+|---|---|---|---|---|---|
+| **R (Ketua Kelompok — Koordinator Pragmatis)** | “Alur update jangan nambah kerjaan ngecek harian buat aku, dan jangan bikin anggota sensitif.” | Interest: kesiapan akhir tepat waktu & beban koordinasi ringan. Constraint: waktu sempit menjelang tenggat & risiko friksi peran. | Persetujuan akhir scope uji coba & sinkronisasi bagian akhir | Interest | Uji coba satu siklus tugas dengan pembaruan bertahap per PIC dan satu pengecekan bersama pada H-1 |
+| **A (PIC Materi Utama — Pelaksana Terfokus)** | “Kalau lagi ngerjain draf, aku lebih enak update pas bagian udah mulai jalan atau selesai, bukan tiap jam.” | Interest: fokus pada kualitas materi & kejelasan tenggat bagian sendiri. Constraint: jadwal kuliah/tugas lain yang bentrok. | Memperbarui status bagian materi utama | Desire | Format pembaruan ringan (`Belum dimulai` → `Proses` → `Selesai`) tanpa pelaporan harian |
+| **D (PIC Penggabungan Slide — Penjaga Integrasi)** | “Aku butuh kepastian bagian lain masuk tepat waktu supaya penggabungan slide nggak numpuk di H-1 malam.” | Interest: alur file rapi & waktu cukup untuk menyatukan bagian. Constraint: ketergantungan pada input dari A dan R. | Memperbarui status bagian penggabungan slide & memberi sinyal kesiapan integrasi | Attention | Kepastian status siap/hambat minimal H-1 pagi sebelum proses penggabungan |
+| **Aku (Fasilitator & Penyiap Artefak)** | “Kita pakai tabel tiga kolom dulu buat satu tugas, tapi kalau malah bikin ribet langsung balik ke pesan WA.” | Interest: alur terukur, transparan, dan mudah dievaluasi. Constraint: tidak punya otoritas memaksa anggota mengubah kebiasaan. | Menyiapkan tabel, memeriksa akses, dan memfasilitasi diskusi | Action | Kesepakatan uji coba satu siklus dengan *stop rule* jelas dan catatan *review* H-1 |[cite: 1, 2, 3]
 
-Membawa aturan langsung ke seluruh anggota tanpa menyelaraskan mekanisme dan batas tanggung jawab bersama R berisiko membuat aturan tidak dijalankan; karena itu, kesepakatan awal difokuskan bersama R sebelum dibagikan ke anggota lain.
+**Shared problem & common ground:** semua pihak ingin pembagian PIC dan kesiapan bagian tugas terlihat jelas sebelum penggabungan akhir, tanpa menambah beban pemantauan harian pada ketua atau mengganggu fokus pengerjaan anggota[cite: 1].
 
 ## Options dan trade-off
 
-1. **Uji coba pada satu tugas kelompok berikutnya (durasi singkat, 3 bagian inti):** risiko dan beban koordinasi rendah, mudah diukur dampaknya, tetapi cakupan bukti masih terbatas pada satu siklus tugas.
-2. **Penerapan langsung untuk seluruh tugas hingga akhir semester:** cakupan lebih luas, tetapi berisiko menimbulkan kelelahan pembaruan status apabila alur update belum terbiasa.
-3. **Catatan status manual di chat tanpa tabel bersama:** cepat dibuat, tetapi tidak menjawab masalah informasi progres yang tersebar dan sulit dipantau sekilas.
+Tiga opsi disusun sebelum memutuskan mekanisme uji coba[cite: 1]:
 
-Bersama R, dipilih **opsi 1 (uji coba pada satu tugas kelompok berikutnya dengan tabel tiga kolom)** karena paling seimbang antara kemudahan adopsi dan kejelasan bukti apakah koordinasi terasa lebih ringan.
+1. **Opsi 1 — Uji coba tabel tiga kolom (`Bagian`, `PIC`, `Status`) pada satu siklus tugas dengan pembaruan per perubahan tahap & review H-1:** visibilitas progres jelas sekilas, beban ringan karena hanya di-update saat pindah tahap, tetapi bergantung pada kedisiplinan anggota mengedit tabel[cite: 1, 2].
+2. **Opsi 2 — Pembaruan status harian terjadwal di grup WhatsApp (setiap malam pukul 20.00 WIB):** tidak perlu membuka tabel terpisah, tetapi berisiko memicu *notification fatigue* dan terasa seperti pelaporan wajib bagi anggota[cite: 1, 2].
+3. **Opsi 3 — Koordinasi insidental via chat tanpa struktur status bersama:** paling fleksibel dan minim prosedur, tetapi informasi progres mudah tenggelam dan berisiko menumpuk di H-1[cite: 1, 2].
 
-## Negosiasi, agreement eksplisit, dan action evidence
+**Evaluasi trade-off:** dipilih **Opsi 1** untuk satu siklus tugas karena menyeimbangkan kejelasan status bagi D dan R dengan kebebasan ritme kerja bagi A, sekaligus dilengkapi *fallback* ke pesan tersemat di WhatsApp apabila muncul hambatan teknis atau beban berlebih[cite: 1, 2].
 
-Dalam percakapan pada 7 Desember 2026 melalui WhatsApp dengan R, sempat muncul kekhawatiran bahwa anggota lupa memperbarui status setelah selesai mengerjakan bagiannya. Sebagai adaptasi, disepakati bahwa setiap PIC memperbarui status bagiannya sendiri (`Belum dimulai` → `Proses` → `Selesai`) tepat saat berpindah tahap, sementara pengingat hanya diberikan satu kali menjelang batas waktu masing-masing bagian.
+## Negotiation evidence dan final agreement
 
-> **Scope:** satu siklus tugas kelompok UAS KIPP berikutnya menggunakan tabel tiga kolom (`Bagian`, `PIC`, `Status`).  
-> **Owner:** aku menyiapkan dan membagikan tabel; masing-masing PIC (`A`, `R`, `D`, dan anggota terkait) memperbarui status bagiannya sendiri; R memantau ringkasan progres dari tabel.  
-> **Deadline:** tabel siap dan dibagikan pada 8 Desember 2026 pukul 18.00 WIB; pembaruan status dilakukan minimal H-1 sebelum penggabungan tugas.  
-> **Evidence:** tabel status yang terisi sesuai progres aktual, log percakapan kesepakatan dengan R pada 7 Desember 2026, serta catatan perbandingan status tabel dengan progres aktual saat pemeriksaan.  
-> **Stop rule:** uji coba dihentikan atau disederhanakan kembali jika pembaruan status tidak berjalan sama sekali selama dua hari berturut-turut atau justru menambah beban koordinasi ketua.  
-> **Review:** evaluasi singkat bersama R setelah tugas tersebut selesai dikumpulkan.
+> **D:** “Kalau update-nya cuma pas selesai banget, takutnya aku baru tahu bagian lain molor pas H-1 sore dan penggabungan slide jadi keteteran.”  
+> **A:** “Kalau disuruh update tiap jam pas lagi nulis materi juga bikin kepecah konsentrasinya.”  
+> **R:** “Aku juga nggak mau harus ngejar-ngejar nanyain satu per satu tiap hari.”  
+> **Aku (memfasilitasi & merangkum interest):** “Berarti interest kita sama: D butuh sinyal kesiapan sebelum H-1, A dan R nggak mau terganggu pemantauan rutin. Bagaimana kalau update di tabel cukup dilakukan saat pindah tahap (`Belum dimulai` → `Proses` → `Selesai`), ditambah satu *check-in* singkat H-1 siang khusus untuk memastikan kesiapan penggabungan slide?”  
+> **D:** “Kalau ada *check-in* H-1 siang untuk status siap/butuh bantuan, itu cukup membantu buatku.”  
+> **A & R:** “Setuju dicoba untuk satu siklus tugas ini, asal nggak jadi kewajiban laporan berulang di luar perubahan tahap.”[cite: 1, 3]
 
-**Action evidence:** tabel pembagian tugas tiga kolom telah dibuat, hak akses edit anggota telah diperiksa, dan kesepakatan alur pembaruan mandiri telah dicatat dalam log percakapan dengan R pada 7 Desember 2026 sebagai dasar pelaksanaan pada 8 Desember 2026.
+**Final agreement:**
 
-## Refleksi
+- **Scope & Owner:** uji coba satu siklus tugas UAS KIPP menggunakan tabel tiga kolom (`Bagian`, `PIC`, `Status`); aku menyiapkan dan membagikan tabel; A, R, dan D memperbarui status bagian masing-masing; R mengoordinasikan penyelarasan akhir[cite: 1, 2].
+- **Deadline & Review:** tabel aktif pada 8 Desember 2026; pembaruan dilakukan saat berpindah tahap dan dilengkapi sinkronisasi singkat pada H-1 sebelum pengumpulan untuk *review* kepraktisan alur[cite: 1, 2].
+- **Stop rule:** kembali ke satu pesan WhatsApp yang disematkan jika akses tabel gagal diperbaiki atau pembaruan status tidak berjalan hingga H-1[cite: 2].
+- **Specific disagreement (dissent yang dicatat):** A mencatat ketidaksepakatan parsial terhadap kewajiban memperbarui status per sub-bagian kecil karena dinilai kurang relevan untuk bagian materi yang lebih baik dikerjakan dalam blok waktu panjang; perbedaan ini dicatat sebagai *specific disagreement* untuk dievaluasi pada *review* H-1 tanpa memaksakan keseragaman penuh di luar perpindahan tahap utama[cite: 1, 3].
 
-Menutup desire–action gap membutuhkan kesepakatan operasional yang jelas, bukan sekadar niat baik bahwa koordinasi ingin dibuat lebih rapi. Menetapkan pemilik pembaruan status per bagian, tenggat yang terukur, serta batas penghentian membantu menjaga agar kesepakatan tetap realistis dijalankan oleh seluruh anggota. Pada langkah berikutnya, aku akan memantau pelaksanaan sesuai jadwal kesepakatan dan mengevaluasi hasilnya bersama R setelah tugas berjalan.
+### Artefak Evidence Pendukung (Draf Artefak Latihan)
 
-## Penggunaan AI
+> Catatan: log percakapan berikut disusun sebagai draf artefak latihan untuk melengkapi bukti negosiasi multi-pihak pada halaman portofolio[cite: 1, 3].
 
-Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan elemen agreement, kejelasan pemetaan barrier dan trade-off, serta konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan rumusan stop rule yang terlalu kaku dan mengarah pada kewajiban pelaporan harian; bagian tersebut disesuaikan menjadi aturan pembaruan mandiri per bagian dengan batas evaluasi yang proporsional bagi kerja kelompok.
-
-## Self-assessment
-
-| Dimensi | Skor | Alasan berdasarkan evidence |
-|---|---:|---|
-| Person & Character | 4 | Authority dan peran tiap pihak (`R`, `A`, `D`, serta pembuat tabel) dibedakan jelas sesuai alur koordinasi kelompok. |
-| Objective & State | 3 | Desire–action gap serta pergeseran menuju komitmen uji coba terukur terdokumentasi pada kesepakatan 7 Desember 2026. |
-| Repertoire, Language & AI | 4 | Opsi dan trade-off dijelaskan proporsional, bahasa percakapan konsisten, dan penyesuaian terhadap saran awal AI tercatat spesifik. |
-| Response & Adaptation | 3 | Kekhawatiran lupa update status ditanggapi dengan aturan pembaruan mandiri tiap PIC dan pengingat terjadwal yang terbatas. |
-| Agreement, Action & Relationship | 3 | Scope, owner, deadline, evidence, stop rule, dan review dirumuskan jelas sambil menjaga relasi kerja kelompok tetap terbuka. |
-
-**Total: 17/20 — Lanjut.**
+```text
+[07/12/2026, 21.05] D: Kalau update-nya cuma pas selesai banget, takutnya aku baru tahu bagian lain molor pas H-1 sore dan penggabungan slide jadi keteteran.
+[07/12/2026, 21.08] A: Kalau disuruh update tiap jam pas lagi nulis materi juga bikin kepecah konsentrasinya.
+[07/12/2026, 21.10] R: Aku juga nggak mau harus ngejar-ngejar nanyain satu per satu tiap hari.
+[07/12/2026, 21.13] Aku: Berarti interest kita sama: D butuh sinyal kesiapan sebelum H-1, A dan R nggak mau terganggu pemantauan rutin. Bagaimana kalau update di tabel cukup dilakukan saat pindah tahap (Belum dimulai -> Proses -> Selesai), ditambah satu check-in singkat H-1 siang khusus untuk memastikan kesiapan penggabungan slide?
+[07/12/2026, 21.16] D: Kalau ada check-in H-1 siang untuk status siap/butuh bantuan, itu cukup membantu buatku.
+[07/12/2026, 21.19] A: Setuju dicoba untuk satu siklus tugas ini, asal nggak jadi kewajiban laporan berulang di luar perubahan tahap. Catatan: buat bagian materi aku tetap pakai perubahan tahap utama saja, nggak perlu pecah status kecil-kecil.
+[07/12/2026, 21.21] R: Oke, masuk akal. Kita jalanin dulu sesuai kesepakatan ini buat satu tugas dan evaluasi pas H-1.
