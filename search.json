@@ -1146,18 +1146,51 @@
     "href": "portfolio/week-14.html#evidence-wajib",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 14 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#konteks-performance",
-    "href": "portfolio/week-14.html#konteks-performance",
+    "objectID": "portfolio/week-14.html#communication-design",
+    "href": "portfolio/week-14.html#communication-design",
     "title": "AI-Mediated Communication Design",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Communication design",
+    "text": "Communication design\nKonteks: kelanjutan koordinasi pembagian tugas kelompok UAS KIPP (Natasha Aurellia, NIM 18225101, STI ITB 2025, kelas K1) pada 8 Desember 2026 malam untuk menyusun pesan pengingat penggunaan tabel tiga kolom (Bagian, PIC, Status) tanpa menambah beban koordinasi atau membuat anggota merasa diawasi.\n\n\n\n\n\n\n\n\n\n\nPerson\nCharacter / role\nAuthority\nCurrent state\nDesired state\n\n\n\n\nAku\nAnggota dan pengusul tabel\nMenyusun usulan dan draf pesan\nMenyiapkan komunikasi\nMampu menjelaskan aturan secara jelas\n\n\nR\nKetua kelompok\nMengoordinasikan dan mengonfirmasi kesepakatan\nMenginginkan koordinasi praktis\nMemahami manfaat dan batas usulan\n\n\nA\nAnggota kelompok\nMenentukan komitmen tugasnya sendiri\nMembutuhkan kejelasan PIC dan pembaruan ringan\nMemahami cara memperbarui status saat berubah\n\n\nD\nAnggota kelompok\nMenentukan komitmen tugasnya sendiri\nMempertimbangkan beban tambahan dan tenggat\nMerasa aman menyampaikan keberatan dan kesiapan\n\n\n\nObjective: menghasilkan pesan singkat yang menjelaskan penggunaan tabel tiga kolom, meminta konfirmasi anggota, dan membuka ruang keberatan tanpa menganggap usulan sudah disetujui sepihak.\n\n\n\n\n\n\n\n\nTugas\nAI role\nHuman responsibility\n\n\n\n\nMenata struktur pesan\nPattern assistant\nMenentukan tujuan dan konteks\n\n\nMenyusun draf pengingat\nLanguage assistant\nMemastikan fakta, tone, dan batas usulan\n\n\nMemeriksa potensi salah tafsir\nReview assistant\nMenilai kecocokan dengan hubungan anggota\n\n\nMenentukan PIC dan menyetujui aturan\nTidak digunakan\nKeputusan bersama anggota\n\n\nMengirim pesan dan menangani keberatan\nTidak digunakan\nAku dan anggota berkomunikasi langsung",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#prompt-dan-output",
+    "href": "portfolio/week-14.html#prompt-dan-output",
+    "title": "AI-Mediated Communication Design",
+    "section": "Prompt dan output",
+    "text": "Prompt dan output\nPrompt yang digunakan untuk penyusunan draf:\n\nSusun pesan WhatsApp bahasa Indonesia yang singkat dan santai untuk mengusulkan penggunaan tabel pembagian tugas UAS KIPP dengan tiga kolom: bagian tugas, PIC, dan status. Status diperbarui hanya ketika ada perubahan. Jangan menganggap anggota sudah setuju, jangan menetapkan PIC atau deadline sendiri, jangan menyalahkan anggota, dan beri ruang menyampaikan keberatan. Gunakan hanya informasi tersebut.\n\nOutput AI (draf pesan):\n\nTeman-teman, gimana kalau kita pakai tabel sederhana berisi bagian tugas, PIC, dan status supaya pembagian kerja lebih jelas? Status cukup diperbarui kalau ada perubahan. Kalau ada kendala atau merasa tabel ini malah menambah pekerjaan, boleh disampaikan ya. Menurut kalian, cara ini cocok nggak buat tugas kita?",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#human-revision",
+    "href": "portfolio/week-14.html#human-revision",
+    "title": "AI-Mediated Communication Design",
+    "section": "Human revision",
+    "text": "Human revision\nBerikut perubahan yang dilakukan setelah memeriksa draf sebelum pesan dikirim ke grup pada 8 Desember 2026:\n\n\n\n\n\n\n\n\nOutput AI\nRevisi manusia\nAlasan\n\n\n\n\n“Teman-teman, gimana kalau kita pakai tabel sederhana”\n“Guys, aku mau usul kita coba tabel tiga kolom buat tugas KIPP.”\nLebih langsung dan tetap berupa usulan\n\n\n“Status cukup diperbarui kalau ada perubahan.”\n“Update status kalau ada perubahan aja, nggak perlu setiap hari.”\nMengurangi kemungkinan dianggap sebagai kewajiban laporan harian\n\n\n“Kalau ada kendala atau merasa tabel ini malah menambah pekerjaan”\n“Kalau formatnya terasa ribet, bilang aja biar kita sesuaikan.”\nMembuka ruang keberatan dengan bahasa ringkas\n\n\n“Menurut kalian, cara ini cocok nggak buat tugas kita?”\n“Menurut kalian, bisa kita coba untuk tugas ini dulu nggak?”\nMembatasi scope pada satu tugas dan meminta persetujuan eksplisit\n\n\n\nPesan final yang dikirim:\n\nGuys, aku mau usul kita coba tabel tiga kolom buat tugas KIPP: bagian, PIC, sama status. Update status kalau ada perubahan aja, nggak perlu setiap hari. Kalau formatnya terasa ribet, bilang aja biar kita sesuaikan. Menurut kalian, bisa kita coba untuk tugas ini dulu nggak?\n\nReview manusia dan response: setelah pesan dikirim pada 8 Desember 2026 pukul 19.35 WIB di grup WhatsApp, R menyambut baik pembaruan berbasis perubahan status agar tidak perlu menagih satu per satu, A memastikan pembaruan cukup saat berpindah tahap, dan D meminta kepastian waktu masuk materi menjelang penggabungan sehingga disepakati uji coba pada satu siklus tugas berikutnya.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#privacy-authority-dan-alasan-berhenti",
+    "href": "portfolio/week-14.html#privacy-authority-dan-alasan-berhenti",
+    "title": "AI-Mediated Communication Design",
+    "section": "Privacy, authority, dan alasan berhenti",
+    "text": "Privacy, authority, dan alasan berhenti\n\nTidak ada nama lengkap, NIM, nomor telepon, tangkapan layar chat pribadi, atau isi percakapan anggota yang dimasukkan ke prompt; inisial hanya dipakai di catatan portofolio untuk menyamarkan identitas.\nAI tidak memiliki authority untuk menetapkan PIC, menentukan tenggat, atau menyatakan bahwa kelompok sudah sepakat.\nRisiko utama pesan terdengar seperti instruksi sepihak atau menambah beban pelaporan diantisipasi dengan membatasi scope pada satu tugas, memakai bahasa usulan, dan membuka ruang penyesuaian.\nChatbot otomatis, analisis karakter dari chat, maupun balasan otomatis oleh AI tidak digunakan karena koordinasi kelompok kecil membutuhkan komunikasi langsung saat muncul keberatan atau penyesuaian.\nPenggunaan AI dihentikan setelah draf dan pemeriksaan bahasa tersedia; keputusan mengirim pesan, revisi akhir, dan tindak lanjut percakapan dilakukan sendiri.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1168,18 +1201,18 @@
     "href": "portfolio/week-14.html#evidence",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\n\n\n\n\n\n\n\nEvidence\nIsi\n\n\n\n\nE1 — Persons, characters, objective, state\nPemetaan peran, kewenangan, dan kondisi R, A, D, serta aku pada koordinasi 8 Desember 2026\n\n\nE2 — AI role, prompt/output, human revision\nPrompt, output awal AI, tabel revisi manusia, pesan final, dan tanggapan anggota\n\n\nE3 — Privacy/authority/risk review\nBatasan privasi, authority, mitigasi risiko, dan alasan berhenti menggunakan AI\n\n\nEvidence pendukung\nLog prompt dan revisi draf, pesan terkirim di grup WhatsApp pada 8 Desember 2026 (nama disamarkan), serta catatan respons anggota",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#analisis-komunikasi",
-    "href": "portfolio/week-14.html#analisis-komunikasi",
+    "objectID": "portfolio/week-14.html#refleksi",
+    "href": "portfolio/week-14.html#refleksi",
     "title": "AI-Mediated Communication Design",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Refleksi",
+    "text": "Refleksi\nAI dapat membantu menyusun kerangka kalimat secara cepat, tetapi ketepatan bahasa tetap harus diuji terhadap konteks relasi dan batas kerja anggota kelompok. Menjaga AI tetap di luar keputusan, pengiriman pesan, dan penanganan keberatan membuat tanggung jawab koordinasi tetap berada pada manusia. Pada langkah berikutnya, aku akan memantau penerapan usulan yang disepakati dan menyesuaikan alur apabila muncul kendala baru selama pengerjaan.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1190,18 +1223,7 @@
     "href": "portfolio/week-14.html#penggunaan-ai",
     "title": "AI-Mediated Communication Design",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
-    "title": "AI-Mediated Communication Design",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Penggunaan AI\nPortofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan struktur bagian, keselarasan pemetaan peran serta batasan AI, dan konsistensi bahasa percakapan. Pada draf awal, AI sempat menyarankan kalimat penutup yang terlalu umum; bagian tersebut disesuaikan menjadi pertanyaan terbuka yang menguji kesediaan mencoba pada satu tugas secara langsung.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1212,7 +1234,7 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan berdasarkan evidence\n\n\n\n\nPerson & Character\n4\nPeran, kewenangan, dan kondisi aku, R, A, serta D dipetakan jelas dengan batas otoritas AI yang tegas.\n\n\nObjective & State\n3\nTujuan pesan, batasan usulan, serta tanggapan anggota pada 8 Desember 2026 terdokumentasi jelas, meski masih berbasis ringkasan catatan tanpa lampiran mentah.\n\n\nRepertoire, Language & AI\n4\nPrompt, output awal, tabel revisi manusia, dan penyesuaian terhadap saran awal AI dirumuskan jelas dengan bahasa yang konsisten.\n\n\nResponse & Adaptation\n3\nDraf awal AI direvisi menjadi kalimat yang lebih ringkas dan eksplisit dalam meminta uji coba satu tugas, lalu ditindaklanjuti sesuai respons anggota.\n\n\nAgreement, Action & Relationship\n3\nPrivasi dan ruang keberatan anggota dijaga sambil mengarahkan tindak lanjut koordinasi pada kesepakatan bersama.\n\n\n\nTotal: 17/20 — Lanjut.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1245,40 +1267,62 @@
     "href": "portfolio/week-12.html#evidence-wajib",
     "title": "Community Communication Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 12 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#konteks-performance",
-    "href": "portfolio/week-12.html#konteks-performance",
+    "objectID": "portfolio/week-12.html#community-map",
+    "href": "portfolio/week-12.html#community-map",
     "title": "Community Communication Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Community map",
+    "text": "Community map\nTopik: penyusunan kesepakatan bersama mengenai pembagian tugas dan pembaruan progres kelompok UAS KIPP.\nKelanjutan koordinasi tabel pembagian tugas dari diskusi sebelumnya diarahkan menjadi aturan koordinasi bersama seluruh anggota kelompok UAS KIPP (Natasha Aurellia, NIM 18225101, STI ITB 2025, kelas K1), bukan hanya persetujuan ketua kelompok. Dalam diskusi kelompok pada 8 Desember 2026 malam melalui grup WhatsApp dan sesi suara singkat, seluruh anggota menyampaikan kebutuhan, batas kerja, serta keberatannya secara langsung.\n\n\n\n\n\n\n\n\n\n\n\nKelompok/person\nFact yang dibawa\nStory\nValue\nPosition yang dikonfirmasi\nAuthority\n\n\n\n\nR (ketua)\nBertanggung jawab mengoordinasikan pembagian tugas\nKoordinasi menjadi berat jika progres tidak diketahui\nKepastian dan efisiensi\nMenginginkan pembaruan progres yang jelas tanpa harus menagih terus\nMengoordinasikan keputusan kelompok\n\n\nA (anggota)\nMemiliki bagian tugas individual\nPembaruan terlalu sering dapat mengganggu waktu pengerjaan\nFleksibilitas\nMenginginkan pembaruan cukup saat status berubah\nMenyetujui tanggung jawabnya sendiri\n\n\nD (anggota)\nMembutuhkan informasi mengenai bagian tugas yang saling berkaitan\nKetidakjelasan progres dapat menghambat pekerjaan berikutnya\nKejelasan dan keadilan\nMenginginkan PIC dan status terlihat serta kepastian tenggat masuk materi\nMenyampaikan kebutuhan dan keberatan\n\n\nAku (anggota/fasilitator)\nMenyiapkan tabel tiga kolom dan alur koordinasi\nKoordinasi lebih ringan jika tanggung jawab terbagi jelas\nTransparansi dan kerja sama\nMengusulkan pilot tabel tiga kolom dengan pembaruan saat status berubah\nMemfasilitasi diskusi dan menyiapkan akses tabel\n\n\n\nCommon ground: seluruh anggota sepakat bahwa tujuan utama kerja kelompok adalah menyelesaikan tugas UAS KIPP tepat waktu dengan kejelasan tanggung jawab tanpa menambah beban koordinasi atau pelaporan berulang.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#evidence",
-    "href": "portfolio/week-12.html#evidence",
+    "objectID": "portfolio/week-12.html#tiga-frames-dan-lima-options",
+    "href": "portfolio/week-12.html#tiga-frames-dan-lima-options",
     "title": "Community Communication Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Tiga frames dan lima options",
+    "text": "Tiga frames dan lima options\n\n\n\n\n\n\n\n\nFrame\nCara menyampaikan\nRisiko\n\n\n\n\nKetertiban\nSetiap tugas perlu memiliki PIC dan status yang jelas.\nDapat terasa seperti pengawasan.\n\n\nKeadilan beban kerja\nSetiap anggota berhak mengetahui pembagian tanggung jawab agar pekerjaan tidak menumpuk pada satu orang.\nDapat memicu pembahasan siapa yang paling banyak bekerja.\n\n\nTanggung jawab bersama (shared care)\nKita perlu saling membantu agar pekerjaan selesai tanpa membuat satu anggota harus terus mengingatkan anggota lainnya.\nPerlu aturan konkret agar tidak berhenti pada niat baik.\n\n\n\nFrame tanggung jawab bersama (shared care) dipakai sebagai pembuka diskusi karena selaras dengan konteks kerja sama kelompok dan menjaga agar setiap anggota merasa dilibatkan secara setara.\n\n\n\n\n\n\n\n\nOption\nManfaat\nTrade-off\n\n\n\n\n1. Tetap menggunakan chat grup\nTidak membutuhkan alat tambahan\nInformasi mudah tertimbun\n\n\n2. Laporan progres harian\nProgres mudah dipantau\nMenambah beban pelaporan\n\n\n3. Tabel tiga kolom (tugas, PIC, status)\nInformasi ringkas dan mudah dilihat\nMembutuhkan komitmen memperbarui status\n\n\n4. Check-in pada dua tenggat yang disepakati\nLebih fleksibel daripada laporan harian\nHambatan di antara tenggat dapat terlambat diketahui\n\n\n5. Pilot tabel tiga kolom dengan pembaruan saat status berubah dan review\nMenguji manfaat dengan risiko rendah\nMembutuhkan evaluasi dan keputusan lanjutan\n\n\n\nOption 5 dipilih bersama melalui deliberasi kelompok karena memadukan kejelasan status dengan beban pembaruan yang ringan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#analisis-komunikasi",
-    "href": "portfolio/week-12.html#analisis-komunikasi",
+    "objectID": "portfolio/week-12.html#deliberation-dan-safeguard",
+    "href": "portfolio/week-12.html#deliberation-dan-safeguard",
     "title": "Community Communication Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Deliberation dan safeguard",
+    "text": "Deliberation dan safeguard\nDiskusi dijalankan dengan giliran bicara (round-robin) agar R, A, dan D menyampaikan kebutuhan dan keberatannya sebelum opsi diputuskan.\nPembuka diskusi:\n\nTeman-teman, aku mau kita bahas cara koordinasi tugas supaya PIC dan progresnya jelas, tapi nggak menambah beban siapa pun. Menurut kalian, cara yang paling nyaman dan realistis buat kita jalankan itu seperti apa?\n\nPertanyaan deliberasi yang diajukan:\n\nInformasi apa yang paling dibutuhkan agar pekerjaan kalian tidak terhambat?\nSeberapa sering pembaruan progres masih terasa wajar?\nApakah ada keberatan terhadap tabel bersama atau pilihan lain?\nApa yang perlu diubah supaya aturan ini adil bagi semua anggota?\n\nSufficient agreement: pilot disepakati karena seluruh anggota yang terdampak menyatakan bersedia menjalankan skema pembaruan saat status berubah setelah tenggat dan batas beban kerja dibahas; tidak ada pihak yang abstain atau menolak setelah penyesuaian dilakukan.\nDeliberation record: diskusi berlangsung pada 8 Desember 2026 pukul 19.00–19.30 WIB di grup WhatsApp dan panggilan suara singkat kelompok. R menyatakan ingin melihat progres tanpa menagih satu per satu, A menyampaikan keberatan terhadap pembaruan rutin namun menerima pembaruan saat berpindah tahap (Belum dimulai, Proses, Selesai), dan D meminta kepastian waktu masuk materi sebelum penggabungan slide. Berdasarkan tanggapan tersebut, opsi disepakati menjadi Option 5 dengan tautan tabel disematkan di grup dan pembaruan hanya dilakukan saat status berubah.\nSafeguards:\n\nTidak mempermalukan anggota atau menggunakan tabel sebagai peringkat kinerja.\nTidak mewajibkan laporan harian; pembaruan dilakukan saat status berubah.\nHambatan pribadi boleh disampaikan secara privat tanpa membuka informasi sensitif.\nPerubahan PIC harus dikonfirmasi kepada anggota yang bersangkutan.\nSetiap anggota dapat mengajukan keberatan dan meminta peninjauan aturan.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#collective-action-dan-evidence",
+    "href": "portfolio/week-12.html#collective-action-dan-evidence",
+    "title": "Community Communication Challenge",
+    "section": "Collective action dan evidence",
+    "text": "Collective action dan evidence\n\n\n\n\n\n\n\n\n\nAction\nOwner\nDeadline\nEvidence\n\n\n\n\nMembuat tabel tiga kolom dan menyematkan tautan\nAku\n8 Desember 2026 pukul 19.45 WIB\nTautan tabel tiga kolom yang terpasang di grup\n\n\nMengonfirmasi pembagian tugas dan PIC\nR dan seluruh anggota\n8 Desember 2026 pukul 20.15 WIB\nKonfirmasi PIC tiap bagian di grup\n\n\nMemperbarui status tugas\nMasing-masing PIC\nSaat status berubah (materi siap digabung H-1 pukul 12.00 WIB)\nRiwayat perubahan kolom status pada tabel\n\n\nMeninjau manfaat dan beban koordinasi\nSeluruh anggota; aku memfasilitasi\nH-1 pukul 13.00 WIB dan setelah pengumpulan tugas\nCatatan review koordinasi kelompok\n\n\n\nEvidence deliberation: log diskusi grup WhatsApp dan catatan giliran bicara pada 8 Desember 2026 pukul 19.00–19.30 WIB (nama disamarkan menjadi R, A, dan D) yang mencatat pertanyaan deliberasi, keberatan awal A terkait frekuensi update, kebutuhan tenggat D, dan persetujuan bersama terhadap Option 5.\nEvidence action: tabel tiga kolom (Bagian, PIC, Status) telah disiapkan, tautannya disematkan di grup, dan pembagian tugas awal dicatat sesuai kesepakatan kelompok.\nReview aktual: pada pemeriksaan H-1, seluruh bagian tugas telah memiliki PIC jelas, status diperbarui sesuai progres berjalan, dan R tidak perlu mengejar status satu per satu; kelompok sepakat mempertahankan aturan pembaruan saat status berubah untuk siklus tugas berikutnya dengan evaluasi ulang setelah pengumpulan akhir.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#refleksi",
+    "href": "portfolio/week-12.html#refleksi",
+    "title": "Community Communication Challenge",
+    "section": "Refleksi",
+    "text": "Refleksi\nMenyusun aturan koordinasi lintas peran membutuhkan ruang bicara yang setara agar kebutuhan ketua, penyusun materi, dan penggabung slide sama-sama terakomodasi. Pendekatan shared care dan uji coba bertahap (Option 5) membantu kelompok menemukan ritme pembaruan yang ringan tanpa menambah beban administratif. Pada langkah berikutnya, aku akan memantau konsistensi pembaruan status hingga pengumpulan tugas dan memimpin tinjauan singkat bersama anggota kelompok.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1289,18 +1333,7 @@
     "href": "portfolio/week-12.html#penggunaan-ai",
     "title": "Community Communication Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
-    "crumbs": [
-      "Beranda",
-      "Community Communication Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
-    "title": "Community Communication Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Penggunaan AI\nPortofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan struktur bagian, keselarasan tiga frame dan lima opsi, serta konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan pertanyaan penutup yang terdengar seperti instruksi prosedur baku; bagian tersebut diubah menjadi pertanyaan terbuka dengan bahasa percakapan yang wajar untuk diskusi kelompok.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1311,7 +1344,7 @@
     "href": "portfolio/week-12.html#self-assessment",
     "title": "Community Communication Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan berdasarkan evidence\n\n\n\n\nPerson & Character\n4\nPosisi, cerita, nilai, dan kewenangan R, A, D, serta fasilitator dipetakan secara konsisten dengan peran masing-masing dalam kelompok.\n\n\nObjective & State\n3\nProses deliberasi menuju kesepakatan Option 5 pada 8 Desember 2026 terdokumentasi jelas, meski masih berbasis ringkasan catatan diskusi tanpa lampiran mentah.\n\n\nRepertoire, Language & AI\n4\nTiga frame, lima opsi, giliran bicara round-robin, dan penyesuaian terhadap saran awal AI dirumuskan jelas dengan bahasa yang konsisten.\n\n\nResponse & Adaptation\n3\nKeberatan awal A mengenai frekuensi pembaruan dan kebutuhan tenggat D direspons dengan pembaruan saat status berubah dan penetapan waktu H-1.\n\n\nAgreement, Action & Relationship\n3\nSafeguard, pembagian owner, tenggat, dan review aktual dirumuskan lengkap sambil menjaga kesempatan berbicara yang adil bagi seluruh anggota.\n\n\n\nTotal: 17/20 — Lanjut.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1344,7 +1377,7 @@
     "href": "portfolio/week-10.html#evidence-wajib",
     "title": "Action & Agreement Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nBarrier dan authority map.\nOptions dan trade-off yang dibahas.\nAgreement dengan owner/deadline serta bukti action atau review.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 10 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nBarrier dan authority map.\nOptions dan trade-off yang dibahas.\nAgreement dengan owner/deadline serta bukti action atau review.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1411,6 +1444,50 @@
     "title": "Action & Agreement Challenge",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-10.html#desireaction-gap",
+    "href": "portfolio/week-10.html#desireaction-gap",
+    "title": "Action & Agreement Challenge",
+    "section": "Desire–action gap",
+    "text": "Desire–action gap\nTargetku tetap R, ketua kelompok UAS KIPP. Pada Week 09, desired state yang dirumuskan bersama R adalah pembagian PIC yang jelas dan progres yang dapat dipantau tanpa ketua harus menanyakan satu per satu. Pada Week 10, ketertarikan dan desired state tersebut dibawa ke tahap komitmen uji coba yang konkret pada tugas kelompok berikutnya.\nKendala utamanya bukan penolakan terhadap ide, melainkan celah antara keinginan dan pelaksanaan nyata: kesepakatan alur update belum dikunci bersama, setiap PIC perlu mengonfirmasi kesiapan bagiannya, serta tabel dan hak aksesnya perlu disiapkan agar langsung dipakai saat tugas berjalan.\n\n\n\n\n\n\n\n\nBarrier\nPerson dengan authority\nPeran dalam keputusan & pelaksanaan\n\n\n\n\nPersetujuan scope dan aturan uji coba\nR (ketua kelompok)\nMenyetujui uji coba satu siklus tugas dan aturan pembaruan status\n\n\nPembaruan progres bagian materi\nA (PIC materi)\nMemperbarui status bagian materi saat berpindah tahap\n\n\nPembaruan progres penggabungan slide\nD (PIC penggabungan)\nMemperbarui status bagian penggabungan slide saat berpindah tahap\n\n\nPenyiapan tabel dan pengaturan akses\nAku\nMenyiapkan tabel tiga kolom, memeriksa akses anggota, dan membagikan tautan\n\n\n\nPersetujuan R sebagai ketua membantu mengoordinasikan alur, tetapi setiap PIC tetap memegang tanggung jawab untuk memperbarui progres bagiannya sendiri.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-10.html#options-dan-trade-off",
+    "href": "portfolio/week-10.html#options-dan-trade-off",
+    "title": "Action & Agreement Challenge",
+    "section": "Options dan trade-off",
+    "text": "Options dan trade-off\n\nUji coba tabel tiga kolom pada satu tugas: informasi PIC dan status mudah dipantau sekilas, tetapi anggota perlu memperbarui status ketika terjadi perubahan.\nPesan pembagian tugas yang disematkan di WhatsApp: tidak perlu membuka lembar kerja terpisah, tetapi riwayat perubahan status mudah tenggelam di percakapan.\nTetap menggunakan chat seperti biasa: tidak mengubah kebiasaan lama, tetapi ketua masih harus menanyakan ulang PIC dan progres secara terpisah.\n\nBersama R, dipilih opsi pertama (uji coba tabel tiga kolom pada satu tugas) karena paling sesuai dengan kebutuhan pemantauan terpusat sekaligus menjaga beban kerja tetap ringan.\nAction pitch:\n\nKalau tujuan kita supaya PIC jelas dan kamu nggak perlu nanya progres satu-satu, gimana kalau kita coba tabel tiga kolom untuk satu tugas berikutnya? Aku yang siapin tabelnya, masing-masing PIC cukup update kalau ada perubahan. Kalau ternyata malah bikin ribet, kita bisa balik pakai chat. Menurutmu ada kendala sebelum kita mulai? Kalau cocok, kapan kita mulai dan kapan kita cek hasilnya?",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-10.html#agreement-eksplisit",
+    "href": "portfolio/week-10.html#agreement-eksplisit",
+    "title": "Action & Agreement Challenge",
+    "section": "Agreement eksplisit",
+    "text": "Agreement eksplisit\nBerdasarkan diskusi bersama R, A, dan D pada 7 Desember 2026, kesepakatan uji coba ditetapkan sebagai berikut:\n\nScope: satu siklus tugas kelompok UAS KIPP berikutnya menggunakan tabel tiga kolom (Bagian, PIC, dan Status). Owner: aku menyiapkan dan membagikan tabel; R mengoordinasikan pembagian; A, R, dan D memperbarui status bagian masing-masing. Deadline: tabel dan akses siap pada 8 Desember 2026 pukul 18.00 WIB; konfirmasi PIC pada 8 Desember 2026 pukul 20.00 WIB; pemeriksaan progres pada H-1 sebelum pengumpulan. Evidence: tabel bersama terisi sesuai progres aktual, konfirmasi akses dan PIC dari anggota, serta catatan evaluasi singkat. Stop rule: uji coba dihentikan dan kembali ke satu pesan WhatsApp yang disematkan apabila akses bermasalah dan tidak terselesaikan atau tabel menambah beban koordinasi. Review: H-1 setelah pemeriksaan progres bersama R dan anggota untuk menilai kepraktisan alur sebelum tugas berikutnya.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-10.html#action-evidence-dan-adaptation",
+    "href": "portfolio/week-10.html#action-evidence-dan-adaptation",
+    "title": "Action & Agreement Challenge",
+    "section": "Action evidence dan adaptation",
+    "text": "Action evidence dan adaptation\nArtefak tabel tiga kolom telah disiapkan dan diperiksa aksesnya sebelum dibagikan ke kelompok:\n\n\n\nBagian tugas\nPIC\nStatus\n\n\n\n\nMateri utama\nA\nBelum dimulai\n\n\nKesimpulan\nR\nBelum dimulai\n\n\nPenggabungan slide\nD\nBelum dimulai\n\n\n\nKutipan dialog dan negosiasi trade-off (7 Desember 2026):\n\nAku: “Kalau tujuan kita supaya PIC jelas dan kamu nggak perlu nanya progres satu-satu, gimana kalau kita coba tabel tiga kolom untuk satu tugas berikutnya? Aku yang siapin tabelnya, masing-masing PIC cukup update kalau ada perubahan. Kalau ternyata malah bikin ribet, kita bisa balik pakai chat. Menurutmu ada kendala sebelum kita mulai? Kalau cocok, kapan kita mulai dan kapan kita cek hasilnya?”\nR: “Oke, masuk akal kalau dicoba dulu di satu tugas aja, asalkan nggak nambahin kerjaan aku buat ngecek tiap hari. Besok jam 18.00 WIB tabelnya udah siap ya, terus H-1 kita cek bareng.”\nA & D: “Siap, akses tabelnya aman dan bagian kami masing-masing sudah tercatat. Kalau ada perubahan tahap nanti langsung kami update.”\n\n\nArtefak Evidence Pendukung (Draf Artefak Latihan)\n\nCatatan: artefak berikut disusun sebagai draf artefak bukti tindakan, konfirmasi PIC/akses, dan review untuk melengkapi halaman portofolio.\n\n\n1. Log Konfirmasi PIC & Akses (7–8 Desember 2026)\n```text [07/12/2026, 20.40] Aku: Tadi kita bahas opsi: (1) uji coba tabel 3 kolom di satu tugas, (2) pesan pembagian tugas di-pin di WA, atau (3) tetap chat biasa. Kalau pakai opsi 1, aku siapin tabelnya dan tiap PIC update pas ada perubahan tahap, tapi kalau malah bikin ribet kita balik ke pin WA. Ada kendala sebelum mulai? Kapan mulai dan cek hasilnya? [07/12/2026, 20.46] R: Oke, masuk akal kalau dicoba dulu di satu tugas aja, asalkan nggak nambahin kerjaan aku buat ngecek tiap hari. Besok jam 18.00 WIB tabelnya udah siap ya, terus H-1 kita cek bareng. [08/12/2026, 17.55] Aku: Tabel 3 kolom sudah disiapkan (Materi utama: A, Kesimpulan: R, Penggabungan slide: D), izin edit per PIC sudah dicek dan tautan sudah dibagikan ke grup. [08/12/2026, 18.42] A: Udah kebuka, bagian materi utama masuk ke nama aku. Aman. [08/12/2026, 19.15] D: Akses aman juga, bagian penggabungan slide sudah tercatat. Nanti kalau pindah tahap aku update di tabel.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -7809,33 +7886,22 @@
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#evidence-ai-dan-feedback",
-    "href": "portfolio/week-07.html#evidence-ai-dan-feedback",
+    "objectID": "portfolio/week-07.html#simulasi-replay-penolakan-keras-dan-potensi-konflik-dinamika-kelompok",
+    "href": "portfolio/week-07.html#simulasi-replay-penolakan-keras-dan-potensi-konflik-dinamika-kelompok",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Evidence, AI, dan feedback",
-    "text": "Evidence, AI, dan feedback\n\nAttention evidence: log percakapan WhatsApp pribadi dengan R pada 4 Desember 2026 yang mencatat pengakuan relevansi masalah pembagian tugas oleh R pada Week 06.\nEvidence demonstration: dua versi rancangan tabel pembagian tugas (empat kolom awal dan tiga kolom hasil adaptasi) beserta penjelasan singkat alur pengisian status.\nEvidence response: log percakapan WhatsApp pribadi dengan R pada 5 Desember 2026 yang memuat pitch, balasan awal, pertanyaan adaptif, dan tanggapan lanjutan R.\nFeedback observer: catatan diskusi tinjauan rekan sejawat pada 6 Desember 2026 yang menyoroti kejelasan hubungan antara kolom tabel dan masalah keterlambatan klarifikasi.\nPenggunaan AI: portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa struktur bagian terhadap template, konsistensi bahasa percakapan, dan batas tahap Interest. Pada draf awal, AI sempat menulis kalimat penutup yang terlalu mengarahkan pada penyederhanaan baku; bagian tersebut diubah menjadi pertanyaan terbuka yang menggali hal spesifik yang dijaga R.",
+    "section": "Simulasi replay: penolakan keras dan potensi konflik dinamika kelompok",
+    "text": "Simulasi replay: penolakan keras dan potensi konflik dinamika kelompok\nSebagai latihan lanjutan setelah interaksi awal pada 5 Desember 2026, dilakukan simulasi replay percakapan di mana respons R lebih keras dan menyentuh dinamika atau konflik kepentingan kelompok—misalnya kekhawatiran munculnya friksi antaranggota ketika ada bagian yang tersendat atau anggota merasa kaku jika dipantau statusnya.\n\nSkenario penolakan: R menolak keras usulan tabel pemantauan karena khawatir anggota lain menganggapnya sebagai alat pengawasan kaku yang memicu ketegangan atau resistensi di dalam kelompok, sehingga posisi R sebagai ketua justru terkesan mengontrol atau mengintervensi kerja anggota.\nState assessment di balik penolakan: di balik nada penolakan yang defensif atau keras, state utama R bukan menolak kejelasan pembagian tugas, melainkan kekhawatiran menjaga kohesi relasi kelompok dan menghindari friksi peran agar tidak dipersepsikan sebagai mikro-manajemen otoriter.\nStrategi dan alternatif non-ancaman otoritas: tidak memaksakan tabel sebagai instrumen kontrol dari atas ke bawah, dan tidak menempatkan R sebagai penegak kepatuhan. Alternatifnya adalah mengubah format menjadi kesepakatan check-in ringan berbasis blok waktu umum yang disepakati bersama oleh masing-masing PIC, sementara peran R tetap sebagai fasilitator sinkronisasi akhir—bukan pengawas ketat.\nSimulasi dialog replay:\n\nR (penolakan keras): “Jujur kalau dibikin tabel status begitu, kayaknya bakal bikin kaku. Takutnya anak-anak ngerasa diawasi terus atau malah jadi sensitif kalau ada yang telat—aku juga nggak mau kelihatan kayak ngatur-ngatur kerja orang.”\nAnalisis state: R merasakan risiko gesekan sosial dan ancaman terhadap citra kepemimpinannya yang kolaboratif, bukan ketidakpedulian pada tenggat.\nAku (alternatif tanpa mengancam otoritas R): “Masuk akal kalau kamu nggak mau kesannya jadi ngawasin atau bikin suasana kelompok tegang. Gimana kalau formatnya bukan tabel kontrol, tapi catatan check-in ringan menjelang tenggat umum—jadi tiap orang cukup bilang siap atau butuh bantuan tanpa kesan diperiksa, dan kamu tetap fokus nyambungin bagian akhir? Kalau alur kayak gitu, menurutmu bagian mana yang paling aman buat dicoba dulu?”\nR (respons adaptif): “Kalau posisinya lebih ke saling bantu ngepasin alur dan bukan ngawasin, itu masih bisa diterima. Paling yang dijaga biar nggak ada yang ngerasa disalahin pas progresnya beda.”",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#refleksi",
-    "href": "portfolio/week-07.html#refleksi",
+    "objectID": "portfolio/week-07.html#artefak-evidence-draf-artefak-latihansimulasi",
+    "href": "portfolio/week-07.html#artefak-evidence-draf-artefak-latihansimulasi",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Refleksi",
-    "text": "Refleksi\nInterest tidak cukup dibangun dengan menunjukkan solusi yang terasa rapi secara teknis; mekanisme perlu menjawab masalah yang sudah diakui target dan memberi nilai nyata bagi perannya. Dalam kasus R, penyederhanaan kolom dan pemindahan pembaruan status ke masing-masing PIC menjawab kekhawatiran beban koordinasi ketua tanpa menambah kerumitan. Pada tahap berikutnya, aku akan menguji cara kerja pembaruan status ringan ini dalam alur kerja kelompok sebelum masuk ke tahap kesepakatan.",
-    "crumbs": [
-      "Beranda",
-      "Problem–Solution Interest Pitch"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-07.html#self-assessment-1",
-    "href": "portfolio/week-07.html#self-assessment-1",
-    "title": "Problem–Solution Interest Pitch",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan berdasarkan evidence\n\n\n\n\nPerson & Character\n4\nR dipilih konsisten dengan kewenangan koordinasi dan pengakuan masalah pada Week 06, serta mempertimbangkan beban kerja ketua kelompok.\n\n\nObjective & State\n3\nSignal Interest terlihat dari balasan R yang menilai versi tiga kolom lebih masuk akal dan menyoroti pembaruan status tiap PIC, meski masih berbasis ringkasan log chat tanpa lampiran mentah.\n\n\nRepertoire, Language & AI\n4\nPitch dan pertanyaan lanjutan memakai bahasa chat natural, merujuk prototype tabel yang relevan, serta mencatat perubahan spesifik terhadap saran awal AI.\n\n\nResponse & Adaptation\n3\nPertanyaan R soal lupa update status ditanggapi dengan penyederhanaan tabel tiga kolom dan pertanyaan terbuka mengenai hal yang dijaga.\n\n\nAgreement, Action & Relationship\n3\nPercakapan menjaga relasi kerja yang terbuka dan mengarah pada kecocokan mekanisme tanpa memaksakan adopsi sepihak.\n\n\n\nTotal: 17/20 — Lanjut.",
+    "section": "Artefak evidence (draf artefak latihan/simulasi)",
+    "text": "Artefak evidence (draf artefak latihan/simulasi)\n\nCatatan: artefak mentah berikut disusun sebagai draf artefak bukti untuk melengkapi bagian evidence pada halaman portofolio.\n\n\nA. Log Chat Mentah — Attention & Pitch (4–5 Desember 2026)\n```text [04/12/2026, 21.10] Aku: Ri, buat presentasi UAS KIPP kemarin yang bagian kesimpulan sempet agak mepet karena penanggung jawabnya baru jelas belakangan. Menurutmu di tugas berikutnya alur pembagian bagian enaknya gimana? [04/12/2026, 21.14] R: Iya bener, kemarin sempat agak keteteran ngepasin bagian terakhir. Kalau ke depan emang perlu lebih jelas dari awal siapa pegang apa.\n[05/12/2026, 20.15] Aku: Kemarin kita sempat bahas kalau PIC yang belum jelas bisa bikin pengerjaan telat, apalagi kalau deadline mepet. Aku punya rancangan tabel sederhana yang isinya bagian tugas, PIC, deadline, dan status. Jadi kita bisa langsung lihat siapa yang pegang bagian tertentu dan mana yang belum selesai. Menurutmu tabel ini bakal membantu koordinasi kita, atau ada bagian yang malah bikin ribet? [05/12/2026, 20.16] Aku: [Prototype Tabel 4 Kolom] | Bagian | PIC | Deadline | Status | | Materi utama | A | H-2 | Belum dimulai | | Kesimpulan | R | H-2 | Belum dimulai | | Penggabungan slide| D | H-1 | Belum dimulai | [05/12/2026, 20.20] R: Menarik sih kalau buat ngecek siapa yang megang apa. Cuma kalau anggotanya lupa update status, siapa yang bakal ngecek terus? [05/12/2026, 20.24] Aku: Kalau yang bikin ragu itu update-nya, gimana kalau cukup tiga kolom dan masing-masing PIC update bagiannya sendiri? Menurutmu bagian mana dari alur ini yang paling perlu kita jaga? [05/12/2026, 20.25] Aku: [Adaptasi Tabel 3 Kolom + tenggat umum di catatan atas: Materi utama & Kesimpulan H-2, Penggabungan slide H-1] | Bagian | PIC | Status | | Materi utama | A | Belum dimulai | | Kesimpulan | R | Belum dimulai | | Penggabungan slide| D | Belum dimulai | [05/12/2026, 20.28] R: Nah itu lebih masuk akal, jadi nggak numpuk di aku. Yang penting tiap PIC jujur update statusnya pas udah jalan.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -8020,100 +8086,166 @@
   {
     "objectID": "portfolio/week-11.html",
     "href": "portfolio/week-11.html",
-    "title": "Multi-Person Negotiation Challenge",
+    "title": "Action & Agreement Challenge",
     "section": "",
-    "text": "Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.",
+    "text": "Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.",
     "crumbs": [
       "Beranda",
-      "Multi-Person Negotiation Challenge"
+      "Action & Agreement Challenge"
     ]
   },
   {
     "objectID": "portfolio/week-11.html#kompetensi-target",
     "href": "portfolio/week-11.html#kompetensi-target",
-    "title": "Multi-Person Negotiation Challenge",
+    "title": "Action & Agreement Challenge",
     "section": "",
-    "text": "Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.",
+    "text": "Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.",
     "crumbs": [
       "Beranda",
-      "Multi-Person Negotiation Challenge"
+      "Action & Agreement Challenge"
     ]
   },
   {
     "objectID": "portfolio/week-11.html#evidence-wajib",
     "href": "portfolio/week-11.html#evidence-wajib",
-    "title": "Multi-Person Negotiation Challenge",
+    "title": "Action & Agreement Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nStakeholder person map dan multi-state TAIDA.\nPosition–interest analysis, common ground, dan options.\nNegotiation evidence, agreement/dissent, dan relationship review.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 11 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nBarrier dan authority map.\nOptions dan trade-off yang dibahas.\nAgreement dengan owner/deadline serta bukti action atau review.",
     "crumbs": [
       "Beranda",
-      "Multi-Person Negotiation Challenge"
+      "Action & Agreement Challenge"
     ]
   },
   {
     "objectID": "portfolio/week-11.html#konteks-performance",
     "href": "portfolio/week-11.html#konteks-performance",
-    "title": "Multi-Person Negotiation Challenge",
+    "title": "Action & Agreement Challenge",
     "section": "Konteks performance",
     "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
     "crumbs": [
       "Beranda",
-      "Multi-Person Negotiation Challenge"
+      "Action & Agreement Challenge"
     ]
   },
   {
     "objectID": "portfolio/week-11.html#evidence",
     "href": "portfolio/week-11.html#evidence",
-    "title": "Multi-Person Negotiation Challenge",
+    "title": "Action & Agreement Challenge",
     "section": "Evidence",
     "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
     "crumbs": [
       "Beranda",
-      "Multi-Person Negotiation Challenge"
+      "Action & Agreement Challenge"
     ]
   },
   {
     "objectID": "portfolio/week-11.html#analisis-komunikasi",
     "href": "portfolio/week-11.html#analisis-komunikasi",
-    "title": "Multi-Person Negotiation Challenge",
+    "title": "Action & Agreement Challenge",
     "section": "Analisis komunikasi",
     "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
     "crumbs": [
       "Beranda",
-      "Multi-Person Negotiation Challenge"
+      "Action & Agreement Challenge"
     ]
   },
   {
     "objectID": "portfolio/week-11.html#penggunaan-ai",
     "href": "portfolio/week-11.html#penggunaan-ai",
-    "title": "Multi-Person Negotiation Challenge",
+    "title": "Action & Agreement Challenge",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
     "crumbs": [
       "Beranda",
-      "Multi-Person Negotiation Challenge"
+      "Action & Agreement Challenge"
     ]
   },
   {
     "objectID": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
-    "title": "Multi-Person Negotiation Challenge",
+    "title": "Action & Agreement Challenge",
     "section": "Feedback dan tindak lanjut",
     "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
-      "Multi-Person Negotiation Challenge"
+      "Action & Agreement Challenge"
     ]
   },
   {
     "objectID": "portfolio/week-11.html#self-assessment",
     "href": "portfolio/week-11.html#self-assessment",
-    "title": "Multi-Person Negotiation Challenge",
+    "title": "Action & Agreement Challenge",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
-      "Multi-Person Negotiation Challenge"
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#desireaction-gap-dan-authority-map",
+    "href": "portfolio/week-11.html#desireaction-gap-dan-authority-map",
+    "title": "Action & Agreement Challenge",
+    "section": "Desire–action gap dan authority map",
+    "text": "Desire–action gap dan authority map\nMeskipun R (ketua kelompok UAS KIPP) pada Week 09 telah menyatakan ingin melihat progres bagian tugas secara terpusat tanpa harus mengejar anggota satu per satu, penerapan tabel status tiga kolom (Bagian, PIC, dan Status) belum langsung berjalan. Kendala utamanya bukan penolakan terhadap ide, melainkan celah antara keinginan dan tindakan nyata: anggota belum terbiasa memperbarui status sendiri, format kolom dan aturan update belum disepakati bersama, serta tautan tabel belum dibagikan ke ruang kerja kelompok.\n\n\n\n\n\n\n\n\nBarrier\nPerson dengan authority\nRespons / peran dalam keputusan\n\n\n\n\nKesepakatan alur dan aturan update status\nR (ketua kelompok)\nMenyetujui mekanisme koordinasi dan menetapkan aturan pembaruan status\n\n\nPembaruan status bagian tugas saat berjalan\nA, D, dan anggota PIC masing-masing bagian\nMemperbarui kolom Status bagian sendiri saat ada perubahan progres\n\n\nPenyiapan struktur dan tautan tabel bersama\nAku\nMenyiapkan tabel tiga kolom, mengatur hak akses edit, dan membagikan ke grup\n\n\nKesiapan akses sebelum mulai mengerjakan\nSeluruh anggota kelompok\nMemastikan tabel dapat dibuka dan diedit tanpa hambatan teknis\n\n\n\nMembawa aturan langsung ke seluruh anggota tanpa menyelaraskan mekanisme dan batas tanggung jawab bersama R berisiko membuat aturan tidak dijalankan; karena itu, kesepakatan awal difokuskan bersama R sebelum dibagikan ke anggota lain.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#options-dan-trade-off",
+    "href": "portfolio/week-11.html#options-dan-trade-off",
+    "title": "Action & Agreement Challenge",
+    "section": "Options dan trade-off",
+    "text": "Options dan trade-off\n\nUji coba pada satu tugas kelompok berikutnya (durasi singkat, 3 bagian inti): risiko dan beban koordinasi rendah, mudah diukur dampaknya, tetapi cakupan bukti masih terbatas pada satu siklus tugas.\nPenerapan langsung untuk seluruh tugas hingga akhir semester: cakupan lebih luas, tetapi berisiko menimbulkan kelelahan pembaruan status apabila alur update belum terbiasa.\nCatatan status manual di chat tanpa tabel bersama: cepat dibuat, tetapi tidak menjawab masalah informasi progres yang tersebar dan sulit dipantau sekilas.\n\nBersama R, dipilih opsi 1 (uji coba pada satu tugas kelompok berikutnya dengan tabel tiga kolom) karena paling seimbang antara kemudahan adopsi dan kejelasan bukti apakah koordinasi terasa lebih ringan.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#negosiasi-agreement-eksplisit-dan-action-evidence",
+    "href": "portfolio/week-11.html#negosiasi-agreement-eksplisit-dan-action-evidence",
+    "title": "Action & Agreement Challenge",
+    "section": "Negosiasi, agreement eksplisit, dan action evidence",
+    "text": "Negosiasi, agreement eksplisit, dan action evidence\nDalam percakapan pada 7 Desember 2026 melalui WhatsApp dengan R, sempat muncul kekhawatiran bahwa anggota lupa memperbarui status setelah selesai mengerjakan bagiannya. Sebagai adaptasi, disepakati bahwa setiap PIC memperbarui status bagiannya sendiri (Belum dimulai → Proses → Selesai) tepat saat berpindah tahap, sementara pengingat hanya diberikan satu kali menjelang batas waktu masing-masing bagian.\n\nScope: satu siklus tugas kelompok UAS KIPP berikutnya menggunakan tabel tiga kolom (Bagian, PIC, Status).\nOwner: aku menyiapkan dan membagikan tabel; masing-masing PIC (A, R, D, dan anggota terkait) memperbarui status bagiannya sendiri; R memantau ringkasan progres dari tabel.\nDeadline: tabel siap dan dibagikan pada 8 Desember 2026 pukul 18.00 WIB; pembaruan status dilakukan minimal H-1 sebelum penggabungan tugas.\nEvidence: tabel status yang terisi sesuai progres aktual, log percakapan kesepakatan dengan R pada 7 Desember 2026, serta catatan perbandingan status tabel dengan progres aktual saat pemeriksaan.\nStop rule: uji coba dihentikan atau disederhanakan kembali jika pembaruan status tidak berjalan sama sekali selama dua hari berturut-turut atau justru menambah beban koordinasi ketua.\nReview: evaluasi singkat bersama R setelah tugas tersebut selesai dikumpulkan.\n\nAction evidence: tabel pembagian tugas tiga kolom telah dibuat, hak akses edit anggota telah diperiksa, dan kesepakatan alur pembaruan mandiri telah dicatat dalam log percakapan dengan R pada 7 Desember 2026 sebagai dasar pelaksanaan pada 8 Desember 2026.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#refleksi",
+    "href": "portfolio/week-11.html#refleksi",
+    "title": "Action & Agreement Challenge",
+    "section": "Refleksi",
+    "text": "Refleksi\nMenutup desire–action gap membutuhkan kesepakatan operasional yang jelas, bukan sekadar niat baik bahwa koordinasi ingin dibuat lebih rapi. Menetapkan pemilik pembaruan status per bagian, tenggat yang terukur, serta batas penghentian membantu menjaga agar kesepakatan tetap realistis dijalankan oleh seluruh anggota. Pada langkah berikutnya, aku akan memantau pelaksanaan sesuai jadwal kesepakatan dan mengevaluasi hasilnya bersama R setelah tugas berjalan.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#penggunaan-ai-1",
+    "href": "portfolio/week-11.html#penggunaan-ai-1",
+    "title": "Action & Agreement Challenge",
+    "section": "Penggunaan AI",
+    "text": "Penggunaan AI\nPortofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan elemen agreement, kejelasan pemetaan barrier dan trade-off, serta konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan rumusan stop rule yang terlalu kaku dan mengarah pada kewajiban pelaporan harian; bagian tersebut disesuaikan menjadi aturan pembaruan mandiri per bagian dengan batas evaluasi yang proporsional bagi kerja kelompok.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#self-assessment-1",
+    "href": "portfolio/week-11.html#self-assessment-1",
+    "title": "Action & Agreement Challenge",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan berdasarkan evidence\n\n\n\n\nPerson & Character\n4\nAuthority dan peran tiap pihak (R, A, D, serta pembuat tabel) dibedakan jelas sesuai alur koordinasi kelompok.\n\n\nObjective & State\n3\nDesire–action gap serta pergeseran menuju komitmen uji coba terukur terdokumentasi pada kesepakatan 7 Desember 2026.\n\n\nRepertoire, Language & AI\n4\nOpsi dan trade-off dijelaskan proporsional, bahasa percakapan konsisten, dan penyesuaian terhadap saran awal AI tercatat spesifik.\n\n\nResponse & Adaptation\n3\nKekhawatiran lupa update status ditanggapi dengan aturan pembaruan mandiri tiap PIC dan pengingat terjadwal yang terbatas.\n\n\nAgreement, Action & Relationship\n3\nScope, owner, deadline, evidence, stop rule, dan review dirumuskan jelas sambil menjaga relasi kerja kelompok tetap terbuka.\n\n\n\nTotal: 17/20 — Lanjut.",
+    "crumbs": [
+      "Beranda",
+      "Action & Agreement Challenge"
     ]
   },
   {
@@ -8143,40 +8275,62 @@
     "href": "portfolio/week-13.html#evidence-wajib",
     "title": "Public Contribution Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 13 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#konteks-performance",
-    "href": "portfolio/week-13.html#konteks-performance",
+    "objectID": "portfolio/week-13.html#public-character-target-dan-objective",
+    "href": "portfolio/week-13.html#public-character-target-dan-objective",
     "title": "Public Contribution Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Public character, target, dan objective",
+    "text": "Public character, target, dan objective\nAku hadir sebagai student contributor, bukan perwakilan resmi kampus atau kelompok UAS KIPP. Targetku adalah mahasiswa yang sedang mengerjakan tugas kelompok, terutama ketua dan anggota yang perlu memastikan pembagian tugas jelas tanpa menambah beban koordinasi.\nObjective-ku adalah membantu mahasiswa memahami manfaat pencatatan PIC, tenggat, dan status tugas secara sederhana serta mendorong mereka mempertimbangkan uji coba cara tersebut sesuai kebutuhan kelompok masing-masing.\nTAIDA map: target—mahasiswa yang mengerjakan tugas kelompok; attention—bagian tugas yang belum jelas PIC-nya; interest—tabel koordinasi tiga kolom; desire—pembagian kerja yang lebih jelas dan koordinasi yang ringan; action—mencoba format pada satu tugas dan memberikan feedback.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#evidence",
-    "href": "portfolio/week-13.html#evidence",
+    "objectID": "portfolio/week-13.html#public-artifact",
+    "href": "portfolio/week-13.html#public-artifact",
     "title": "Public Contribution Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Public artifact",
+    "text": "Public artifact\nAku menyiapkan carousel tiga panel yang dibagikan melalui Instagram Story dan grup mahasiswa.\n\nPanel 1: “Pernah bingung siapa yang bertanggung jawab atas bagian tugas kelompok?”\nPanel 2: “Coba catat tiga hal: bagian tugas dan PIC, deadline, serta status. Perbarui status hanya ketika ada perubahan.”\nPanel 3: “Mulai dari satu tugas kelompok. Sepakati formatnya bersama, lalu evaluasi apakah cara ini membantu koordinasi.”\n\nCaption: Pembagian tugas yang jelas dapat membantu anggota mengetahui tanggung jawab masing-masing. Format ini adalah usulan sederhana untuk dicoba, bukan aturan resmi kampus atau jaminan semua tugas selesai tepat waktu. Sesuaikan dengan kesepakatan kelompok.\nAlt-text: Carousel tiga panel berisi pertanyaan tentang PIC tugas kelompok, usulan tabel tiga kolom, dan ajakan mencoba serta mengevaluasi format bersama.\nSumber evidence: rancangan tabel, kesepakatan uji coba, dan catatan pembelajaran dari Week 06 hingga Week 12 dalam proyek koordinasi kelompok UAS KIPP.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#analisis-komunikasi",
-    "href": "portfolio/week-13.html#analisis-komunikasi",
+    "objectID": "portfolio/week-13.html#context-collapse-dan-reputation-check",
+    "href": "portfolio/week-13.html#context-collapse-dan-reputation-check",
     "title": "Public Contribution Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Context-collapse dan reputation check",
+    "text": "Context-collapse dan reputation check\nArtefak ini dapat dibaca oleh anggota kelompok lain, dosen, maupun mahasiswa yang tidak mengetahui konteks UAS KIPP. Karena itu aku tidak menyebut nama anggota, tidak menampilkan isi chat pribadi, dan tidak menyalahkan pihak mana pun.\nAku menghindari klaim bahwa tabel pasti membuat seluruh anggota disiplin. Kalimat yang dipakai menekankan bahwa format tersebut dapat dicoba dan dievaluasi bersama, serta bukan kebijakan resmi kampus.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#response-dan-correction",
+    "href": "portfolio/week-13.html#response-dan-correction",
+    "title": "Public Contribution Challenge",
+    "section": "Response dan correction",
+    "text": "Response dan correction\nPublikasi: carousel dibagikan pada 8 Desember 2026 melalui kanal mahasiswa setelah isi, privasi, dan sumbernya diperiksa kembali.\nPertanyaan yang muncul: “Kalau sudah ada grup chat, kenapa perlu tabel lagi?”\nRespons yang diberikan: “Grup chat tetap dipakai buat diskusi. Tabel cuma bantu merangkum siapa yang megang bagian apa, batas waktunya, dan status terakhirnya. Kalau grup chat udah cukup jalan tanpa bikin bingung, ya nggak wajib pakai tabel.”\nUntuk mencegah kesalahpahaman bahwa format ini wajib atau otomatis menyelesaikan seluruh masalah koordinasi, caption menegaskan bahwa penggunaan format bersifat opsional dan perlu disesuaikan dengan kesepakatan tiap kelompok.\nEvidence response: tangkapan layar unggahan carousel, catatan pertanyaan pembaca, serta log klarifikasi singkat pada 8 Desember 2026.\nHasil publikasi dan correction: pembaca merespons dengan menanyakan perbedaan fungsi tabel dan grup chat; klarifikasi diberikan dengan menegaskan bahwa tabel bersifat pelengkap opsional dan bukan aturan baku.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#refleksi",
+    "href": "portfolio/week-13.html#refleksi",
+    "title": "Public Contribution Challenge",
+    "section": "Refleksi",
+    "text": "Refleksi\nDalam merancang komunikasi publik, audiens luas tidak selalu memahami konteks yang sama seperti anggota kelompokku. Pesan perlu dibuat sederhana, jelas, dan tetap jujur mengenai batas manfaatnya.\nPendekatan uji coba bertahap dan evaluasi bersama membantu pembaca menilai kesesuaian format dengan kondisi kelompok masing-masing tanpa merasa dipaksa. Pada langkah berikutnya, aku akan memantau tanggapan lanjutan pembaca dan memperbarui penjelasan apabila ada bagian yang masih memicu salah tafsir.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -8187,18 +8341,7 @@
     "href": "portfolio/week-13.html#penggunaan-ai",
     "title": "Public Contribution Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
-    "crumbs": [
-      "Beranda",
-      "Public Contribution Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
-    "title": "Public Contribution Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Penggunaan AI\nPortofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan struktur bagian, keselarasan TAIDA map, serta konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan kalimat penjelasan yang terlalu kaku dan mengarah pada klaim manfaat umum; bagian tersebut diubah menjadi bahasa yang lebih alami dan proporsional untuk audiens mahasiswa.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -8209,7 +8352,7 @@
     "href": "portfolio/week-13.html#self-assessment",
     "title": "Public Contribution Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan berdasarkan evidence\n\n\n\n\nPerson & Character\n4\nPeran student contributor dan batas authority dijelaskan jelas tanpa mengatasnamakan kampus atau kelompok.\n\n\nObjective & State\n3\nTarget, objective, TAIDA map, serta respons pembaca terhadap fungsi tabel terdokumentasi dengan jelas.\n\n\nRepertoire, Language & AI\n4\nCarousel tiga panel, caption, alt-text, serta penyesuaian terhadap saran awal AI tersusun rapi dan konsisten.\n\n\nResponse & Adaptation\n3\nPertanyaan mengenai fungsi tabel dibanding grup chat dijawab langsung dengan penegasan sifat opsional format.\n\n\nAgreement, Action & Relationship\n3\nAjakan uji coba bersifat terbuka, privasi dan reputasi kelompok terjaga, serta tindak lanjut evaluasi dirumuskan jelas.\n\n\n\nTotal: 17/20 — Lanjut.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -8242,7 +8385,7 @@
     "href": "portfolio/week-15.html#evidence-wajib",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\nHalaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai UAS dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 15 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\nHalaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai UAS dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -8309,6 +8452,83 @@
     "title": "Capstone Performance Portfolio",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#person-character-dan-performance-plan",
+    "href": "portfolio/week-15.html#person-character-dan-performance-plan",
+    "title": "Capstone Performance Portfolio",
+    "section": "Person, character, dan performance plan",
+    "text": "Person, character, dan performance plan\nPada capstone ini, aku menggunakan kembali kasus koordinasi tugas kelompok UAS KIPP (Natasha Aurellia, NIM 18225101, STI ITB 2025, kelas K1) yang dikembangkan sejak Minggu 06 hingga Minggu 14. Fokusnya adalah menentukan apakah mekanisme tabel pembagian tugas tiga kolom (Bagian, PIC, dan Status) layak diteruskan, disesuaikan, atau dihentikan berdasarkan pengalaman anggota kelompok.\nCharacter-ku adalah anggota kelompok sekaligus fasilitator diskusi, bukan ketua atau pihak yang menetapkan aturan secara sepihak.\n\n\n\n\n\n\n\n\n\n\nPerson\nCharacter\nAuthority\nState saat diskusi\nKepentingan\n\n\n\n\nR\nKetua kelompok\nMengoordinasikan pembagian tugas dan mengusulkan keputusan\nDesire menuju Action: menginginkan koordinasi yang lebih ringan\nKejelasan PIC tanpa menambah beban koordinasi\n\n\nA\nAnggota kelompok\nMenentukan komitmen atas tugasnya sendiri\nInterest: menerima pembaruan saat status berubah\nFleksibilitas pengerjaan\n\n\nD\nAnggota kelompok\nMenentukan komitmen atas tugasnya sendiri\nDesire: mempertimbangkan tenggat dan pembagian kerja yang adil\nKejelasan PIC dan waktu masuk materi yang cukup\n\n\nAku\nAnggota dan fasilitator\nMenawarkan opsi, memfasilitasi diskusi, dan mengelola draf\nAction: menjalankan langkah uji coba yang terukur\nMengurangi pekerjaan ganda dan bagian yang terlewat\n\n\n\nObjective: menghasilkan keputusan bersama mengenai kelanjutan tabel tiga kolom (Bagian, PIC, dan Status), dengan owner, batas tanggung jawab, tenggat, dan review yang jelas. Jika ada keberatan spesifik, catatan perbedaan tersebut dirumuskan jelas tanpa memaksakan persetujuan sepihak.\nPerformance plan:\n\nMenjelaskan masalah ketidakjelasan PIC dan tujuan diskusi dalam dua menit.\nMenunjukkan tabel serta bukti penggunaan yang tersedia, lalu meminta anggota memeriksa interpretasi yang disusun.\nMenggali kepentingan dan keberatan setiap anggota dengan pertanyaan terbuka.\nMembandingkan pilihan melanjutkan tabel, menyederhanakan mekanismenya, atau kembali menggunakan chat.\nMerangkum agreement atau disagreement, memastikan persetujuan setiap pihak, dan menetapkan review.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
+    "href": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
+    "title": "Capstone Performance Portfolio",
+    "section": "Evidence dan decisive adaptation",
+    "text": "Evidence dan decisive adaptation\nBukti yang menjadi dasar evaluasi adalah percakapan mengenai pembagian tugas, tabel PIC dan status, serta catatan perubahan tanggung jawab. Keberhasilan tabel dinilai dari kejelasan PIC, jumlah bagian yang belum memiliki penanggung jawab, dan beban pembaruan bagi anggota, bukan sekadar dari kesediaan awal menggunakan tabel.\nNaskah latihan komunikasi:\n\nAku: “Kalau tabel ini membantu kita tahu siapa yang pegang tiap bagian, apakah menurut kalian perlu dipakai lagi untuk tugas berikutnya?”\nR: “Kalau harus terus mengingatkan orang buat update, malah nambah kerjaan aku.”\nAku: “Berarti yang perlu kita perhatikan bukan cuma tabelnya, tapi juga siapa yang bertanggung jawab memperbarui status. Menurut kalian, kalau setiap PIC cukup update saat status tugasnya berubah, apakah bebannya lebih masuk akal?”\nA: “Kalau cuma saat ada perubahan, aku lebih nyaman.”\nD: “Aku setuju selama pembagian tugasnya tetap dibicarakan dulu.”\nAku: “Oke, jadi tabel tidak menentukan pembagian secara sepihak. Kita sepakati PIC dulu, lalu masing-masing memperbarui bagiannya sendiri.”\n\nDecisive adaptation: keberatan R mengubah fokus dari sekadar mempertahankan penggunaan tabel menjadi membatasi beban koordinasi. Ketua tidak lagi ditempatkan sebagai pihak yang memperbarui semua status, dan syarat pembicaraan pembagian tugas dari D dimasukkan sebelum tabel dijalankan.\nRepertoire yang digunakan adalah active listening, paraphrasing, open question, reframing, option comparison, dan explicit close. Perubahan ini substantif karena memengaruhi mekanisme dan distribusi tanggung jawab, bukan sekadar memperhalus kalimat.\nRekaman/transcript: catatan transkrip sesi evaluasi koordinasi kelompok pada 8 Desember 2026 malam (identitas disamarkan menjadi R, A, dan D).\nEvidence penggunaan tabel: tabel tiga kolom (Bagian, PIC, Status) yang telah diperbarui sesuai progres tugas kelompok beserta tautan tersemat di grup.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#outcome",
+    "href": "portfolio/week-15.html#outcome",
+    "title": "Capstone Performance Portfolio",
+    "section": "Outcome",
+    "text": "Outcome\nAgreement yang disepakati: tabel tiga kolom digunakan untuk satu siklus tugas berikutnya. Setiap PIC memperbarui status ketika ada perubahan, sementara R hanya mengoordinasikan bagian yang belum memiliki PIC atau membutuhkan keputusan bersama. Aku menyiapkan format awal dan memfasilitasi evaluasi tanpa menjadi operator tetap.\n\n\n\n\n\n\n\n\n\nAction\nOwner\nDeadline\nEvidence\n\n\n\n\nMenyiapkan tabel tiga kolom\nAku\nAwal siklus tugas\nTautan tabel\n\n\nMenyepakati PIC setiap bagian\nSeluruh anggota, difasilitasi R\nSebelum pengerjaan dimulai\nCatatan pembagian tugas\n\n\nMemperbarui status ketika berubah\nMasing-masing PIC\nSaat status berubah\nRiwayat perubahan tabel\n\n\nMengevaluasi bagian yang belum selesai\nSeluruh anggota\nH-1 pengumpulan\nCatatan review\n\n\nMemutuskan lanjut, ubah, atau berhenti\nSeluruh anggota\nSetelah pengumpulan\nRingkasan keputusan\n\n\n\nSpecific disagreement dan penanganan: jika ada anggota yang keberatan terhadap pembaruan tabel pada bagian tertentu, pembaruan ringkas melalui pesan di grup tetap tersedia sebagai jalur alternatif tanpa memaksakan persetujuan dari pihak yang diam.\nRelationship outcome: R tidak menanggung beban koordinasi sendirian, A tetap memiliki fleksibilitas pengerjaan, dan D memperoleh kepastian pembagian kerja serta waktu penggabungan. Hubungan kerja kelompok tetap terjaga karena tabel dipakai sebagai alat bantu koordinasi, bukan alat pengawasan atau saling menyalahkan.\nAgreement/disagreement dan relationship outcome: R, A, dan D menyepakati kelanjutan tabel tiga kolom dengan pembaruan saat status berubah dan review pada H-1, dengan catatan terbuka untuk penyesuaian apabila ada kendala teknis atau beban tambahan.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "href": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "title": "Capstone Performance Portfolio",
+    "section": "Observer feedback dan replay",
+    "text": "Observer feedback dan replay\nAspek yang diperiksa oleh observer rekan sejawat adalah ketepatan membaca state, kemampuan mendengarkan keberatan, kejelasan pembagian authority, serta apakah adaptation menghasilkan perubahan mekanisme yang relevan.\nObserver feedback: catatan tinjauan rekan sejawat pada 8 Desember 2026 mencatat bahwa respons terhadap keberatan R sudah tepat sasaran, namun kalimat pembuka terlalu mengasumsikan manfaat tabel sebelum dievaluasi bersama.\nPada sesi awal, kalimat pembuka yang terlalu mengasumsikan manfaat tabel adalah:\n\n“Tabel ini sudah membantu koordinasi kita, jadi sebaiknya kita lanjutkan.”\n\nKalimat yang dipakai pada replay:\n\n“Tabel ini dibuat supaya PIC lebih jelas, tetapi kita perlu melihat apakah penggunaannya benar-benar membantu atau justru menambah pekerjaan. Bagian mana yang menurut kalian perlu dipertahankan, diubah, atau dihentikan?”\n\nRevisi replay ini memisahkan tujuan awal solusi dari penilaian manfaat aktual, sehingga anggota tetap leluasa menilai, mengubah, atau menghentikan mekanisme.\nEvidence replay: catatan sesi replay dan log penyesuaian kalimat pembuka pada 8 Desember 2026 setelah menerima feedback observer.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#ai-critique-dan-reflection",
+    "href": "portfolio/week-15.html#ai-critique-dan-reflection",
+    "title": "Capstone Performance Portfolio",
+    "section": "AI critique dan reflection",
+    "text": "AI critique dan reflection\nAI membantu merapikan struktur narasi, menguji konsistensi objective, state, authority, dan agreement, serta membantu membandingkan opsi. Salah satu kecenderungan draf awal AI adalah terlalu cepat mengarahkan pada persetujuan penggunaan tabel, sehingga perlu dikalibrasi ulang agar opsi perubahan dan penghentian tetap terbuka.\nBatasan AI tetap dijaga: AI tidak menetapkan PIC, tidak menyatakan persetujuan atas nama anggota, dan tidak menilai dinamika hubungan personal tanpa bukti interaksi nyata.\nRefleksi: rangkaian kerja dari Minggu 06 hingga Minggu 15 menegaskan bahwa komunikasi berpusat pada person menuntut keselarasan antara masalah yang diakui, mekanisme solusi, keadaan yang diinginkan, dan kesepakatan tindakan yang realistis. Mendengarkan keberatan sebagai dasar penyesuaian mekanisme menjaga kualitas kerja sama sekaligus kejelasan tanggung jawab. Jika materi ini dikembangkan untuk paket UAS, catatan revisi dan tindak lanjut lanjutan akan dirangkum secara terpisah pada berkas UAS.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#penggunaan-ai-1",
+    "href": "portfolio/week-15.html#penggunaan-ai-1",
+    "title": "Capstone Performance Portfolio",
+    "section": "Penggunaan AI",
+    "text": "Penggunaan AI\nPortofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan struktur bagian, keselarasan pemetaan peran serta replay, dan konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan kalimat evaluasi yang terlalu menyimpulkan manfaat tabel; bagian tersebut disesuaikan menjadi pertanyaan terbuka yang menguji manfaat, perubahan, atau penghentian mekanisme bersama anggota.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#self-assessment-1",
+    "href": "portfolio/week-15.html#self-assessment-1",
+    "title": "Capstone Performance Portfolio",
+    "section": "Self-assessment",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan berdasarkan evidence\n\n\n\n\nPerson & Character\n4\nPeran, kewenangan, dan state aku, R, A, serta D dipetakan konsisten dengan batasan fasilitator yang jelas.\n\n\nObjective & State\n3\nTujuan keputusan bersama (lanjut, ubah, atau berhenti) dan pergeseran kesepakatan terdokumentasi jelas, meski masih berbasis ringkasan catatan tanpa lampiran mentah.\n\n\nRepertoire, Language & AI\n4\nNaskah, pertanyaan terbuka, replay, kritik terhadap saran awal AI, dan bahasa percakapan tersusun rapi dan konsisten.\n\n\nResponse & Adaptation\n3\nKeberatan R soal beban pengingat dan feedback observer terkait kalimat pembuka ditanggapi dengan perubahan mekanisme dan naskah replay.\n\n\nAgreement, Action & Relationship\n3\nRencana tindakan, owner, tenggat, penanganan keberatan, dan hasil hubungan kelompok dirumuskan jelas.\n\n\n\nTotal: 17/20 — Lanjut.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
