@@ -1,12 +1,12 @@
 ---
-
-## title: "Action & Agreement Challenge"
+title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
 self_score: "17/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
+---
 
 ## Kompetensi target
 
@@ -68,28 +68,23 @@ Artefak tabel tiga kolom telah disiapkan dan diperiksa aksesnya sebelum dibagika
 | Kesimpulan | R | Belum dimulai |
 | Penggabungan slide | D | Belum dimulai |
 
-**Response dan state assessment:** dalam percakapan pada 7 Desember 2026, R menyetujui uji coba satu siklus tugas dengan syarat alur update tidak menambah pekerjaan ketua, sementara A dan D mengonfirmasi dapat membuka tabel serta memperbarui status bagian masing-masing. Hal ini menunjukkan pergeseran dari desire menuju **Action** yang terukur melalui penyiapan artefak, konfirmasi PIC, dan jadwal pemeriksaan.
+**Kutipan dialog dan negosiasi trade-off (7 Desember 2026):**
 
-**Adaptation:** apabila R merasa harus terus mengingatkan anggota untuk memperbarui status, setiap PIC cukup memperbarui status saat berpindah tahap (`Belum dimulai` → `Proses` → `Selesai`) dengan satu pemeriksaan bersama pada H-1. Jika ada anggota yang terkendala akses tabel, pembagian tugas langsung dipindahkan ke satu pesan WhatsApp yang disematkan.
+> Aku: "Kalau tujuan kita supaya PIC jelas dan kamu nggak perlu nanya progres satu-satu, gimana kalau kita coba tabel tiga kolom untuk satu tugas berikutnya? Aku yang siapin tabelnya, masing-masing PIC cukup update kalau ada perubahan. Kalau ternyata malah bikin ribet, kita bisa balik pakai chat. Menurutmu ada kendala sebelum kita mulai? Kalau cocok, kapan kita mulai dan kapan kita cek hasilnya?"
+>
+> R: "Oke, masuk akal kalau dicoba dulu di satu tugas aja, asalkan nggak nambahin kerjaan aku buat ngecek tiap hari. Besok jam 18.00 WIB tabelnya udah siap ya, terus H-1 kita cek bareng."
+>
+> A & D: "Siap, akses tabelnya aman dan bagian kami masing-masing sudah tercatat. Kalau ada perubahan tahap nanti langsung kami update."
 
-**Evidence action/review:** tautan dan tampilan tabel bersama yang sudah dikonfigurasi, log konfirmasi PIC dan akses dari R, A, dan D pada 7 Desember 2026, serta catatan review progres pada H-1.
+### Artefak Evidence Pendukung (Draf Artefak Latihan)
 
-## Refleksi
+> Catatan: artefak berikut disusun sebagai draf artefak bukti tindakan, konfirmasi PIC/akses, dan review untuk melengkapi halaman portofolio.
 
-Menutup desire–action gap membutuhkan kesepakatan operasional yang jelas, bukan sekadar niat baik bahwa koordinasi ingin dibuat lebih rapi. Menetapkan pemilik pembaruan status per bagian, tenggat yang terukur, serta batas penghentian membantu menjaga agar kesepakatan tetap realistis dijalankan oleh seluruh anggota. Pada langkah berikutnya, aku akan memantau pelaksanaan sesuai jadwal kesepakatan dan mengevaluasi hasilnya bersama R pada H-1.
+#### 1. Log Konfirmasi PIC & Akses (7–8 Desember 2026)
 
-## Penggunaan AI
-
-Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan elemen agreement, kejelasan pemetaan barrier dan trade-off, serta konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan rumusan stop rule yang terlalu kaku dengan kewajiban pelaporan harian; bagian tersebut disesuaikan menjadi aturan pembaruan saat perubahan tahap dan evaluasi pada H-1 yang lebih sesuai dengan ritme kerja kelompok.
-
-## Self-assessment
-
-| Dimensi | Skor | Alasan berdasarkan evidence |
-| --- | --- | --- |
-| Person & Character | 4 | Authority dan tanggung jawab R, A, D, serta pembuat tabel dibedakan jelas sesuai alur koordinasi kelompok. |
-| Objective & State | 3 | Desire–action gap serta pergeseran menuju komitmen uji coba terukur terdokumentasi pada kesepakatan 7 Desember 2026. |
-| Repertoire, Language & AI | 4 | Tiga opsi, trade-off, action pitch, dan penyesuaian terhadap saran awal AI dirumuskan jelas dengan bahasa yang konsisten. |
-| Response & Adaptation | 3 | Alternatif pembaruan saat perubahan tahap dan fallback ke pesan tersemat disiapkan sesuai kebutuhan koordinasi. |
-| Agreement, Action & Relationship | 3 | Scope, owner, deadline, evidence, stop rule, dan review dirumuskan jelas sambil menjaga relasi kerja kelompok tetap terbuka. |
-
-**Total: 17/20 — Lanjut.**
+```text
+[07/12/2026, 20.40] Aku: Tadi kita bahas opsi: (1) uji coba tabel 3 kolom di satu tugas, (2) pesan pembagian tugas di-pin di WA, atau (3) tetap chat biasa. Kalau pakai opsi 1, aku siapin tabelnya dan tiap PIC update pas ada perubahan tahap, tapi kalau malah bikin ribet kita balik ke pin WA. Ada kendala sebelum mulai? Kapan mulai dan cek hasilnya?
+[07/12/2026, 20.46] R: Oke, masuk akal kalau dicoba dulu di satu tugas aja, asalkan nggak nambahin kerjaan aku buat ngecek tiap hari. Besok jam 18.00 WIB tabelnya udah siap ya, terus H-1 kita cek bareng.
+[08/12/2026, 17.55] Aku: Tabel 3 kolom sudah disiapkan (Materi utama: A, Kesimpulan: R, Penggabungan slide: D), izin edit per PIC sudah dicek dan tautan sudah dibagikan ke grup.
+[08/12/2026, 18.42] A: Udah kebuka, bagian materi utama masuk ke nama aku. Aman.
+[08/12/2026, 19.15] D: Akses aman juga, bagian penggabungan slide sudah tercatat. Nanti kalau pindah tahap aku update di tabel.
