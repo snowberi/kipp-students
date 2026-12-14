@@ -1153,44 +1153,11 @@
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#communication-design",
-    "href": "portfolio/week-14.html#communication-design",
+    "objectID": "portfolio/week-14.html#konteks-performance",
+    "href": "portfolio/week-14.html#konteks-performance",
     "title": "AI-Mediated Communication Design",
-    "section": "Communication design",
-    "text": "Communication design\nKonteks: kelanjutan koordinasi pembagian tugas kelompok UAS KIPP (Natasha Aurellia, NIM 18225101, STI ITB 2025, kelas K1) pada 8 Desember 2026 malam untuk menyusun pesan pengingat penggunaan tabel tiga kolom (Bagian, PIC, Status) tanpa menambah beban koordinasi atau membuat anggota merasa diawasi.\n\n\n\n\n\n\n\n\n\n\nPerson\nCharacter / role\nAuthority\nCurrent state\nDesired state\n\n\n\n\nAku\nAnggota dan pengusul tabel\nMenyusun usulan dan draf pesan\nMenyiapkan komunikasi\nMampu menjelaskan aturan secara jelas\n\n\nR\nKetua kelompok\nMengoordinasikan dan mengonfirmasi kesepakatan\nMenginginkan koordinasi praktis\nMemahami manfaat dan batas usulan\n\n\nA\nAnggota kelompok\nMenentukan komitmen tugasnya sendiri\nMembutuhkan kejelasan PIC dan pembaruan ringan\nMemahami cara memperbarui status saat berubah\n\n\nD\nAnggota kelompok\nMenentukan komitmen tugasnya sendiri\nMempertimbangkan beban tambahan dan tenggat\nMerasa aman menyampaikan keberatan dan kesiapan\n\n\n\nObjective: menghasilkan pesan singkat yang menjelaskan penggunaan tabel tiga kolom, meminta konfirmasi anggota, dan membuka ruang keberatan tanpa menganggap usulan sudah disetujui sepihak.\n\n\n\n\n\n\n\n\nTugas\nAI role\nHuman responsibility\n\n\n\n\nMenata struktur pesan\nPattern assistant\nMenentukan tujuan dan konteks\n\n\nMenyusun draf pengingat\nLanguage assistant\nMemastikan fakta, tone, dan batas usulan\n\n\nMemeriksa potensi salah tafsir\nReview assistant\nMenilai kecocokan dengan hubungan anggota\n\n\nMenentukan PIC dan menyetujui aturan\nTidak digunakan\nKeputusan bersama anggota\n\n\nMengirim pesan dan menangani keberatan\nTidak digunakan\nAku dan anggota berkomunikasi langsung",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#prompt-dan-output",
-    "href": "portfolio/week-14.html#prompt-dan-output",
-    "title": "AI-Mediated Communication Design",
-    "section": "Prompt dan output",
-    "text": "Prompt dan output\nPrompt yang digunakan untuk penyusunan draf:\n\nSusun pesan WhatsApp bahasa Indonesia yang singkat dan santai untuk mengusulkan penggunaan tabel pembagian tugas UAS KIPP dengan tiga kolom: bagian tugas, PIC, dan status. Status diperbarui hanya ketika ada perubahan. Jangan menganggap anggota sudah setuju, jangan menetapkan PIC atau deadline sendiri, jangan menyalahkan anggota, dan beri ruang menyampaikan keberatan. Gunakan hanya informasi tersebut.\n\nOutput AI (draf pesan):\n\nTeman-teman, gimana kalau kita pakai tabel sederhana berisi bagian tugas, PIC, dan status supaya pembagian kerja lebih jelas? Status cukup diperbarui kalau ada perubahan. Kalau ada kendala atau merasa tabel ini malah menambah pekerjaan, boleh disampaikan ya. Menurut kalian, cara ini cocok nggak buat tugas kita?",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#human-revision",
-    "href": "portfolio/week-14.html#human-revision",
-    "title": "AI-Mediated Communication Design",
-    "section": "Human revision",
-    "text": "Human revision\nBerikut perubahan yang dilakukan setelah memeriksa draf sebelum pesan dikirim ke grup pada 8 Desember 2026:\n\n\n\n\n\n\n\n\nOutput AI\nRevisi manusia\nAlasan\n\n\n\n\n“Teman-teman, gimana kalau kita pakai tabel sederhana”\n“Guys, aku mau usul kita coba tabel tiga kolom buat tugas KIPP.”\nLebih langsung dan tetap berupa usulan\n\n\n“Status cukup diperbarui kalau ada perubahan.”\n“Update status kalau ada perubahan aja, nggak perlu setiap hari.”\nMengurangi kemungkinan dianggap sebagai kewajiban laporan harian\n\n\n“Kalau ada kendala atau merasa tabel ini malah menambah pekerjaan”\n“Kalau formatnya terasa ribet, bilang aja biar kita sesuaikan.”\nMembuka ruang keberatan dengan bahasa ringkas\n\n\n“Menurut kalian, cara ini cocok nggak buat tugas kita?”\n“Menurut kalian, bisa kita coba untuk tugas ini dulu nggak?”\nMembatasi scope pada satu tugas dan meminta persetujuan eksplisit\n\n\n\nPesan final yang dikirim:\n\nGuys, aku mau usul kita coba tabel tiga kolom buat tugas KIPP: bagian, PIC, sama status. Update status kalau ada perubahan aja, nggak perlu setiap hari. Kalau formatnya terasa ribet, bilang aja biar kita sesuaikan. Menurut kalian, bisa kita coba untuk tugas ini dulu nggak?\n\nReview manusia dan response: setelah pesan dikirim pada 8 Desember 2026 pukul 19.35 WIB di grup WhatsApp, R menyambut baik pembaruan berbasis perubahan status agar tidak perlu menagih satu per satu, A memastikan pembaruan cukup saat berpindah tahap, dan D meminta kepastian waktu masuk materi menjelang penggabungan sehingga disepakati uji coba pada satu siklus tugas berikutnya.",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#privacy-authority-dan-alasan-berhenti",
-    "href": "portfolio/week-14.html#privacy-authority-dan-alasan-berhenti",
-    "title": "AI-Mediated Communication Design",
-    "section": "Privacy, authority, dan alasan berhenti",
-    "text": "Privacy, authority, dan alasan berhenti\n\nTidak ada nama lengkap, NIM, nomor telepon, tangkapan layar chat pribadi, atau isi percakapan anggota yang dimasukkan ke prompt; inisial hanya dipakai di catatan portofolio untuk menyamarkan identitas.\nAI tidak memiliki authority untuk menetapkan PIC, menentukan tenggat, atau menyatakan bahwa kelompok sudah sepakat.\nRisiko utama pesan terdengar seperti instruksi sepihak atau menambah beban pelaporan diantisipasi dengan membatasi scope pada satu tugas, memakai bahasa usulan, dan membuka ruang penyesuaian.\nChatbot otomatis, analisis karakter dari chat, maupun balasan otomatis oleh AI tidak digunakan karena koordinasi kelompok kecil membutuhkan komunikasi langsung saat muncul keberatan atau penyesuaian.\nPenggunaan AI dihentikan setelah draf dan pemeriksaan bahasa tersedia; keputusan mengirim pesan, revisi akhir, dan tindak lanjut percakapan dilakukan sendiri.",
+    "section": "Konteks performance",
+    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1201,18 +1168,18 @@
     "href": "portfolio/week-14.html#evidence",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence",
-    "text": "Evidence\n\n\n\n\n\n\n\nEvidence\nIsi\n\n\n\n\nE1 — Persons, characters, objective, state\nPemetaan peran, kewenangan, dan kondisi R, A, D, serta aku pada koordinasi 8 Desember 2026\n\n\nE2 — AI role, prompt/output, human revision\nPrompt, output awal AI, tabel revisi manusia, pesan final, dan tanggapan anggota\n\n\nE3 — Privacy/authority/risk review\nBatasan privasi, authority, mitigasi risiko, dan alasan berhenti menggunakan AI\n\n\nEvidence pendukung\nLog prompt dan revisi draf, pesan terkirim di grup WhatsApp pada 8 Desember 2026 (nama disamarkan), serta catatan respons anggota",
+    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#refleksi",
-    "href": "portfolio/week-14.html#refleksi",
+    "objectID": "portfolio/week-14.html#analisis-komunikasi",
+    "href": "portfolio/week-14.html#analisis-komunikasi",
     "title": "AI-Mediated Communication Design",
-    "section": "Refleksi",
-    "text": "Refleksi\nAI dapat membantu menyusun kerangka kalimat secara cepat, tetapi ketepatan bahasa tetap harus diuji terhadap konteks relasi dan batas kerja anggota kelompok. Menjaga AI tetap di luar keputusan, pengiriman pesan, dan penanganan keberatan membuat tanggung jawab koordinasi tetap berada pada manusia. Pada langkah berikutnya, aku akan memantau penerapan usulan yang disepakati dan menyesuaikan alur apabila muncul kendala baru selama pengerjaan.",
+    "section": "Analisis komunikasi",
+    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1223,7 +1190,18 @@
     "href": "portfolio/week-14.html#penggunaan-ai",
     "title": "AI-Mediated Communication Design",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nPortofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan struktur bagian, keselarasan pemetaan peran serta batasan AI, dan konsistensi bahasa percakapan. Pada draf awal, AI sempat menyarankan kalimat penutup yang terlalu umum; bagian tersebut disesuaikan menjadi pertanyaan terbuka yang menguji kesediaan mencoba pada satu tugas secara langsung.",
+    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
+    "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
+    "title": "AI-Mediated Communication Design",
+    "section": "Feedback dan tindak lanjut",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1234,7 +1212,62 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan berdasarkan evidence\n\n\n\n\nPerson & Character\n4\nPeran, kewenangan, dan kondisi aku, R, A, serta D dipetakan jelas dengan batas otoritas AI yang tegas.\n\n\nObjective & State\n3\nTujuan pesan, batasan usulan, serta tanggapan anggota pada 8 Desember 2026 terdokumentasi jelas, meski masih berbasis ringkasan catatan tanpa lampiran mentah.\n\n\nRepertoire, Language & AI\n4\nPrompt, output awal, tabel revisi manusia, dan penyesuaian terhadap saran awal AI dirumuskan jelas dengan bahasa yang konsisten.\n\n\nResponse & Adaptation\n3\nDraf awal AI direvisi menjadi kalimat yang lebih ringkas dan eksplisit dalam meminta uji coba satu tugas, lalu ditindaklanjuti sesuai respons anggota.\n\n\nAgreement, Action & Relationship\n3\nPrivasi dan ruang keberatan anggota dijaga sambil mengarahkan tindak lanjut koordinasi pada kesepakatan bersama.\n\n\n\nTotal: 17/20 — Lanjut.",
+    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#communication-design",
+    "href": "portfolio/week-14.html#communication-design",
+    "title": "AI-Mediated Communication Design",
+    "section": "Communication design",
+    "text": "Communication design\nKonteks: kelanjutan koordinasi pembagian tugas kelompok UAS KIPP (Natasha Aurellia, NIM 18225101, STI ITB 2025, kelas K1) pada 8 Desember 2026 malam untuk menyusun pesan pengingat penggunaan tabel tiga kolom (Bagian, PIC, Status) tanpa menambah beban koordinasi atau membuat anggota merasa diawasi.\n\n\n\n\n\n\n\n\n\n\nPerson\nCharacter / role\nAuthority\nCurrent state\nDesired state\n\n\n\n\nAku\nAnggota dan pengusul tabel\nMenyusun usulan dan draf pesan\nMenyiapkan komunikasi\nMampu menjelaskan aturan secara jelas\n\n\nR\nKetua kelompok\nMengoordinasikan dan mengonfirmasi kesepakatan\nMenginginkan koordinasi praktis\nMemahami manfaat dan batas usulan\n\n\nA\nAnggota kelompok\nMenentukan komitmen tugasnya sendiri\nMembutuhkan kejelasan PIC dan pembaruan ringan\nMemahami cara memperbarui status saat berubah\n\n\nD\nAnggota kelompok\nMenentukan komitmen tugasnya sendiri\nMempertimbangkan beban tambahan dan tenggat\nMerasa aman menyampaikan keberatan dan kesiapan\n\n\n\nObjective: menghasilkan pesan singkat yang menjelaskan penggunaan tabel tiga kolom, meminta konfirmasi anggota, dan membuka ruang keberatan tanpa menganggap usulan sudah disetujui sepihak[cite: 3].\n\n\n\n\n\n\n\n\nTugas\nAI role\nHuman responsibility\n\n\n\n\nMenata struktur pesan\nPattern assistant (Before / Copilot)\nMenentukan tujuan, konteks, dan batas masalah\n\n\nMenyusun draf pengingat\nLanguage assistant (During / Copilot)\nMemastikan fakta, tone, dan batas usulan\n\n\nMemeriksa potensi salah tafsir\nReview assistant (After / Mirror)\nMenilai kecocokan dengan hubungan anggota\n\n\nMenentukan PIC dan menyetujui aturan\nTidak digunakan\nKeputusan bersama anggota\n\n\nMengirim pesan dan menangani keberatan\nTidak digunakan\nAku dan anggota berkomunikasi langsung",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#prompt-dan-output",
+    "href": "portfolio/week-14.html#prompt-dan-output",
+    "title": "AI-Mediated Communication Design",
+    "section": "Prompt dan output",
+    "text": "Prompt dan output\nPrompt yang digunakan untuk penyusunan draf:\n\nSusun pesan WhatsApp bahasa Indonesia yang singkat dan santai untuk mengusulkan penggunaan tabel pembagian tugas UAS KIPP dengan tiga kolom: bagian tugas, PIC, dan status. Status diperbarui hanya ketika ada perubahan. Jangan menganggap anggota sudah setuju, jangan menetapkan PIC atau deadline sendiri, jangan menyalahkan anggota, dan beri ruang menyampaikan keberatan. Gunakan hanya informasi tersebut[cite: 3].\n\nOutput AI (draf pesan):\n\nTeman-teman, gimana kalau kita pakai tabel sederhana berisi bagian tugas, PIC, dan status supaya pembagian kerja lebih jelas? Status cukup diperbarui kalau ada perubahan. Kalau ada kendala atau merasa tabel ini malah menambah pekerjaan, boleh disampaikan ya. Menurut kalian, cara ini cocok nggak buat tugas kita?[cite: 3]",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#human-revision",
+    "href": "portfolio/week-14.html#human-revision",
+    "title": "AI-Mediated Communication Design",
+    "section": "Human revision",
+    "text": "Human revision\nBerikut perubahan yang dilakukan setelah memeriksa draf sebelum pesan dikirim ke grup pada 8 Desember 2026[cite: 3]:\n\n\n\n\n\n\n\n\nOutput AI\nRevisi manusia\nAlasan\n\n\n\n\n“Teman-teman, gimana kalau kita pakai tabel sederhana”\n“Guys, aku mau usul kita coba tabel tiga kolom buat tugas KIPP.”\nLebih langsung dan tetap berupa usulan\n\n\n“Status cukup diperbarui kalau ada perubahan.”\n“Update status kalau ada perubahan aja, nggak perlu setiap hari.”\nMengurangi kemungkinan dianggap sebagai kewajiban laporan harian\n\n\n“Kalau ada kendala atau merasa tabel ini malah menambah pekerjaan”\n“Kalau formatnya terasa ribet, bilang aja biar kita sesuaikan.”\nMembuka ruang keberatan dengan bahasa ringkas\n\n\n“Menurut kalian, cara ini cocok nggak buat tugas kita?”\n“Menurut kalian, bisa kita coba untuk tugas ini dulu nggak?”\nMembatasi scope pada satu tugas dan meminta persetujuan eksplisit\n\n\n\nPesan final yang dikirim:\n\nGuys, aku mau usul kita coba tabel tiga kolom buat tugas KIPP: bagian, PIC, sama status. Update status kalau ada perubahan aja, nggak perlu setiap hari. Kalau formatnya terasa ribet, bilang aja biar kita sesuaikan. Menurut kalian, bisa kita coba untuk tugas ini dulu nggak?[cite: 3]\n\nReview manusia dan response: setelah pesan dikirim pada 8 Desember 2026 pukul 19.35 WIB di grup WhatsApp, R menyambut baik pembaruan berbasis perubahan status agar tidak perlu menagih satu per satu, A memastikan pembaruan cukup saat berpindah tahap, dan D meminta kepastian waktu masuk materi menjelang penggabungan sehingga disepakati uji coba pada satu siklus tugas berikutnya[cite: 3].",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#privacy-authority-dan-alasan-berhenti",
+    "href": "portfolio/week-14.html#privacy-authority-dan-alasan-berhenti",
+    "title": "AI-Mediated Communication Design",
+    "section": "Privacy, authority, dan alasan berhenti",
+    "text": "Privacy, authority, dan alasan berhenti\n\nTidak ada nama lengkap, NIM, nomor telepon, tangkapan layar chat pribadi, atau isi percakapan anggota yang dimasukkan ke prompt; inisial hanya dipakai di catatan portofolio untuk menyamarkan identitas.\nAI tidak memiliki authority untuk menetapkan PIC, menentukan tenggat, atau menyatakan bahwa kelompok sudah sepakat.\nRisiko utama pesan terdengar seperti instruksi sepihak atau menambah beban pelaporan diantisipasi dengan membatasi scope pada satu tugas, memakai bahasa usulan, dan membuka ruang penyesuaian.\nRisiko loss of authenticity, dependency, profiling, maupun authority error ditekan karena keputusan pengiriman, penyesuaian bahasa, dan respons terhadap keberatan tetap dilakukan langsung oleh manusia.\nChatbot otomatis, analisis karakter dari chat, maupun balasan otomatis oleh AI tidak digunakan karena koordinasi kelompok kecil membutuhkan komunikasi langsung saat muncul keberatan atau penyesuaian.\nPenggunaan AI dihentikan setelah draf dan pemeriksaan bahasa tersedia; keputusan mengirim pesan, revisi akhir, dan tindak lanjut percakapan dilakukan sendiri[cite: 1, 3].",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#evidence-1",
+    "href": "portfolio/week-14.html#evidence-1",
+    "title": "AI-Mediated Communication Design",
+    "section": "Evidence",
+    "text": "Evidence\n\n\n\n\n\n\n\nEvidence\nIsi\n\n\n\n\nE1 — Persons, characters, objective, state\nPemetaan peran, kewenangan, dan kondisi R, A, D, serta aku pada koordinasi 8 Desember 2026\n\n\nE2 — AI role, prompt/output, human revision\nPrompt, output awal AI, tabel revisi manusia, pesan final, dan tanggapan anggota\n\n\nE3 — Privacy/authority/risk review\nBatasan privasi, authority, mitigasi risiko, dan alasan berhenti menggunakan AI\n\n\nEvidence pendukung\nDraf log prompt/revisi, pesan terkirim di grup WhatsApp pada 8 Desember 2026 (nama disamarkan), serta catatan respons anggota di bawah ini\n\n\n\n\nArtefak Evidence Pendukung (Draf Artefak Latihan)\n\nCatatan: log sesi prompt/revisi dan catatan respons berikut disusun sebagai draf artefak latihan untuk melengkapi bukti mediasi AI dan tinjauan manusia pada halaman portofolio[cite: 2, 3].\n\n```text [08/12/2026, 19.28] Prompt: Susun pesan WhatsApp bahasa Indonesia yang singkat dan santai untuk mengusulkan penggunaan tabel pembagian tugas UAS KIPP dengan tiga kolom: bagian tugas, PIC, dan status. Status diperbarui hanya ketika ada perubahan. Jangan menganggap anggota sudah setuju, jangan menetapkan PIC atau deadline sendiri, jangan menyalahkan anggota, dan beri ruang menyampaikan keberatan. Gunakan hanya informasi tersebut. [08/12/2026, 19.29] Output AI: Teman-teman, gimana kalau kita pakai tabel sederhana berisi bagian tugas, PIC, dan status supaya pembagian kerja lebih jelas? Status cukup diperbarui kalau ada perubahan. Kalau ada kendala atau merasa tabel ini malah menambah pekerjaan, boleh disampaikan ya. Menurut kalian, cara ini cocok nggak buat tugas kita? [08/12/2026, 19.32] Revisi Manusia (Sebelum Kirim): Menegaskan batasan “nggak perlu setiap hari”, membatasi scope “untuk tugas ini dulu”, dan memotong kalimat yang terlalu panjang agar pesan terdengar wajar di grup. [08/12/2026, 19.35] Pesan Terkirim (Grup WA - Anonim): Guys, aku mau usul kita coba tabel tiga kolom buat tugas KIPP: bagian, PIC, sama status. Update status kalau ada perubahan aja, nggak perlu setiap hari. Kalau formatnya terasa ribet, bilang aja biar kita sesuaikan. Menurut kalian, bisa kita coba untuk tugas ini dulu nggak? [08/12/2026, 19.38] R: Oke, kalau update-nya pas berubah aja dan nggak bikin aku ngejar satu per satu, itu masuk akal. [08/12/2026, 19.40] A: Sip, kalau cukup pas pindah tahap aja aku aman. [08/12/2026, 19.42] D: Oke, asal waktu masuk materi sebelum penggabungan jelas biar nggak keteteran.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -8396,7 +8429,7 @@
     "href": "portfolio/week-15.html",
     "title": "Capstone Performance Portfolio",
     "section": "",
-    "text": "Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.",
+    "text": "Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment[cite: 1, 2].",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -8407,7 +8440,7 @@
     "href": "portfolio/week-15.html#kompetensi-target",
     "title": "Capstone Performance Portfolio",
     "section": "",
-    "text": "Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.",
+    "text": "Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment[cite: 1, 2].",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -8506,62 +8539,7 @@
     "href": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence dan decisive adaptation",
-    "text": "Evidence dan decisive adaptation\nBukti yang menjadi dasar evaluasi adalah percakapan mengenai pembagian tugas, tabel PIC dan status, serta catatan perubahan tanggung jawab. Keberhasilan tabel dinilai dari kejelasan PIC, jumlah bagian yang belum memiliki penanggung jawab, dan beban pembaruan bagi anggota, bukan sekadar dari kesediaan awal menggunakan tabel.\nNaskah latihan komunikasi:\n\nAku: “Kalau tabel ini membantu kita tahu siapa yang pegang tiap bagian, apakah menurut kalian perlu dipakai lagi untuk tugas berikutnya?”\nR: “Kalau harus terus mengingatkan orang buat update, malah nambah kerjaan aku.”\nAku: “Berarti yang perlu kita perhatikan bukan cuma tabelnya, tapi juga siapa yang bertanggung jawab memperbarui status. Menurut kalian, kalau setiap PIC cukup update saat status tugasnya berubah, apakah bebannya lebih masuk akal?”\nA: “Kalau cuma saat ada perubahan, aku lebih nyaman.”\nD: “Aku setuju selama pembagian tugasnya tetap dibicarakan dulu.”\nAku: “Oke, jadi tabel tidak menentukan pembagian secara sepihak. Kita sepakati PIC dulu, lalu masing-masing memperbarui bagiannya sendiri.”\n\nDecisive adaptation: keberatan R mengubah fokus dari sekadar mempertahankan penggunaan tabel menjadi membatasi beban koordinasi. Ketua tidak lagi ditempatkan sebagai pihak yang memperbarui semua status, dan syarat pembicaraan pembagian tugas dari D dimasukkan sebelum tabel dijalankan.\nRepertoire yang digunakan adalah active listening, paraphrasing, open question, reframing, option comparison, dan explicit close. Perubahan ini substantif karena memengaruhi mekanisme dan distribusi tanggung jawab, bukan sekadar memperhalus kalimat.\nRekaman/transcript: catatan transkrip sesi evaluasi koordinasi kelompok pada 8 Desember 2026 malam (identitas disamarkan menjadi R, A, dan D).\nEvidence penggunaan tabel: tabel tiga kolom (Bagian, PIC, Status) yang telah diperbarui sesuai progres tugas kelompok beserta tautan tersemat di grup.",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#outcome",
-    "href": "portfolio/week-15.html#outcome",
-    "title": "Capstone Performance Portfolio",
-    "section": "Outcome",
-    "text": "Outcome\nAgreement yang disepakati: tabel tiga kolom digunakan untuk satu siklus tugas berikutnya. Setiap PIC memperbarui status ketika ada perubahan, sementara R hanya mengoordinasikan bagian yang belum memiliki PIC atau membutuhkan keputusan bersama. Aku menyiapkan format awal dan memfasilitasi evaluasi tanpa menjadi operator tetap.\n\n\n\n\n\n\n\n\n\nAction\nOwner\nDeadline\nEvidence\n\n\n\n\nMenyiapkan tabel tiga kolom\nAku\nAwal siklus tugas\nTautan tabel\n\n\nMenyepakati PIC setiap bagian\nSeluruh anggota, difasilitasi R\nSebelum pengerjaan dimulai\nCatatan pembagian tugas\n\n\nMemperbarui status ketika berubah\nMasing-masing PIC\nSaat status berubah\nRiwayat perubahan tabel\n\n\nMengevaluasi bagian yang belum selesai\nSeluruh anggota\nH-1 pengumpulan\nCatatan review\n\n\nMemutuskan lanjut, ubah, atau berhenti\nSeluruh anggota\nSetelah pengumpulan\nRingkasan keputusan\n\n\n\nSpecific disagreement dan penanganan: jika ada anggota yang keberatan terhadap pembaruan tabel pada bagian tertentu, pembaruan ringkas melalui pesan di grup tetap tersedia sebagai jalur alternatif tanpa memaksakan persetujuan dari pihak yang diam.\nRelationship outcome: R tidak menanggung beban koordinasi sendirian, A tetap memiliki fleksibilitas pengerjaan, dan D memperoleh kepastian pembagian kerja serta waktu penggabungan. Hubungan kerja kelompok tetap terjaga karena tabel dipakai sebagai alat bantu koordinasi, bukan alat pengawasan atau saling menyalahkan.\nAgreement/disagreement dan relationship outcome: R, A, dan D menyepakati kelanjutan tabel tiga kolom dengan pembaruan saat status berubah dan review pada H-1, dengan catatan terbuka untuk penyesuaian apabila ada kendala teknis atau beban tambahan.",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#observer-feedback-dan-replay",
-    "href": "portfolio/week-15.html#observer-feedback-dan-replay",
-    "title": "Capstone Performance Portfolio",
-    "section": "Observer feedback dan replay",
-    "text": "Observer feedback dan replay\nAspek yang diperiksa oleh observer rekan sejawat adalah ketepatan membaca state, kemampuan mendengarkan keberatan, kejelasan pembagian authority, serta apakah adaptation menghasilkan perubahan mekanisme yang relevan.\nObserver feedback: catatan tinjauan rekan sejawat pada 8 Desember 2026 mencatat bahwa respons terhadap keberatan R sudah tepat sasaran, namun kalimat pembuka terlalu mengasumsikan manfaat tabel sebelum dievaluasi bersama.\nPada sesi awal, kalimat pembuka yang terlalu mengasumsikan manfaat tabel adalah:\n\n“Tabel ini sudah membantu koordinasi kita, jadi sebaiknya kita lanjutkan.”\n\nKalimat yang dipakai pada replay:\n\n“Tabel ini dibuat supaya PIC lebih jelas, tetapi kita perlu melihat apakah penggunaannya benar-benar membantu atau justru menambah pekerjaan. Bagian mana yang menurut kalian perlu dipertahankan, diubah, atau dihentikan?”\n\nRevisi replay ini memisahkan tujuan awal solusi dari penilaian manfaat aktual, sehingga anggota tetap leluasa menilai, mengubah, atau menghentikan mekanisme.\nEvidence replay: catatan sesi replay dan log penyesuaian kalimat pembuka pada 8 Desember 2026 setelah menerima feedback observer.",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#ai-critique-dan-reflection",
-    "href": "portfolio/week-15.html#ai-critique-dan-reflection",
-    "title": "Capstone Performance Portfolio",
-    "section": "AI critique dan reflection",
-    "text": "AI critique dan reflection\nAI membantu merapikan struktur narasi, menguji konsistensi objective, state, authority, dan agreement, serta membantu membandingkan opsi. Salah satu kecenderungan draf awal AI adalah terlalu cepat mengarahkan pada persetujuan penggunaan tabel, sehingga perlu dikalibrasi ulang agar opsi perubahan dan penghentian tetap terbuka.\nBatasan AI tetap dijaga: AI tidak menetapkan PIC, tidak menyatakan persetujuan atas nama anggota, dan tidak menilai dinamika hubungan personal tanpa bukti interaksi nyata.\nRefleksi: rangkaian kerja dari Minggu 06 hingga Minggu 15 menegaskan bahwa komunikasi berpusat pada person menuntut keselarasan antara masalah yang diakui, mekanisme solusi, keadaan yang diinginkan, dan kesepakatan tindakan yang realistis. Mendengarkan keberatan sebagai dasar penyesuaian mekanisme menjaga kualitas kerja sama sekaligus kejelasan tanggung jawab. Jika materi ini dikembangkan untuk paket UAS, catatan revisi dan tindak lanjut lanjutan akan dirangkum secara terpisah pada berkas UAS.",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#penggunaan-ai-1",
-    "href": "portfolio/week-15.html#penggunaan-ai-1",
-    "title": "Capstone Performance Portfolio",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nPortofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan struktur bagian, keselarasan pemetaan peran serta replay, dan konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan kalimat evaluasi yang terlalu menyimpulkan manfaat tabel; bagian tersebut disesuaikan menjadi pertanyaan terbuka yang menguji manfaat, perubahan, atau penghentian mekanisme bersama anggota.",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#self-assessment-1",
-    "href": "portfolio/week-15.html#self-assessment-1",
-    "title": "Capstone Performance Portfolio",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan berdasarkan evidence\n\n\n\n\nPerson & Character\n4\nPeran, kewenangan, dan state aku, R, A, serta D dipetakan konsisten dengan batasan fasilitator yang jelas.\n\n\nObjective & State\n3\nTujuan keputusan bersama (lanjut, ubah, atau berhenti) dan pergeseran kesepakatan terdokumentasi jelas, meski masih berbasis ringkasan catatan tanpa lampiran mentah.\n\n\nRepertoire, Language & AI\n4\nNaskah, pertanyaan terbuka, replay, kritik terhadap saran awal AI, dan bahasa percakapan tersusun rapi dan konsisten.\n\n\nResponse & Adaptation\n3\nKeberatan R soal beban pengingat dan feedback observer terkait kalimat pembuka ditanggapi dengan perubahan mekanisme dan naskah replay.\n\n\nAgreement, Action & Relationship\n3\nRencana tindakan, owner, tenggat, penanganan keberatan, dan hasil hubungan kelompok dirumuskan jelas.\n\n\n\nTotal: 17/20 — Lanjut.",
+    "text": "Evidence dan decisive adaptation\nBukti yang menjadi dasar evaluasi adalah percakapan mengenai pembagian tugas, tabel PIC dan status, serta catatan perubahan tanggung jawab. Keberhasilan tabel dinilai dari kejelasan PIC, jumlah bagian yang belum memiliki penanggung jawab, dan beban pembaruan bagi anggota, bukan sekadar dari kesediaan awal menggunakan tabel.\nNaskah latihan komunikasi:\n\nAku: “Kalau tabel ini membantu kita tahu siapa yang pegang tiap bagian, apakah menurut kalian perlu dipakai lagi untuk tugas berikutnya?”\nR: “Kalau harus terus mengingatkan orang buat update, malah nambah kerjaan aku.”\nAku: “Berarti yang perlu kita perhatikan bukan cuma tabelnya, tapi juga siapa yang bertanggung jawab memperbarui status. Menurut kalian, kalau setiap PIC cukup update saat status tugasnya berubah, apakah bebannya lebih masuk akal?”\nA: “Kalau cuma saat ada perubahan, aku lebih nyaman.”\nD: “Aku setuju selama pembagian tugasnya tetap dibicarakan dulu.”\nAku: “Oke, jadi tabel tidak menentukan pembagian secara sepihak. Kita sepakati PIC dulu, lalu masing-masing memperbarui bagiannya sendiri.”\n\nDecisive adaptation: keberatan R mengubah fokus dari sekadar mempertahankan penggunaan tabel menjadi membatasi beban koordinasi. Ketua tidak lagi ditempatkan sebagai pihak yang memperbarui semua status, dan syarat pembicaraan pembagian tugas dari D dimasukkan sebelum tabel dijalankan.\nRepertoire yang digunakan adalah active listening, paraphrasing, open question, reframing, option comparison, dan explicit close. Perubahan ini substantif karena memengaruhi mekanisme dan distribusi tanggung jawab, bukan sekadar memperhalus kalimat.\n\nArtefak Evidence Pendukung (Draf Artefak Latihan)\n\nCatatan: transkrip sesi evaluasi, catatan bukti penggunaan tabel, serta log replay berikut disusun sebagai draf artefak latihan untuk melengkapi dokumentasi capstone pada halaman portofolio[cite: 2, 3].\n\n```text [08/12/2026, 20.00 - Transcript Sesi Evaluasi Koordinasi Kelompok (Anonim)] Aku: Kalau tabel ini membantu kita tahu siapa yang pegang tiap bagian, apakah menurut kalian perlu dipakai lagi untuk tugas berikutnya? R: Kalau harus terus mengingatkan orang buat update, malah nambah kerjaan aku. Aku: Berarti yang perlu kita perhatikan bukan cuma tabelnya, tapi juga siapa yang bertanggung jawab memperbarui status. Menurut kalian, kalau setiap PIC cukup update saat status tugasnya berubah, apakah bebannya lebih masuk akal? A: Kalau cuma saat ada perubahan, aku lebih nyaman. D: Aku setuju selama pembagian tugasnya tetap dibicarakan dulu. Aku: Oke, jadi tabel tidak menentukan pembagian secara sepihak. Kita sepakati PIC dulu, lalu masing-masing memperbarui bagiannya sendiri.\n[Evidence Penggunaan Tabel - Ringkasan Siklus Uji Coba] - Bagian dengan PIC jelas: 3 dari 3 bagian (Materi utama: A, Kesimpulan: R, Penggabungan slide: D). - Bagian tanpa PIC saat mulai: 0. - Catatan beban pembaruan: tidak ada tagging harian berulang; pembaruan dilakukan saat berpindah tahap dan dievaluasi pada H-1.\n[08/12/2026, 21.15 - Log Replay Kalimat Pembuka (Pasca Feedback Observer)] - Pembuka awal: “Tabel ini sudah membantu koordinasi kita, jadi sebaiknya kita lanjutkan.” - Pembuka replay: “Tabel ini dibuat supaya PIC lebih jelas, tetapi kita perlu melihat apakah penggunaannya benar-benar membantu atau justru menambah pekerjaan. Bagian mana yang menurut kalian perlu dipertahankan, diubah, atau dihentikan?”",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
