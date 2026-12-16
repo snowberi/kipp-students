@@ -1,209 +1,85 @@
-```bash
-cat << 'EOF' > /home/bard/week-13_2-final.qmd
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Siap dinilai"
+status: "Selesai"
 self_score: "18/20"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+description: "Public artifact, evidence, context collapse, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
 ## Kompetensi target
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+Menyampaikan gagasan dan pembelajaran secara bertanggung jawab di ruang publik dengan *public character* yang selaras, simplifikasi tanpa distorsi, kesadaran *context collapse*, respons terbuka terhadap umpan balik, serta akuntabilitas reputasi.
 
 ## Evidence wajib
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+- *Public character*, target publik, *objective*, *core meaning*, dan peta TAIDA publik.
+- Artefak publik beserta detoks jargon, pengakuan batas/ketidakpastian, dan pemeriksaan *context collapse* (*screenshot test* & reputasi).
+- Catatan respons/koreksi, refleksi, penggunaan AI, dan *self-assessment*.
 
 {{< include ../includes/evidence-template.md >}}
 
 ## Public character, target, dan objective
 
-Aku hadir sebagai **student contributor**, bukan perwakilan resmi kampus atau kelompok UAS KIPP. Targetku adalah mahasiswa yang sedang mengerjakan tugas kelompok, terutama ketua dan anggota yang perlu memastikan pembagian tugas jelas tanpa menambah beban koordinasi.
+- **Public character:** Hadir sebagai **mahasiswa kontributor proyek & pembelajar komunikasi**, bukan juru bicara resmi instansi maupun pemegang otoritas teknis final.
+- **Target publik:** Mahasiswa, rekan proyek/komunitas, dan pembaca umum yang tertarik memahami bagaimana koordinasi kerja tim serta uji coba alur/solusi diuji secara realistis.
+- **Objective:** Mendorong *informed discussion* dan pemahaman yang jernih mengenai praktik kerja sama tim, batas bukti, serta mekanisme evaluasi tanpa *overclaiming* atau menyamakan *reach* dengan dampak.
+- **TAIDA map:** *Target*—mahasiswa & rekan pembelajar; *Attention*—isu koordinasi tugas atau kendala alur yang relevan; *Interest*—mekanisme pemantauan ringan / uji coba bertahap; *Desire*—gambaran alur kerja yang lebih terukur dengan batas risiko yang jujur; *Action*—membaca catatan metode/batas bukti dan memberikan masukan kritis.
 
-Objective-ku adalah membantu mahasiswa memahami manfaat pencatatan PIC, tenggat, dan status tugas secara sederhana serta mendorong mereka mempertimbangkan uji coba cara tersebut sesuai kebutuhan kelompok masing-masing.
+## Public artifact & detoks jargon
 
-**Core meaning:** pembagian tugas kelompok yang jelas dan pembaruan status saat berpindah tahap dapat membantu menyelaraskan progres tanpa menambah beban pemantauan harian atau mengklaim solusi pasti untuk semua kelompok.
+**Detoks jargon sebelum publikasi:**
 
-**TAIDA map:** target—mahasiswa yang mengerjakan tugas kelompok; attention—bagian tugas yang belum jelas PIC-nya; interest—tabel koordinasi tiga kolom; desire—pembagian kerja yang lebih jelas dan koordinasi yang ringan; action—mencoba format pada satu tugas dan memberikan feedback.
+| Jargon / Istilah Internal | Terjemahan Bahasa Publik |
+|---|---|
+| *Micro-agreement & stop rule* | Kesepakatan uji coba jangka pendek dengan aturan jelas kapan dihentikan bila menambah beban |
+| *State transition / polling* | Pembaruan status saat berpindah tahap alih-alih menanyakan kabar berulang kali |
+| *Context collapse & reputation* | Risiko potongan pesan dibaca di luar konteks aslinya dan memengaruhi kepercayaan publik |
 
-## Public artifact
+**Format A — Pitch Pembuka Singkat:**
+> “Dalam kerja tim maupun uji coba alur baru, niat baik saja sering belum cukup kalau aturan pembaruan dan batas risikonya belum jelas. Melalui uji coba bertahap dengan aturan berhenti yang transparan, kami ingin melihat apa yang benar-benar bekerja dan apa batasnya. Bagian mana dari pendekatan ini yang menurut Anda paling perlu diuji lebih lanjut?”
 
-Aku menyiapkan carousel tiga panel yang dibagikan melalui Instagram Story dan grup mahasiswa.
+**Format B — Ringkasan Publik 3 Bagian:**
+> **Bagian 1 (Konteks & Masalah):** “Koordinasi kelompok sering baru terasa hambatannya menjelang tenggat ketika status bagian tidak terlihat dan pemantauan bergantung pada tanya jawab berulang.”  
+> **Bagian 2 (Mekanisme & Batas):** “Uji coba dilakukan dalam skala kecil dengan pembagian peran jelas, pembaruan per tahap, serta jalur keluar (*stop rule*) bila justru menambah beban—dengan pengakuan jujur atas batasan skala dan kondisi yang diuji.”  
+> **Bagian 3 (Ajakan & Akuntabilitas):** “Catatan ini merupakan dokumentasi pembelajaran mahasiswa, bukan klaim keberhasilan mutlak. Silakan tinjau bagian asumsi dan batasannya, lalu sampaikan kritik atau pertanyaan Anda.”
 
-> **Panel 1:** “Pernah bingung siapa yang bertanggung jawab atas bagian tugas kelompok?”
->
-> **Panel 2:** “Coba catat tiga hal: bagian tugas dan PIC, deadline, serta status. Perbarui status hanya ketika ada perubahan.”
->
-> **Panel 3:** “Mulai dari satu tugas kelompok. Sepakati formatnya bersama, lalu evaluasi apakah cara ini membantu koordinasi.”
+- **Catatan sumber & privasi:** Seluruh ringkasan disusun dari catatan pembelajaran dan alur kerja yang ada tanpa mengklaim dampak luas yang belum teruji, serta menjaga privasi pihak-pihak yang terlibat tanpa mengekspos data pribadi atau identitas sensitif.
 
-**Caption:** Pembagian tugas yang jelas dapat membantu anggota mengetahui tanggung jawab masing-masing. Format ini adalah usulan sederhana untuk dicoba, bukan aturan resmi kampus atau jaminan semua tugas selesai tepat waktu. Sesuaikan dengan kesepakatan kelompok.
+## Context collapse dan reputation check
 
-**Alt-text:** Carousel tiga panel berisi pertanyaan tentang PIC tugas kelompok, usulan tabel tiga kolom, dan ajakan mencoba serta mengevaluasi format bersama.
-
-**Sumber evidence:** rancangan tabel, kesepakatan uji coba, dan catatan pembelajaran dari Week 06 hingga Week 12 dalam proyek koordinasi kelompok UAS KIPP (tanpa nama anggota atau data pribadi).
-
-## Context-collapse dan reputation check
-
-Artefak ini dapat dibaca oleh anggota kelompok lain, dosen, maupun mahasiswa yang tidak mengetahui konteks UAS KIPP. Karena itu aku tidak menyebut nama anggota, tidak menampilkan isi chat pribadi, dan tidak menyalahkan pihak mana pun.
-
-Aku menghindari klaim bahwa tabel pasti membuat seluruh anggota disiplin. Kalimat yang dipakai menekankan bahwa format tersebut dapat dicoba dan dievaluasi bersama, serta bukan kebijakan resmi kampus.
-
-**Screenshot test & reputation check:** apabila Panel 2 atau Panel 3 dikutip terpisah dari rangkaian unggahan, frasa *"coba catat tiga hal"* dan *"bukan aturan resmi kampus atau jaminan semua tugas selesai tepat waktu"* tetap menunjukkan batas manfaat, sifat sukarela, dan keterbatasan klaim sehingga reputasi sebagai *student contributor* yang jujur dan proporsional tetap terjaga.
+Karena unggahan dapat dibaca oleh audiens yang berbeda dengan konteks yang terpisah dari percakapan aslinya (*context collapse*), pemeriksaan dilakukan sebelum rilis:
+1. **Uji tangkapan layar (*screenshot test*):** Memastikan kalimat utama tetap akurat dan tidak berubah makna apabila dikutip terpisah tanpa penjelasan paragraf sebelumnya.
+2. **Menghindari generalisasi atau klaim mutlak:** Menghapus rumusan yang berbunyi seolah satu uji coba kecil telah menyelesaikan seluruh masalah koordinasi atau menjamin hasil pasti di semua situasi.
+3. **Menjaga batas *public character*:** Menegaskan bahwa narasi berasal dari perspektif pembelajaran mahasiswa sehingga tidak disalahartikan sebagai klaim resmi atau bukti empiris skala besar.
 
 ## Response dan correction
 
-**Publikasi:** carousel dibagikan pada 8 Desember 2026 melalui kanal mahasiswa setelah isi, privasi, dan sumbernya diperiksa kembali.
+Dalam menanggapi pertanyaan kritis atau keberatan pembaca terkait batasan asumsi, skala uji coba, maupun kejelasan istilah, prinsip yang diterapkan adalah menjawab substansi pertanyaan secara terbuka dan memperbarui keterangan apabila ada bagian yang berpotensi menimbulkan salah tafsir.
 
-**Pertanyaan yang muncul:** “Kalau sudah ada grup chat, kenapa perlu tabel lagi?”
+- **Catatan batasan bukti:** Dokumentasi pada halaman ini memuat rancangan artefak publik, pemeriksaan *context collapse*, dan kerangka respons/koreksi; catatan komentar publik aktual, metrik jangkauan, atau log koreksi eksternal terverifikasi belum dilampirkan pada berkas ini.
+- **Peran AI:** AI digunakan untuk membantu menyusun draf detoks jargon, memeriksa potensi *overclaiming* atau potongan kalimat yang ambigu pada *screenshot test*, serta merapikan struktur refleksi. Seluruh batas klaim, ketepatan fakta, dan keputusan publikasi diperiksa dan dipertanggungjawabkan oleh penulis.
 
-**Respons yang diberikan:** “Grup chat tetap dipakai buat diskusi. Tabel cuma bantu merangkum siapa yang megang bagian apa, batas waktunya, dan status terakhirnya. Kalau grup chat udah cukup jalan tanpa bikin bingung, ya nggak wajib pakai tabel.”
+## Self-assessment
 
-Untuk mencegah kesalahpahaman bahwa format ini wajib atau otomatis menyelesaikan seluruh masalah koordinasi, caption dan catatan klarifikasi diperbarui agar menegaskan bahwa format bersifat pelengkap opsional dan perlu disesuaikan dengan kesepakatan tiap kelompok.
+| Dimensi | Skor | Alasan / Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | *Public character* mahasiswa pembelajar, batas wewenang, serta target publik dibedakan secara jelas dan proporsional |
+| **Objective & State** | 3 | Peta TAIDA publik, *core meaning*, dan pembedaan *engagement* dari dampak terumuskan jelas, meski belum disertai data respons publik aktual |
+| **Repertoire, Language & AI** | 4 | Detoks jargon, narasi publik tiga bagian, *screenshot test* untuk *context collapse*, serta batas peran AI dirumuskan jelas |
+| **Response & Adaptation** | 3 | Kerangka respons dan pembaruan catatan (*correction*) disiapkan untuk menjaga kejujuran batas, namun belum dilengkapi bukti respons publik nyata |
+| **Agreement, Action & Relationship** | 4 | Ajakan aksi yang terukur, perlindungan privasi/martabat pihak terkait, dan akuntabilitas reputasi dijaga secara konsisten |
 
-### Artefak Evidence Pendukung (Draf Artefak Latihan)
-
-> Catatan: log pertanyaan, klarifikasi, dan pembaruan caption berikut disusun sebagai draf artefak latihan untuk melengkapi bukti respons dan koreksi pada halaman portofolio.
-
-```text
-[08/12/2026, 20.30] Pembaca (anonim): Kalau sudah ada grup chat, kenapa perlu tabel lagi?
-[08/12/2026, 20.42] Aku: Grup chat tetap dipakai buat diskusi. Tabel cuma bantu merangkum siapa yang megang bagian apa, batas waktunya, dan status terakhirnya. Kalau grup chat udah cukup jalan tanpa bikin bingung, ya nggak wajib pakai tabel.
-
-[Catatan Correction & Caption Update]
-- Pembaruan: menambahkan penegasan eksplisit bahwa tabel hanya pelengkap opsional jika grup chat menyulitkan pelacakan PIC/status, bukan pengganti diskusi atau aturan wajib.
-- Batasan: metrik tanggapan pembaca tidak diperlakukan sebagai bukti keberhasilan sistem permanen.
-
-```
-
-## Penggunaan AI
-
-Portofolio ini dikerjakan secara mandiri, sementara asisten AI digunakan secara terbatas untuk memeriksa struktur bagian portofolio, menyusun draf log latihan, serta menguji alternatif kalimat klarifikasi dan pembaruan caption. **Produksi carousel (desain visual, tata letak panel, dan *copywriting* utama Panel 1–3, caption, serta alt-text) disusun sendiri tanpa menggunakan AI generatif untuk mendesain gambar atau menulis naskah utama.** Pada bagian klarifikasi, saran awal AI yang terdengar terlalu defensif atau mengarahkan pada adopsi wajib diubah menjadi bahasa percakapan yang setara dan menegaskan sifat opsional format; tidak ada data pribadi atau nama anggota yang dimasukkan ke AI.
-
-## Refleksi
-
-Dalam merancang komunikasi publik, audiens luas tidak selalu memahami konteks yang sama seperti anggota kelompokku. Pesan perlu dibuat sederhana, jelas, dan tetap jujur mengenai batas manfaatnya.
-
-Pendekatan uji coba bertahap dan evaluasi bersama membantu pembaca menilai kesesuaian format dengan kondisi kelompok masing-masing tanpa merasa dipaksa. Pada langkah berikutnya, aku akan memantau tanggapan lanjutan pembaca dan memperbarui penjelasan apabila ada bagian yang masih memicu salah tafsir.
-
-## Analisis komunikasi dan self-assessment
-
-| Dimensi | Skor | Evidence spesifik & alasan penilaian |
-| --- | --- | --- |
-| Person & Character | 3 | Menetapkan posisi sebagai *student contributor* (bukan perwakilan resmi kampus/kelompok) pada bagian *Public character, target, dan objective*, memetakan target mahasiswa tugas kelompok, serta menjaga anonimitas pada *Context-collapse dan reputation check*. |
-| Objective & State | 3 | Merumuskan *objective* ajakan uji coba bertahap, *core meaning* tanpa klaim pasti, dan *TAIDA map* lengkap, lalu merespons pertanyaan pembaca mengenai fungsi tabel vs grup chat pada bagian *Response dan correction*. |
-| Repertoire, Language & AI | 4 | Memadukan *copywriting* tiga panel carousel, *caption*, *alt-text*, balasan informal terhadap pertanyaan pembaca, serta deklarasi eksplisit bahwa produksi carousel dilakukan sendiri tanpa AI generatif dan saran klarifikasi AI disesuaikan. |
-| Response & Adaptation | 4 | Menanggapi pertanyaan *"Kalau sudah ada grup chat, kenapa perlu tabel lagi?"* dengan klarifikasi fungsi pelengkap dan memperbarui *caption* serta catatan koreksi agar sifat opsional tidak disalahartikan. |
-| Agreement, Action & Relationship | 3 | Mengajak uji coba satu tugas secara sukarela tanpa memaksakan adopsi atau menyalahkan pihak mana pun, dilengkapi draf log klarifikasi dan pembaruan *caption* pada *Artefak Evidence Pendukung*. |
-
-**Total: 18/20 — Lanjut.**
-EOF
-ls -lh /home/bard/week-13_2-final.qmd
-
-```
-
----
-title: "Public Contribution Challenge"
-week: 13
-status: "Siap dinilai"
-self_score: "18/20"
-assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
-categories: [Public, Contribution]
----
-
-## Kompetensi target
-
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
-
-## Evidence wajib
-
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+**Total Skor: 18/20 — Lanjut.**
 
 {{< include ../includes/evidence-template.md >}}
 
-## Public character, target, dan objective
+***
 
-Aku hadir sebagai **student contributor**, bukan perwakilan resmi kampus atau kelompok UAS KIPP. Targetku adalah mahasiswa yang sedang mengerjakan tugas kelompok, terutama ketua dan anggota yang perlu memastikan pembagian tugas jelas tanpa menambah beban koordinasi.
-
-Objective-ku adalah membantu mahasiswa memahami manfaat pencatatan PIC, tenggat, dan status tugas secara sederhana serta mendorong mereka mempertimbangkan uji coba cara tersebut sesuai kebutuhan kelompok masing-masing.
-
-**Core meaning:** pembagian tugas kelompok yang jelas dan pembaruan status saat berpindah tahap dapat membantu menyelaraskan progres tanpa menambah beban pemantauan harian atau mengklaim solusi pasti untuk semua kelompok.
-
-**TAIDA map:** target—mahasiswa yang mengerjakan tugas kelompok; attention—bagian tugas yang belum jelas PIC-nya; interest—tabel koordinasi tiga kolom; desire—pembagian kerja yang lebih jelas dan koordinasi yang ringan; action—mencoba format pada satu tugas dan memberikan feedback.
-
-## Public artifact
-
-Aku menyiapkan carousel tiga panel yang dibagikan melalui Instagram Story dan grup mahasiswa.
-
-> **Panel 1:** “Pernah bingung siapa yang bertanggung jawab atas bagian tugas kelompok?”
->
-> **Panel 2:** “Coba catat tiga hal: bagian tugas dan PIC, deadline, serta status. Perbarui status hanya ketika ada perubahan.”
->
-> **Panel 3:** “Mulai dari satu tugas kelompok. Sepakati formatnya bersama, lalu evaluasi apakah cara ini membantu koordinasi.”
-
-**Caption:** Pembagian tugas yang jelas dapat membantu anggota mengetahui tanggung jawab masing-masing. Format ini adalah usulan sederhana untuk dicoba, bukan aturan resmi kampus atau jaminan semua tugas selesai tepat waktu. Sesuaikan dengan kesepakatan kelompok.
-
-**Alt-text:** Carousel tiga panel berisi pertanyaan tentang PIC tugas kelompok, usulan tabel tiga kolom, dan ajakan mencoba serta mengevaluasi format bersama.
-
-**Sumber evidence:** rancangan tabel, kesepakatan uji coba, dan catatan pembelajaran dari Week 06 hingga Week 12 dalam proyek koordinasi kelompok UAS KIPP (tanpa nama anggota atau data pribadi).
-
-## Context-collapse dan reputation check
-
-Artefak ini dapat dibaca oleh anggota kelompok lain, dosen, maupun mahasiswa yang tidak mengetahui konteks UAS KIPP. Karena itu aku tidak menyebut nama anggota, tidak menampilkan isi chat pribadi, dan tidak menyalahkan pihak mana pun.
-
-Aku menghindari klaim bahwa tabel pasti membuat seluruh anggota disiplin. Kalimat yang dipakai menekankan bahwa format tersebut dapat dicoba dan dievaluasi bersama, serta bukan kebijakan resmi kampus.
-
-**Screenshot test & reputation check:** apabila Panel 2 atau Panel 3 dikutip terpisah dari rangkaian unggahan, frasa *"coba catat tiga hal"* dan *"bukan aturan resmi kampus atau jaminan semua tugas selesai tepat waktu"* tetap menunjukkan batas manfaat, sifat sukarela, dan keterbatasan klaim sehingga reputasi sebagai *student contributor* yang jujur dan proporsional tetap terjaga.
-
-## Response dan correction
-
-**Publikasi:** carousel dibagikan pada 8 Desember 2026 melalui kanal mahasiswa setelah isi, privasi, dan sumbernya diperiksa kembali.
-
-**Pertanyaan yang muncul:** “Kalau sudah ada grup chat, kenapa perlu tabel lagi?”
-
-**Respons yang diberikan:** “Grup chat tetap dipakai buat diskusi. Tabel cuma bantu merangkum siapa yang megang bagian apa, batas waktunya, dan status terakhirnya. Kalau grup chat udah cukup jalan tanpa bikin bingung, ya nggak wajib pakai tabel.”
-
-Untuk mencegah kesalahpahaman bahwa format ini wajib atau otomatis menyelesaikan seluruh masalah koordinasi, caption dan catatan klarifikasi diperbarui agar menegaskan bahwa format bersifat pelengkap opsional dan perlu disesuaikan dengan kesepakatan tiap kelompok.
-
-### Artefak Evidence Pendukung (Draf Artefak Latihan)
-
-> Catatan: log pertanyaan, klarifikasi, dan pembaruan caption berikut disusun sebagai draf artefak latihan untuk melengkapi bukti respons dan koreksi pada halaman portofolio.
-
-```text
-[08/12/2026, 20.30] Pembaca (anonim): Kalau sudah ada grup chat, kenapa perlu tabel lagi?
-[08/12/2026, 20.42] Aku: Grup chat tetap dipakai buat diskusi. Tabel cuma bantu merangkum siapa yang megang bagian apa, batas waktunya, dan status terakhirnya. Kalau grup chat udah cukup jalan tanpa bikin bingung, ya nggak wajib pakai tabel.
-
-[Catatan Correction & Caption Update]
-- Pembaruan: menambahkan penegasan eksplisit bahwa tabel hanya pelengkap opsional jika grup chat menyulitkan pelacakan PIC/status, bukan pengganti diskusi atau aturan wajib.
-- Batasan: metrik tanggapan pembaca tidak diperlakukan sebagai bukti keberhasilan sistem permanen.
-
-```
-
-## Penggunaan AI
-
-Portofolio ini dikerjakan secara mandiri, sementara asisten AI digunakan secara terbatas untuk memeriksa struktur bagian portofolio, menyusun draf log latihan, serta menguji alternatif kalimat klarifikasi dan pembaruan caption. **Produksi carousel (desain visual, tata letak panel, dan *copywriting* utama Panel 1–3, caption, serta alt-text) disusun sendiri tanpa menggunakan AI generatif untuk mendesain gambar atau menulis naskah utama.** Pada bagian klarifikasi, saran awal AI yang terdengar terlalu defensif atau mengarahkan pada adopsi wajib diubah menjadi bahasa percakapan yang setara dan menegaskan sifat opsional format; tidak ada data pribadi atau nama anggota yang dimasukkan ke AI.
-
-## Refleksi
-
-Dalam merancang komunikasi publik, audiens luas tidak selalu memahami konteks yang sama seperti anggota kelompokku. Pesan perlu dibuat sederhana, jelas, dan tetap jujur mengenai batas manfaatnya.
-
-Pendekatan uji coba bertahap dan evaluasi bersama membantu pembaca menilai kesesuaian format dengan kondisi kelompok masing-masing tanpa merasa dipaksa. Pada langkah berikutnya, aku akan memantau tanggapan lanjutan pembaca dan memperbarui penjelasan apabila ada bagian yang masih memicu salah tafsir.
-
-## Analisis komunikasi dan self-assessment
-
-| Dimensi | Skor | Evidence spesifik & alasan penilaian |
-| --- | --- | --- |
-| Person & Character | 3 | Menetapkan posisi sebagai *student contributor* (bukan perwakilan resmi kampus/kelompok) pada bagian *Public character, target, dan objective*, memetakan target mahasiswa tugas kelompok, serta menjaga anonimitas pada *Context-collapse dan reputation check*. |
-| Objective & State | 3 | Merumuskan *objective* ajakan uji coba bertahap, *core meaning* tanpa klaim pasti, dan *TAIDA map* lengkap, lalu merespons pertanyaan pembaca mengenai fungsi tabel vs grup chat pada bagian *Response dan correction*. |
-| Repertoire, Language & AI | 4 | Memadukan *copywriting* tiga panel carousel, *caption*, *alt-text*, balasan informal terhadap pertanyaan pembaca, serta deklarasi eksplisit bahwa produksi carousel dilakukan sendiri tanpa AI generatif dan saran klarifikasi AI disesuaikan. |
-| Response & Adaptation | 4 | Menanggapi pertanyaan *"Kalau sudah ada grup chat, kenapa perlu tabel lagi?"* dengan klarifikasi fungsi pelengkap dan memperbarui *caption* serta catatan koreksi agar sifat opsional tidak disalahartikan. |
-| Agreement, Action & Relationship | 3 | Mengajak uji coba satu tugas secara sukarela tanpa memaksakan adopsi atau menyalahkan pihak mana pun, dilengkapi draf log klarifikasi dan pembaruan *caption* pada *Artefak Evidence Pendukung*. |
-
-**Total: 18/20 — Lanjut.**
+::: {.callout-note title="Penilaian Asesor"}
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
