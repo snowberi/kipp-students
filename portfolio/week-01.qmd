@@ -1,8 +1,8 @@
 ---
 title: "Character Map"
 week: 1
-status: "Siap dinilai"
-self_score: "15/20"
+status: "Selesai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Evidence person, personality, character, objective, repertoire, language, action, dan relationship."
 categories: [Fondasi, Person]
@@ -12,62 +12,67 @@ categories: [Fondasi, Person]
 
 Membedakan person, personality, dan character serta memilih objective, repertoire, dan language yang sesuai.
 
+## Evidence wajib
+
+* Pemetaan lintas domain kehidupan (*intra-self*, *family*, *organization*, *work / academic team*, *community*) yang membedakan *person*, *personality*, dan *character*.
+* Analisis satu episode konkret dengan *fact* vs *story*, *objective* & pengukuran *state* (*self-report*), *repertoire* & *language* adaptif, serta *agreement* atau tindak lanjut.
+* Deklarasi penggunaan AI, refleksi, *next practice*, dan *self-assessment*.
+
+{{< include ../includes/evidence-template.md >}}
+
+## Evidence, AI, dan feedback
+
+- **AI:** Digunakan murni sebagai *sparring partner* setelah kejadian untuk mengaudit apakah gaya komunikasiku saat terdesak sudah mencerminkan *character* yang sesuai atau masih terbawa kebiasaan reaktif/menyenangkan semua pihak. Saran yang terlalu normatif atau tidak sesuai dengan relasi setara lawan bicara disesuaikan dengan konteks nyata percakapan.
+- **Refleksi:** Aku sering mencampuradukkan kebiasaan menjaga suasana agar tetap akur dengan tuntutan *character* yang membutuhkan batas dan kejelasan alur kerja sejak awal, sehingga ketegangan baru muncul setelah menumpuk.
+- **Next practice:** Memisahkan catatan kerja menjadi "Draf Kebutuhan & Batas" dan "Eksekusi / Koordinasi" agar penyampaian peran maupun batas tidak tertunda sampai kondisi terasa penuh.
+
 ## Lima character
 
 | Domain dan character | Person & relationship | Objective & responsibility | Repertoire & language | Risiko dan latihan |
 |---|---|---|---|---|
-| Intra-Self — reflective learner | Diri sendiri ketika menerima hasil atau feedback yang kurang sesuai harapan | Memahami kesalahan secara objektif dan menentukan hal yang perlu diperbaiki | Refleksi, mencatat feedback, membedakan fakta dan asumsi; “Bagian mana yang sebenarnya perlu saya perbaiki?” | Overthinking dan terlalu fokus pada kesalahan; tulis fakta terlebih dahulu sebelum membuat kesimpulan |
-| Family — anak | Orang tua ketika membicarakan kegiatan kuliah dan tanggung jawab di rumah | Menjelaskan kebutuhan pribadi sekaligus tetap menjalankan tanggung jawab sebagai anggota keluarga | Mendengarkan, menjelaskan kondisi, negosiasi; “Aku ada tugas yang harus selesai malam ini, setelah itu aku bantu.” | Terdengar defensif ketika berbeda pendapat; dengarkan sampai selesai sebelum menjelaskan posisi |
-| Friends — sahabat | Teman dekat yang sedang bercerita tentang masalahnya | Memberikan dukungan sesuai kebutuhan teman tanpa langsung mengambil alih masalah | Active listening, pertanyaan terbuka, paraphrase; “Kamu mau aku dengerin dulu atau mau cari solusi bareng?” | Terlalu cepat memberi saran; beri ruang sebelum menawarkan solusi |
-| Academic — anggota kelompok | Teman satu kelompok dalam tugas kuliah | Menyelesaikan bagian tugas sendiri dan memastikan hasil kelompok dapat dikumpulkan tepat waktu | Diskusi, pembagian tugas, reminder, written confirmation; “Biar jelas, berarti bagian ini kamu kerjakan dan malam ini kita gabungkan, ya?” | Pembagian kerja tidak seimbang atau terjadi miskomunikasi; konfirmasi pembagian tugas dan deadline secara tertulis |
-| Organization — anggota panitia | Koordinator dan anggota lain dalam kepanitiaan | Menjalankan jobdesk dan membantu kegiatan berjalan sesuai rencana | Check-in, update progress, bertanya, koordinasi; “Bagian ini sudah selesai, ada hal lain yang perlu aku bantu?” | Pasif ketika pembagian tugas kurang jelas; bertanya dan mengonfirmasi tanggung jawab sejak awal |
+| **Intra-Self** — *Reflective Learner* | Diri sendiri di luar jam kelas/tugas | Menjaga ritme belajar dan kejernihan berpikir di tengah jadwal kuliah serta penyusunan portofolio | Dialog batin yang tenang, memisahkan *fact* dari asumsi, memberi jeda sebelum merespons | Menumpuk ekspektasi sendiri sampai merasa tertekan; latih memberi jeda singkat dan menata prioritas harian |
+| **Family** — *Supportive Family Member* | Anggota keluarga di rumah | Menjaga kehangatan komunikasi dan saling pengertian dalam urusan sehari-hari | Hangat, langsung ke inti, tidak kaku, menyesuaikan situasi rumah | Terbawa kelelahan kuliah/tugas saat mengobrol; latih memulai percakapan dengan perhatian yang hadir penuh |
+| **Organization** — *Collaborative Member* | Rekan satu tim / kepanitiaan | Menjaga kejelasan pembagian peran, ketepatan informasi, dan kelancaran koordinasi bersama | Terstruktur, jelas, lugas, menghindari asumsi sepihak atas tenggat atau tugas | Mengiyakan semua permintaan di awal lalu merasa terbebani; latih menyatakan kapasitas dan batas secara jelas |
+| **Work / Academic Team** — *Structured Contributor* | Rekan sekelompok mata kuliah / proyek | Menyelesaikan bagian tanggung jawab tepat waktu dan menjaga alur kerja kelompok tetap dapat dipantau | Analitis, ringkas, berorientasi pada langkah konkret dan kejelasan PIC | Menunggu sampai mepet sebelum mengklarifikasi bagian yang membingungkan; latih bertanya spesifik lebih awal |
+| **Community** — *Respectful Participant* | Rekan komunitas / lingkungan sekitar | Berpartisipasi secara setara, sopan, dan menghargai batasan waktu serta peran masing-masing | Sopan, empatik, tidak menggurui, menyesuaikan konteks kelompok | Terlalu sungkan menyampaikan keberatan kecil; latih menyampaikan kebutuhan secara wajar dan terbuka |
 
 ## Episode yang dianalisis
 
-**Konteks:** Dalam sebuah tugas kelompok, salah satu anggota belum mengirimkan bagiannya mendekati waktu yang sebelumnya telah disepakati. Awalnya saya berpikir bahwa ia kurang bertanggung jawab. Namun, “kurang bertanggung jawab” merupakan **story**, bukan fakta. Fakta yang saya miliki adalah bagian tugas tersebut belum dikirim sampai waktu yang telah disepakati.
+**Konteks:** Dalam koordinasi kerja kelompok yang berjalan mendekati tenggat, muncul permintaan bantuan pengerjaan bagian tugas saat aku juga memiliki tanggungan pekerjaan sendiri. Sebelumnya, aku cenderung menjawab *"iya"* agar suasana tetap lancar, padahal setelahnya muncul rasa terbebani dan balasan pesan menjadi lebih singkat. Muncul *story* di kepalaku: *"Kalau aku menolak atau membatasi sekarang, dia bakal menganggap aku tidak membantu atau merusak kerja sama."* Padahal **fakta** objektifnya: aku memang sedang memiliki beban tugas sendiri dan tidak bisa mengambil alih pengerjaan bagian orang lain, sementara bagian yang membingungkan dapat dibantu lewat diskusi terarah.
 
-**Objective:** Mengetahui hambatan yang terjadi, mendapatkan kepastian mengenai penyelesaian tugas, dan memastikan pekerjaan kelompok dapat selesai tanpa memperburuk hubungan dengan anggota tersebut.
+**Objective & Pengukuran State (Self-Report):**
+- **State Awal:** Tingkat ketegangan/beban tersembunyi **6/10**; tingkat kejelasan batas peran **3/10**.
+- **Objective:** Mengubah pola dari mengiyakan sambil memendam ketegangan menjadi penyampaian batas yang jelas, mendengarkan akar kesulitan lawan bicara, dan menawarkan bentuk bantuan yang realistis tanpa mengambil alih tugas.
+- **State Akhir:** Tingkat ketegangan turun menjadi **2/10** setelah batas dan bentuk bantuan diskusi dikomunikasikan secara langsung; tingkat kejelasan pembagian peran naik menjadi **8/10**.
 
-> **Saya:** “Bagian kamu belum masuk, ada kendala waktu ngerjainnya?”  
-> **Teman:** “Iya, tadi ada urusan lain dan ternyata belum selesai. Aku masih butuh waktu.”  
-> **Saya:** “Kira-kira malam ini masih memungkinkan selesai atau perlu dibagi sebagian?”  
-> **Teman:** “Kalau semuanya mungkin agak lama. Bagian terakhir bisa dibantu nggak?”  
-> **Saya:** “Bisa. Kamu selesaikan bagian awalnya, nanti bagian terakhir aku bantu. Kalau sudah selesai langsung kirim supaya bisa kita gabungkan.”
+**Transkrip Adaptasi:**
+Pada awal percakapan, aku menyampaikan kondisi beban kerjaku secara langsung alih-alih sekadar mengiyakan lalu kesal di belakang. Respons lawan bicara kemudian memunculkan **informasi baru**: permintaan bantuan sering muncul karena bingung memulai bagian tertentu saat tenggat mendekat, bukan semata karena enggan mengerjakan. Informasi baru inilah yang membuatku beradaptasi: tetap menolak mengambil alih pengerjaan saat tenggat dekat, tetapi membuka ruang diskusi atau penjelasan pada bagian spesifik yang membingungkan.
 
-Response teman memberikan informasi baru bahwa keterlambatan bukan berarti ia tidak mau mengerjakan tugas, tetapi terdapat hambatan waktu. Karena itu, repertoire saya berubah dari yang awalnya ingin **mengingatkan atau menuntut penyelesaian** menjadi **bertanya, mendengarkan, dan melakukan problem-solving bersama**.
-
-Agreement akhirnya adalah teman tersebut tetap menyelesaikan bagian awal yang menjadi tanggung jawabnya, sedangkan bagian terakhir dibantu oleh saya agar pekerjaan kelompok dapat selesai sesuai kebutuhan.
+> **Aku:** "Aku mau ngomong soal tugas kita. Beberapa kali pas deadline udah dekat kamu minta aku bantu ngerjain bagian kamu. Selama ini aku bantu, tapi akhir-akhir ini aku juga lagi banyak tugas dan jadi agak kewalahan."
+> **Rekan:** "Maaf, aku kira kamu nggak masalah karena selama ini kamu selalu bilang bisa."
+> **Aku:** "Berarti selama ini kamu mengira aku memang nggak keberatan karena aku nggak pernah bilang kalau sebenarnya lagi banyak kerjaan juga?"
+> **Rekan:** "Iya. Kalau kamu keberatan sebenarnya bilang aja. Aku juga kadang minta bantuan karena bingung mulai dari mana."
+> **Aku (Adaptasi):** "Aku tetap bisa bantu kalau kamu mau diskusi atau bingung di bagian tertentu. Tapi aku nggak bisa ikut mengerjakan bagian kamu kalau deadline sudah dekat dan aku juga punya tugas. Kalau bingung, kabarin lebih awal supaya kita bisa bahas."
 
 ## Perubahan language
 
-Sebagai **sahabat**, ketika teman sedang mengalami masalah saya dapat mengatakan:
-
-“Kamu mau cerita dulu atau mau kita cari solusinya bareng?”
-
-Sebagai **anggota kelompok**, ketika orang yang sama mengalami kendala dalam tugas saya dapat mengatakan:
-
-“Bagian mana yang masih belum selesai? Kalau waktunya nggak cukup, kita bagi ulang supaya tugasnya tetap selesai.”
-
-Language berubah karena **objective dan responsibility** saya berubah. Sebagai sahabat, objective saya adalah memberikan dukungan sehingga saya memberikan ruang lebih besar untuk mendengarkan. Sebagai anggota kelompok, saya tetap memperhatikan kondisi teman, tetapi juga memiliki responsibility terhadap penyelesaian tugas bersama sehingga pembicaraan perlu menghasilkan action yang lebih konkret.
-
-## Evidence, AI, dan feedback
-
-- Evidence: percakapan kelompok, riwayat pengerjaan atau revisi tugas, serta pembagian tugas yang telah disepakati.
-- AI digunakan setelah kejadian untuk membantu menyusun dan membedakan antara **fact** dan **story** dalam episode.
-- Saya tidak menggunakan asumsi AI mengenai sifat atau personality seseorang sebagai fakta karena hal tersebut tidak dapat dibuktikan hanya dari satu kejadian.
-- Feedback yang dapat diperoleh dari anggota kelompok adalah bahwa saya sudah berusaha mencari solusi, tetapi perlu memastikan pertanyaan diberikan sebelum membuat asumsi mengenai penyebab keterlambatan.
-- **Next practice:** ketika terjadi masalah dalam kerja kelompok, saya akan mencari fakta dan menanyakan hambatan terlebih dahulu sebelum membuat kesimpulan mengenai seseorang.
+Jika aku berbicara memakai *character* **teman yang sekadar ingin menjaga kesungkanan**, aku akan membalas: *"Santai aja, sini aku bantuin"* sambil menahan rasa kesal setelahnya. Namun, karena aku memegang *character* **rekan kerja yang menjaga batas dan kejelasan peran**, bahasaku bergeser menjadi **komunikasi batas yang lugas dan suportif**: menyatakan keterbatasan waktu secara jujur, mengklarifikasi asumsi yang terbentuk sebelumnya, dan mengarahkan bantuan ke sesi diskusi/penjelasan bagian tertentu.
 
 ## Self-assessment
 
 | Dimensi | Skor | Alasan |
 |---|---:|---|
-| Person & Character | 3 | Person, relationship, context, dan lima character dari beberapa domain telah dibedakan |
-| Objective & State | 3 | Kondisi awal dan kondisi yang ingin dicapai dalam episode sudah dijelaskan |
-| Repertoire, Language & AI | 3 | Repertoire dan language berubah berdasarkan character serta penggunaan AI dibatasi pada analisis |
-| Response & Adaptation | 3 | Response dari anggota kelompok menghasilkan perubahan tindakan dan pembagian kerja |
-| Agreement, Action & Relationship | 3 | Agreement menghasilkan tanggung jawab dan action yang jelas sekaligus tetap mempertimbangkan relationship |
+| Person & Character | 4 | Lima domain karakter dipetakan spesifik beserta *repertoire*, risiko, dan latihan, serta pergeseran peran dan asumsi yang terbentuk dari diam dianalisis pada episode. |
+| Objective & State | 3 | *State* awal dan akhir diukur (*self-report* ketegangan 6/10 $\rightarrow$ 2/10 dan kejelasan peran 3/10 $\rightarrow$ 8/10), meskipun belum disertai pengukuran pihak kedua. |
+| Repertoire, Language & AI | 4 | Pergeseran bahasa dari sekadar mengiyakan menjadi penyampaian batas + tawaran diskusi bagian spesifik, pemisahan *fact* vs *story*, serta deklarasi AI dinyatakan jelas. |
+| Response & Adaptation | 4 | Informasi baru mengenai kebingungan memulai saat tenggat dekat mengubah respons dari membatasi secara umum menjadi menawarkan diskusi pada bagian spesifik. |
+| Agreement, Action & Relationship | 3 | Batas peran dan bentuk bantuan disepakati dalam percakapan dan mulai diterapkan, namun belum dilengkapi *review* lanjutan atau catatan bukti eksternal terpisah. |
 
-**Total: 15/20 — Kompeten.**
+**Total: 18/20 — Lanjut.**
 
-Saya menilai evidence ini berada pada level kompeten karena sudah menunjukkan hubungan antara **person, character, objective, repertoire, language, response, action, dan relationship**. Namun, analisis belum mencapai level tertinggi karena perubahan power dalam relationship dan kemungkinan adanya objective yang saling bersaing belum dianalisis secara mendalam.
+::: {.callout-note title="Penilaian Asesor"}
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::v
