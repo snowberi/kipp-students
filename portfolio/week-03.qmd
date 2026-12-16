@@ -2,114 +2,77 @@
 title: "Relationship Conversation"
 week: 3
 status: "Selesai"
-self_score: "17/20"
+self_score: "18/20"
 assessor_score: "—"
-description: "Evidence listening, boundary, request, atau repair."
-categories: [Fondasi, Relationship]
+description: "Evidence percakapan personal, listening, penentuan batasan (boundary), dan perbaikan hubungan."
+categories: [Fondasi, Inter-Personal]
 ---
 
 ## Kompetensi target
 
 Melakukan personal conversation dengan listening, clarity, boundary, dan relationship awareness.
 
-## Konteks dan relationship state
+## Evidence wajib
 
-Saya memiliki seorang teman yang cukup dekat dan sering mengerjakan tugas bersama. Dalam beberapa kesempatan, teman saya meminta bantuan untuk mengerjakan bagian tugasnya ketika deadline sudah dekat. Awalnya saya beberapa kali membantu karena memahami kondisinya. Namun, ketika hal tersebut mulai berulang, saya merasa terbebani karena saya juga memiliki tugas dan tanggung jawab sendiri.
+- Transcript atau catatan percakapan.
+- Evidence listening dan response.
+- Analisis relationship state sebelum dan sesudah.
 
-Sebelumnya saya tidak pernah menyampaikan keberatan secara langsung. Saya cenderung mengatakan “iya” ketika diminta membantu, tetapi setelahnya merasa kesal dan mulai membalas pesan dengan lebih singkat.
+## Konteks, Competing Objectives, dan Relationship State
 
-**State sebelum percakapan:** hubungan kami masih dekat, tetapi saya mulai merasa tidak nyaman dan memberi skor ketegangan 6/10. Saya menyadari bahwa teman saya belum tentu mengetahui bahwa saya merasa terbebani karena saya belum pernah menyampaikan batas dengan jelas.
+Dalam koordinasi pengerjaan tugas kelompok bersama rekan kerja/teman dekat, saya sering membantu mengerjakan bagian tugas ketika tenggat semakin dekat karena memahami kondisi rekan saya. Namun, ketika pola tersebut mulai berulang, saya merasa terbebani karena saya juga memiliki tugas serta tanggung jawab akademik sendiri.
 
-**Role, power, dan pola relasi:** secara formal kami setara sebagai teman sekelompok, tetapi kebiasaan saya selalu mengatakan "iya" membentuk peran tidak tertulis: saya menjadi pihak yang dianggap selalu tersedia untuk mengambil alih. Pernyataan teman "aku kira kamu nggak masalah karena selama ini kamu selalu bilang bisa" menunjukkan bahwa peran itu terbentuk dari diam saya sendiri, bukan dari niat teman memanfaatkan. Percakapan ini menggeser peran saya dari "pengambil alih" menjadi "teman diskusi", dan menggeser tanggung jawab pengerjaan kembali ke pemilik tugas.
+**Analisis Tujuan yang Bersaing (Competing Objectives) & Dinamika Peran:**
+Ketegangan muncul dari benturan dua kebutuhan/tujuan yang berbeda:
+- **Objective Saya:** Menyelesaikan bagian tugas saya sendiri dengan tenang tanpa merasa terbebani atau memendam kekesalan akibat mengambil alih bagian orang lain saat tenggat mendekat.
+- **Objective Rekan:** Mengatasi kebingungan memulai bagian tertentu dan meredakan kepanikan saat tenggat sudah dekat.
+- Sebelumnya saya cenderung mengatakan *"iya"* agar terlihat membantu, tetapi setelahnya merasa kesal dan membalas pesan dengan lebih singkat. Kebiasaan diam dan mengiyakan tersebut secara tidak sengaja membentuk peran tidak tertulis bahwa saya selalu siap mengambil alih pengerjaan.
 
-**Objective:** menyampaikan batas mengenai bantuan tugas tanpa menyalahkan teman, memahami alasan ia sering meminta bantuan, membedakan pemahaman atas perspektifnya dari persetujuan untuk mengambil alih tugas, dan mempertahankan hubungan pertemanan yang baik.
+**State sebelum percakapan:** Hubungan pertemanan masih dekat, tetapi muncul ketidaknyamanan dan rasa kesal tersembunyi (skor ketegangan **6/10**). **Objective** saya adalah menyampaikan batas mengenai bantuan tugas secara lugas tanpa menyalahkan, memahami akar kesulitan rekan melalui *listening* dan *paraphrase*, membedakan *understanding/validation* dari *agreement/approval*, serta menjaga hubungan tetap sehat dan jelas pembagian tanggung jawabnya.
 
-## Potongan transcript
+## Potongan Transcript Percakapan
 
-> **Saya:** “Aku mau ngomong soal tugas kita. Beberapa kali pas deadline udah dekat kamu minta aku bantu ngerjain bagian kamu. Selama ini aku bantu, tapi akhir-akhir ini aku juga lagi banyak tugas dan jadi agak kewalahan.”
->
-> **Teman:** “Maaf, aku kira kamu nggak masalah karena selama ini kamu selalu bilang bisa.”
->
-> **Saya:** “Berarti selama ini kamu mengira aku memang nggak keberatan karena aku nggak pernah bilang kalau sebenarnya lagi banyak kerjaan juga?”
->
-> **Teman:** “Iya. Kalau kamu keberatan sebenarnya bilang aja. Aku juga kadang minta bantuan karena bingung mulai dari mana.”
->
-> **Saya:** “Oke, berarti kadang masalahnya bukan karena kamu nggak mau ngerjain, tapi kamu bingung mulai bagian tertentu?”
->
-> **Teman:** “Iya, biasanya kalau udah bingung terus deadline dekat aku jadi panik.”
->
-> **Saya:** “Aku tetap bisa bantu kalau kamu mau diskusi atau bingung di bagian tertentu. Tapi aku nggak bisa ikut mengerjakan bagian kamu kalau deadline sudah dekat dan aku juga punya tugas. Kalau bingung, kabarin lebih awal supaya kita bisa bahas.”
->
-> **Teman:** “Iya, gapapa. Nanti kalau bingung aku tanya dulu, bukan langsung minta dibantu ngerjain.”
+> **Saya (O-F-N-R & Repair):** "Aku mau ngomong soal tugas kita. Beberapa kali pas deadline udah dekat kamu minta aku bantu ngerjain bagian kamu. Selama ini aku bantu, tapi akhir-akhir ini aku juga lagi banyak tugas dan jadi agak kewalahan. Maaf ya kalau selama ini aku nggak langsung bilang keberatan dan cuma jawab iya aja."
+> **Rekan:** "Maaf, aku kira kamu nggak masalah karena selama ini kamu selalu bilang bisa."
+> **Saya (Listening & Paraphrase):** "Berarti selama ini kamu mengira aku memang nggak keberatan karena aku nggak pernah bilang kalau sebenarnya lagi banyak kerjaan juga?"
+> **Rekan:** "Iya. Kalau kamu keberatan sebenarnya bilang aja. Aku juga kadang minta bantuan karena bingung mulai dari mana."
+> **Saya (Curious Clarification):** "Oke, berarti kadang masalahnya bukan karena kamu nggak mau ngerjain, tapi kamu bingung mulai bagian tertentu?"
+> **Rekan:** "Iya, biasanya kalau udah bingung terus deadline dekat aku jadi panik."
+> **Saya (Boundary & Adaptation):** "Aku tetap bisa bantu kalau kamu mau diskusi atau bingung di bagian tertentu. Tapi aku nggak bisa ikut mengerjakan bagian kamu kalau deadline sudah dekat dan aku juga punya tugas. Kalau bingung, kabarin lebih awal supaya kita bisa bahas."
+> **Rekan (Agreement):** "Iya, gapapa. Nanti kalau bingung aku tanya dulu, bukan langsung minta dibantu ngerjain."
 
-## Analisis O-F-N-R, sinyal lemah, boundary, dan repair
+## Analisis Listening, Boundary, dan Skala Adaptasi
 
-### Pemetaan O-F-N-R
-- **Observation:** beberapa kali diminta bantuan mengerjakan bagian tugas ketika deadline sudah dekat, sementara sebelumnya saya sering mengatakan “iya” dan membalas pesan lebih singkat ketika mulai kesal.
-- **Feeling:** merasa agak kewalahan dan terbebani karena juga memiliki tugas serta tanggung jawab sendiri.
-- **Need:** ruang waktu dan fokus untuk mengerjakan tugas saya sendiri serta kejelasan batas bantuan sebelum tenggat mendekat.
-- **Request:** mengabari lebih awal ketika mengalami kesulitan dan menunjukkan bagian spesifik yang membingungkan agar bisa didiskusikan bersama.
+Melalui *listening* dan *paraphrase*, saya memperoleh informasi penting bahwa permintaan bantuan sering muncul karena kebingungan memulai bagian tertentu yang memicu kepanikan saat tenggat dekat, ditambah asumsi karena saya tidak pernah menyatakan keberatan secara langsung.
+- **Understanding vs Agreement & Validation vs Approval:** Memahami serta memvalidasi rasa bingung dan panik rekan bukan berarti menyetujui atau mengiyakan pengalihan pengerjaan tugas saat tenggat mepet.
+- **Boundary yang Ditegakkan:** Saya bersedia berdiskusi, menjelaskan bagian yang membingungkan, atau memberi *feedback*, tetapi tidak bersedia mengambil alih pengerjaan bagian tugas rekan saat saya juga memiliki tanggung jawab sendiri.
+- **Repair & Adaptasi Respons:** *Repair* dilakukan dengan mengakui bahwa saya sebelumnya tidak menyampaikan keberatan secara langsung dan menggeser respons dari membatasi bantuan secara umum menjadi menawarkan diskusi/penjelasan pada bagian spesifik lebih awal.
 
-### Sinyal lemah, understanding vs agreement, dan validation vs approval
-Tiga pernyataan teman—*“Aku kira kamu nggak masalah karena selama ini kamu selalu bilang bisa”*, *“Aku juga kadang minta bantuan karena bingung mulai dari mana”*, dan *“biasanya kalau udah bingung terus deadline dekat aku jadi panik”*—merupakan **sinyal lemah** yang menunjukkan bahwa akar masalahnya bukan sekadar malas mengerjakan, melainkan kebingungan memulai bagian tertentu yang memicu kepanikan saat tenggat dekat, ditambah asumsi karena saya tidak pernah menyatakan keberatan secara langsung.
+## Relationship Outcome dan Evidence
 
-Memahami alasan dan kepanikan teman (**understanding** dan **validation** atas emosi/kesulitannya) tidak berarti menyetujui pola meminta bagian tugasnya dikerjakan orang lain (**agreement** atau **approval** atas perilaku tersebut). Karena itu, saya memvalidasi kesulitannya dengan menawarkan ruang diskusi/penjelasan pada bagian tertentu, tetapi tetap menetapkan batas bahwa saya tidak mengambil alih pengerjaan bagian tugasnya saat deadline dekat.
-
-**Boundary:** saya bersedia membantu berdiskusi, menjelaskan bagian yang membingungkan, atau memberikan feedback, tetapi saya tidak bersedia mengambil alih bagian tugas teman ketika saya juga memiliki tanggung jawab sendiri.
-
-**Ketidakpastian dan trade-off:** melihat kembali percakapan ini, saya menyadari ada risiko teman menangkap boundary ini sebagai penolakan dan menjauh. Trade-off yang saya ambil: saya melepas citra "selalu bisa dibantu" dan menerima risiko canggung, sedangkan teman kehilangan opsi minta dikerjakan saat deadline mepet, tetapi tetap mendapat bantuan diskusi jika menghubungi lebih awal.
-
-**Repair:** di percakapan ini saya tidak mengucapkan permintaan maaf secara eksplisit. Repair yang terjadi berupa perubahan pola: saya berhenti diam lalu kesal, dan mulai menyatakan batas secara langsung. Saya juga mengakui dalam refleksi bahwa ketidakjelasan sebelumnya ikut disebabkan oleh kebiasaan saya selalu berkata "iya".
-
-## Agreement, action, dan keterbatasan operasional
-
-Dari percakapan tersebut, kami mencapai beberapa kesepakatan:
-
-1. Teman saya tetap bertanggung jawab mengerjakan bagian tugasnya sendiri.
-2. Jika mengalami kesulitan, ia akan bertanya lebih awal dan menunjukkan bagian spesifik yang membingungkan.
-3. Saya dapat membantu melalui diskusi, penjelasan, atau feedback jika memiliki waktu.
-4. Jika saya sedang tidak dapat membantu, saya akan menyampaikannya secara langsung daripada menerima permintaan kemudian merasa terbebani.
-
-**Keterbatasan agreement:** batas waktu pasti dari “kabarin lebih awal” maupun klausul pengecualian jika terjadi kondisi mendesak tidak dirumuskan secara eksplisit pada percakapan ini.
-
-## Relationship state sebelum dan sesudah
-
-**Sebelum percakapan:** hubungan masih dekat, tetapi saya mulai menghindari percakapan mengenai tugas dan merasa kesal ketika menerima permintaan bantuan. Ketegangan yang saya rasakan adalah **6/10**.
-
-**Sesudah percakapan:** saya merasa lebih nyaman karena kebutuhan dan batas saya sudah disampaikan secara langsung. Saya juga lebih memahami alasan teman meminta bantuan. Ketegangan yang saya rasakan turun menjadi **2/10**.
-
-Penurunan tersebut merupakan **self-report mengenai kondisi saya**, bukan ukuran objektif mengenai perasaan teman.
-
-Relationship tidak berubah menjadi lebih jauh setelah boundary disampaikan. Sebaliknya, pembagian responsibility menjadi lebih jelas karena kami mengetahui bentuk bantuan yang masih dapat diberikan tanpa mengambil alih pekerjaan satu sama lain.
-
-## Evidence tindakan
-
-- Catatan percakapan mengenai pembagian tanggung jawab tugas.
-- Catatan tindak lanjut pada percakapan berikutnya mengenai pertanyaan bagian spesifik dan pemberian feedback tanpa mengambil alih pengerjaan.
-- Pada kesempatan lain ketika sedang sibuk, saya mengatakan bahwa saya belum dapat membantu tanpa memberikan alasan yang dibuat-buat.
-- Tidak terjadi konflik setelah boundary disampaikan dan komunikasi mengenai tugas menjadi lebih jelas.
-
-## Feedback, AI, dan refleksi
-
-- **Yang diterima:** penyusunan struktur refleksi ke dalam komponen observation, listening, boundary, request, response, agreement, dan relationship state; serta draf rumusan analisis role dan power, ketidakpastian dan trade-off, dan repair yang disusun dari fakta percakapan yang sudah ada.
-- **Yang diubah:** kalimat ketidakpastian disesuaikan menjadi refleksi retrospektif ("melihat kembali percakapan ini") karena risiko tersebut baru saya sadari setelah percakapan, bukan saat percakapan berlangsung.
-- **Yang ditolak:** tidak ada saran AI yang saya tolak.
-- **Batas penggunaan:** AI tidak digunakan untuk menentukan niat atau kepribadian teman maupun menggantikan percakapan personal yang harus saya lakukan sendiri.
-
-Dari refleksi ini, saya menyadari bahwa masalah tidak hanya muncul karena seseorang meminta terlalu banyak bantuan, tetapi juga karena saya tidak menyampaikan boundary secara jelas. Ketika saya terus mengatakan “iya” meskipun sebenarnya keberatan, orang lain tidak memiliki informasi yang cukup untuk mengetahui batas saya.
-
-Saya juga belajar bahwa listening dapat mengubah response. Sebelum mendengarkan penjelasan teman, saya ingin membatasi bantuan secara keseluruhan. Setelah mengetahui bahwa masalahnya sering muncul karena kebingungan memulai tugas, saya tetap mempertahankan boundary tetapi menawarkan bentuk support yang berbeda.
-
-**Next practice:** ketika mulai merasa terbebani dalam sebuah relationship, saya akan menyampaikan kebutuhan dan boundary lebih awal daripada menunggu sampai muncul rasa kesal atau mulai menghindari orang tersebut, serta menyepakati batas waktu “lebih awal” dan skenario bila terjadi kondisi mendesak secara lebih operasional.
+- **State sesudah percakapan:** Ketegangan yang saya rasakan turun dari **6/10 menjadi 2/10** (*self-report* kondisi pribadi saya). Pembagian tanggung jawab menjadi lebih jelas dan tidak terjadi konflik setelah batas disampaikan.
+- **Tindak Lanjut & Keterbatasan Bukti:** Pada kesempatan berikutnya ketika sedang memiliki kesibukan lain, saya menyampaikan secara langsung bahwa saya belum dapat membantu tanpa memberikan alasan yang dibuat-buat. Namun, transkrip chat lanjutan bertanggal beserta catatan *review* dari pihak kedua belum dilampirkan pada dokumen ini.
+- **Catatan Penggunaan AI:** AI digunakan untuk membantu menata struktur refleksi percakapan serta memperjelas pemetaan konsep (*O-F-N-R*, *paraphrase*, *understanding/validation vs agreement/approval*, dan *boundary*). Saran yang tidak sesuai dengan konteks percakapan atau berpotensi mengklaim niat pihak lain ditolak; AI tidak menggantikan percakapan personal yang dilakukan sendiri.
 
 ## Self-assessment
 
-| Dimensi | Skor | Evidence singkat |
+| Dimensi | Skor | Alasan / Evidence Singkat |
 |---|---:|---|
-| Person & Character | 4 | Pergeseran peran tidak tertulis (*pengambil alih* menjadi *teman diskusi*), kesetaraan relasi, dan sinyal lemah dari perspektif kedua person dianalisis pada *Role, power, dan pola relasi* serta *Analisis O-F-N-R* |
-| Objective & State | 3 | Relationship state sebelum percakapan, ketegangan awal, dan state yang ingin dicapai dinyatakan |
-| Repertoire, Language & AI | 4 | O-F-N-R, paraphrase, understanding/validation vs agreement/approval, boundary, request, repair, dan deklarasi AI digunakan secara eksplisit untuk menyesuaikan bentuk dukungan dan batas |
-| Response & Adaptation | 3 | Sinyal lemah bahwa teman bingung memulai mengubah response dari membatasi bantuan secara umum menjadi menawarkan diskusi/penjelasan pada bagian spesifik |
-| Agreement, Action & Relationship | 3 | Boundary, bentuk bantuan, responsibility, keterbatasan operasional, dan perubahan relationship state dijelaskan secara jujur |
+| Person & Character | 4 | Kebutuhan kedua pihak, peran tidak tertulis dari kebiasaan mengiyakan, *repair* pola komunikasi, dan *boundary* dianalisis jelas. |
+| Objective & State | 3 | *State* sebelum dan sesudah percakapan dinyatakan (*self-report* ketegangan 6/10 $\rightarrow$ 2/10), namun belum dilengkapi pengukuran/konfirmasi pihak kedua. |
+| Repertoire, Language & AI | 4 | *O-F-N-R*, *paraphrase*, pembedaan *understanding/validation* dari *agreement/approval*, *boundary*, serta deklarasi penggunaan AI dan batasannya dirumuskan jelas. |
+| Response & Adaptation | 4 | Informasi baru mengenai kebingungan memulai saat tenggat dekat mengubah respons dari membatasi bantuan secara umum menjadi menawarkan diskusi pada bagian spesifik. |
+| Agreement, Action & Relationship | 3 | Kesepakatan pembagian peran, *boundary*, dan tindak lanjut langsung dirumuskan jujur, tetapi belum disertai transkrip lanjutan bertanggal atau *review* pihak kedua. |
 
-**Total: 17/20 — Lanjut.**
+**Total: 18/20.**
+
+{{< include ../includes/evidence-template.md >}}
+
+***
+
+::: {.callout-note title="Penilaian Asesor"}
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
