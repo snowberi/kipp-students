@@ -2,7 +2,7 @@
 title: "Intra-Self Communication Journal"
 week: 2
 status: "Selesai"
-self_score: "15/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
@@ -12,35 +12,43 @@ categories: [Fondasi, Intra-Self]
 
 Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 
-## Episode
+## Episode dan pemetaan lapisan
 
-**Event:** Saya menerima hasil tugas yang disertai beberapa catatan revisi dari dosen. Ketika pertama kali membaca komentar tersebut, saya langsung merasa hasil pekerjaan saya buruk dan tidak sesuai dengan yang diharapkan.
+**Event:** Saya menerima hasil tugas yang disertai catatan revisi dari dosen.
+
+**Konteks relasi kuasa, taruhan, dan ketidakpastian:** Relasi mahasiswa–dosen bersifat asimetris (dosen memegang otoritas evaluasi dan penilaian, sedangkan saya berada pada posisi penerima feedback). Yang dipertaruhkan dalam episode ini adalah kualitas revisi dan kesesuaian perbaikan dengan ekspektasi penilaian. Terdapat ketidakpastian nyata: saya belum memastikan apakah seluruh catatan revisi dapat dipenuhi sebelum tenggat maupun apakah hasil revisi sudah mencukupi menurut standar penilaian dosen.
+
+**Objective yang dikelola:**
+1. Menenangkan reaksi awal agar dapat membaca komentar secara objektif.
+2. Memperbaiki bagian tugas yang memang memerlukan revisi secara terukur.
+3. Menentukan apakah diperlukan klarifikasi atau pertanyaan lanjutan kepada dosen.
 
 | Lapisan | Catatan |
 |---|---|
-| Fact | Tugas saya mendapat beberapa catatan revisi dari dosen; terdapat bagian yang harus diperbaiki; saya masih memiliki kesempatan untuk melakukan revisi |
+| Early signal (tanda awal) | Dorongan sesaat untuk langsung menarik kesimpulan sebelum membaca detail catatan satu per satu |
+| Fact | Tugas mendapat catatan revisi dari dosen; terdapat bagian yang diminta diperbaiki; kesempatan revisi tersedia |
 | Initial story | “Tugas saya jelek. Saya pasti salah memahami instruksi dan harus mengulang banyak hal dari awal.” |
 | Emotion/body signal | Cemas 8/10, kecewa 7/10, sulit fokus, dan ingin berhenti melihat tugas untuk sementara |
-| Reactive character | “Overthinker” yang langsung menganggap revisi sebagai tanda bahwa keseluruhan pekerjaan saya salah |
+| Reactive character | “Overthinker” yang langsung menganggap revisi sebagai tanda bahwa keseluruhan pekerjaan saya salah, berdampingan dengan dorongan “Perfeksionis” untuk mengulang dari nol |
 | Desired character | “Problem-solver” yang memisahkan kritik terhadap pekerjaan dari penilaian terhadap diri sendiri dan mencari bagian spesifik yang dapat diperbaiki |
 
-Initial story saya melampaui fakta yang tersedia. Dosen memberikan catatan terhadap beberapa bagian tugas, tetapi tidak mengatakan bahwa seluruh pekerjaan saya buruk atau harus dikerjakan ulang dari awal. Pikiran tersebut muncul dari interpretasi saya sendiri terhadap feedback.
+Initial story saya melampaui fakta yang tersedia. Dosen memberikan catatan terhadap bagian tugas yang perlu diperbaiki, tetapi tidak menyatakan bahwa seluruh pekerjaan saya buruk atau harus dikerjakan ulang dari awal. Pikiran tersebut muncul dari interpretasi saya sendiri terhadap feedback.
 
 ## Alternative narratives
 
 1. **Specific revision:** feedback tersebut tidak berarti seluruh tugas saya salah. Ada bagian tertentu yang belum memenuhi kebutuhan tugas dan bagian itulah yang perlu diperbaiki.
-
 2. **Direction to improve:** catatan dosen dapat dipahami sebagai petunjuk yang membuat saya mengetahui bagian mana yang masih kurang, sehingga revisi dapat dilakukan dengan lebih terarah.
-
 3. **Learning process:** kesalahan dalam tugas tidak secara otomatis menunjukkan bahwa saya tidak mampu. Bisa jadi saya belum memahami bagian tertentu dan revisi merupakan kesempatan untuk memperbaiki pemahaman tersebut.
 
 Alternative kedua paling berguna bagi saya karena tetap sesuai dengan fakta tanpa mengabaikan bahwa memang terdapat kekurangan dalam pekerjaan. Dengan melihat feedback sebagai direction to improve, saya dapat mengubah fokus dari “tugas saya jelek” menjadi “bagian mana yang perlu saya perbaiki?”
 
-## Internal conversation dan agreement
+## Internal conversation, trade-off, dan agreement
 
 > **Overthinker:** “Kayaknya semuanya salah. Kalau revisinya sebanyak ini berarti dari awal aku nggak ngerti tugasnya.”
 >
-> **Problem-solver:** “Belum tentu semuanya salah. Coba baca komentarnya satu per satu dan pisahkan bagian yang memang diminta untuk direvisi.”
+> **Perfeksionis:** “Kalau begitu mending diulang sekalian dari awal biar nggak setengah-setengah.”
+>
+> **Problem-solver:** “Belum tentu semuanya salah dan mengulang dari awal bisa memakan waktu. Coba baca komentarnya satu per satu, pisahkan bagian yang diminta diperbaiki, dan pertahankan bagian yang sudah sesuai.”
 >
 > **Overthinker:** “Tapi kalau ternyata harus banyak yang diubah, berarti pekerjaanku sebelumnya sia-sia.”
 >
@@ -48,19 +56,44 @@ Alternative kedua paling berguna bagi saya karena tetap sesuai dengan fakta tanp
 >
 > **Saya:** “Saya tidak akan langsung mengubah semuanya. Saya akan membaca ulang feedback, membuat daftar revisi berdasarkan komentar dosen, lalu mengerjakannya satu per satu.”
 
-**Internal agreement:** saya akan berhenti mengerjakan tugas selama beberapa menit untuk menenangkan reaction awal. Setelah itu, saya membaca kembali feedback dosen dan membuat daftar revisi berdasarkan fakta yang tertulis, bukan berdasarkan asumsi saya mengenai kualitas keseluruhan tugas.
+**Trade-off pilihan:** memilih respons *problem-solver* secara bertahap mengorbankan kepuasan instan untuk langsung merombak total dari awal, dan menerima ketidakpastian sementara sebelum seluruh revisi selesai dicek ulang. Sebaliknya, trade-off ini menghemat energi dan menjaga bagian yang sudah tepat tetap terpakai.
 
-## Evidence tindakan
+**Internal agreement (operasional):**
+- **Jeda awal:** berhenti sejenak dari layar/tugas selama sekitar 10–15 menit setelah membaca komentar agar reaksi awal mereda sebelum membuat keputusan revisi.
+- **Penyusunan daftar revisi:** setelah jeda selesai, membaca kembali catatan dosen dan menyusun daftar item yang perlu diperbaiki pada sesi kerja yang sama sebelum mulai menyunting isi tugas.
+- **Titik cek:** membandingkan hasil perbaikan pada tiap item daftar revisi terhadap catatan dosen dan instruksi tugas sebelum menutup sesi pengerjaan.
 
-- Saya membaca ulang komentar dosen setelah reaction awal berkurang.
+## Evidence tindakan dan outcome
+
+- Saya membaca ulang komentar dosen setelah jeda awal dan reaksi emosional mereda.
 - Saya memisahkan bagian yang sudah sesuai dengan bagian yang memang membutuhkan revisi.
 - Saya membuat daftar revisi berdasarkan komentar yang diberikan.
 - Saya mengerjakan revisi satu per satu berdasarkan prioritas, bukan mengulang seluruh tugas dari awal.
 - Setelah revisi dilakukan, saya membandingkan kembali hasil pekerjaan dengan instruksi tugas dan feedback dosen.
 
-Tindakan tersebut memperbarui initial story saya. Setelah feedback diperiksa lebih rinci, ternyata tidak semua bagian harus diubah. Beberapa bagian tetap dapat digunakan dan revisi hanya perlu difokuskan pada bagian tertentu.
+**Outcome:** bagian tugas yang tidak diberi catatan revisi tetap dipertahankan, sedangkan bagian yang memerlukan perbaikan diperbarui sesuai daftar revisi yang disusun; rincian jumlah poin yang diubah secara pasti maupun respons atau penilaian lanjutan dari dosen setelah revisi tidak tercatat pada bukti halaman ini.
 
-Dengan demikian, story awal “semuanya salah” tidak sesuai dengan evidence yang saya temukan setelah membaca feedback secara lebih objektif.
+## Penerapan ulang (16 Desember 2026)
+
+**Event:** membaca rekap penilaian KIPP; nilai akhir tercatat 83,93 (AB), turun dari 85,59 setelah A10–A13 dinilai 3 pada 15 Desember 2026.
+
+| Lapisan | Catatan |
+|---|---|
+| Early signal | Kaget dan langsung terpaku pada angka 83,93 yang turun, disertai dorongan panik ingin segera mencari tahu tugas mana yang bisa dinaikkan |
+| Fact | Pada 15 Desember 2026, tugas A10–A13 dinilai 3 dan nilai akhir turun dari 85,59 ke 83,93 (AB); rekap penilaian mingguan hanya memuat satu angka per tugas tanpa catatan per kriteria |
+| Initial story | “Nilainya turun lagi, berarti revisiku selama ini kurang dan peluang ke A makin berat.” |
+| Emotion | Kecewa, cemas, dan terburu-buru ingin menambal beberapa tugas sekaligus |
+| Reactive / desired character | Reaktif: *Overthinker / Perfeksionis* yang ingin merombak semua bagian sekaligus; diinginkan: *Problem-solver* yang membedakan fakta skor dari asumsi dan bekerja per prioritas |
+
+**Objective dan ketidakpastian:** mengelola beberapa objective sekaligus—menjaga kejujuran bukti agar tidak ada klaim yang dibuat-buat, memperbaiki celah spesifik pada berkas yang direvisi (A04 dan A02), dan menjaga peluang peningkatan nilai—dengan ketidakpastian nyata apakah revisi pasca-penilaian masih dinilai ulang oleh dosen.
+
+**Choice dan trade-off:** memilih memperbaiki bagian yang spesifik dan menjaga akurasi bukti dibanding membuat klaim atau log yang tidak dapat diverifikasi. Trade-off-nya: menerima ketidakpastian hasil penilaian ulang dosen dan menahan diri dari klaim skor yang belum didukung bukti, demi kredibilitas dan ketepatan revisi.
+
+**Agreement dan action:** memetakan dulu celah per berkas sebelum menyunting, menyelesaikan revisi `week-04.qmd` terlebih dahulu agar bebas dari klaim tak terverifikasi, lalu menyelesaikan `week-02.qmd` sebelum di-commit ke repositori dan menanyakan konfirmasi penilaian ulang kepada dosen.
+
+**Evidence:** pembaruan berkas `week-04.qmd` dan `week-02.qmd` pada 16 Desember 2026 di repositori GitHub portofolio berdasarkan rekap penilaian tanggal 15 Desember 2026.
+
+**Perbandingan dengan episode awal:** pada episode awal, jeda dan pemisahan fakta–story dilakukan untuk merespons komentar tugas secara individual; pada episode 16 Desember 2026, pola yang sama diterapkan pada evaluasi rekap nilai yang melibatkan banyak komponen dan ketidakpastian penilaian ulang, dengan batas yang tetap sama: saya tidak dapat mengontrol keputusan penilaian akhir dosen secara sepihak.
 
 ## Perubahan dari Reaction menuju Response
 
@@ -84,9 +117,18 @@ Perubahan tersebut membantu saya berpindah dari reaction yang didominasi emotion
 
 ## Feedback, AI, dan refleksi
 
-AI digunakan setelah episode untuk membantu saya menyusun kembali pengalaman dan membedakan **event, fact, story, emotion, character, choice, dan action**. AI tidak digunakan untuk menentukan apakah dosen benar atau salah, tetapi sebagai alat bantu refleksi terhadap cara saya merespons feedback.
+### Penggunaan AI pada episode awal
+- **Yang diterima:** penyusunan kembali pengalaman ke dalam lapisan **event, fact, story, emotion, character, choice, dan action** setelah episode berlangsung.
+- **Yang diubah:** tidak ada saran AI yang saya ubah.
+- **Yang ditolak:** tidak ada saran AI yang saya tolak.
+- **Batas penggunaan:** AI tidak digunakan untuk menentukan apakah dosen benar atau salah maupun menilai kelayakan diri secara sepihak.
 
-Dari refleksi ini, saya menyadari bahwa kalimat seperti “tugas saya jelek” dan “saya tidak mampu” merupakan **story**, bukan fact. Fact hanya mencakup hal-hal yang dapat diamati, seperti adanya komentar revisi dan bagian tertentu yang harus diperbaiki.
+### Penggunaan AI pada penerapan ulang (16 Desember 2026)
+- **Yang diterima:** pemetaan celah per berkas (A04 dan A02), perhitungan skenario dampak skor terhadap nilai akhir, peringatan soal konsistensi bukti dan skor, serta pemeriksaan konsistensi bahasa dan struktur draf revisi.
+- **Yang diubah:** rumusan pada bagian *Early signal* dan *Emotion* agar lebih sesuai dengan kondisi yang benar-benar dirasakan saat membaca rekap nilai, serta penyesuaian skor mandiri agar selaras dengan bukti yang tersedia.
+- **Yang tidak diikuti:** tidak ada saran AI yang tidak saya ikuti.
+
+Dari refleksi ini, saya menyadari bahwa kalimat seperti “tugas saya jelek” dan “saya tidak mampu” merupakan **story**, bukan fact. Fact hanya mencakup hal-hal yang dapat diamati, seperti adanya catatan revisi pada episode awal serta angka nilai dan tanggal pada rekap penilaian.
 
 Saya juga menyadari bahwa reaction awal dapat memengaruhi action berikutnya. Jika saya langsung mengikuti reaction, saya mungkin mengubah terlalu banyak bagian atau justru menunda revisi karena merasa kewalahan. Dengan melakukan pause dan memeriksa fakta, saya dapat memilih response yang lebih sesuai dengan objective saya.
 
@@ -96,12 +138,10 @@ Saya juga menyadari bahwa reaction awal dapat memengaruhi action berikutnya. Jik
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Reactive character “Overthinker” dan desired character “Problem-solver” dapat dibedakan tanpa menganggap keduanya sebagai identitas tetap |
-| Objective & State | 3 | Reaction awal, emotion, dan desired response telah dijelaskan secara spesifik |
-| Repertoire, Language & AI | 3 | Pause, fact-story separation, daftar revisi, dan AI digunakan sebagai repertoire untuk mengubah reaction menjadi response |
-| Response & Adaptation | 3 | Pemeriksaan ulang feedback mengubah story dari “semuanya salah” menjadi revisi pada bagian yang spesifik |
-| Agreement, Action & Relationship | 3 | Internal agreement menghasilkan tindakan konkret berupa pemetaan dan pengerjaan revisi berdasarkan feedback |
+| Person & Character | 3 | Relasi asimetris mahasiswa–dosen, taruhan, serta karakter reaktif (*Overthinker*, *Perfeksionis*) dan *Problem-solver* dipetakan tanpa menjadikannya label tetap |
+| Objective & State | 4 | Multi-objective, ketidakpastian nyata pada kedua episode, reaksi awal, emosi, dan respons yang diinginkan dijelaskan pada *Episode dan pemetaan lapisan* serta *Penerapan ulang (16 Desember 2026)* |
+| Repertoire, Language & AI | 3 | Pause, fact-story separation, daftar revisi, serta deklarasi AI yang jujur untuk episode awal dan episode 16 Desember 2026 digunakan untuk mengubah reaction menjadi response |
+| Response & Adaptation | 4 | Sinyal awal, pemeriksaan ulang feedback, dan transfer penerapan pada episode 16 Desember 2026 mengubah cara merespons secara terarah |
+| Agreement, Action & Relationship | 3 | Internal agreement operasional dan tindakan revisi terdokumentasi pada *Evidence tindakan dan outcome* serta *Penerapan ulang (16 Desember 2026)* |
 
-**Total: 15/20 — Kompeten.**
-
-Saya menilai evidence ini berada pada level kompeten karena episode menunjukkan proses yang jelas dari **event → fact → initial story → emotion → reactive character → alternative narratives → choice → response → action**. Internal agreement juga menghasilkan tindakan yang dapat diamati. Analisis belum mencapai level tertinggi karena perubahan objective dan kemungkinan konflik antara beberapa internal character belum dianalisis secara lebih mendalam.
+**Total: 17/20 — Lanjut.**
