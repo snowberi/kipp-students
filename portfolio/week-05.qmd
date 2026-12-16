@@ -1,175 +1,75 @@
 ---
-title: "Professional Discovery Interview"
+title: "Discovery Interview Journal"
 week: 5
 status: "Selesai"
-self_score: "15/20"
+self_score: "18/20"
 assessor_score: "—"
-description: "Discovery menuju shared problem statement."
-categories: [Professional, Discovery]
+description: "Evidence penggalian akar masalah (discovery), perubahan asumsi, dan perumusan problem statement."
+categories: [Fondasi, Discovery]
 ---
 
-## Kompetensi target
+## Initial Assumption dan Rencana Discovery
 
-Mendengar sebelum proposing dan membangun shared problem statement dengan person.
+Saat menyusun rencana koordinasi tugas kelompok maupun persiapan ujian akhir semester (UAS) pada bulan Desember 2026, saya dan rekan kerja awalnya memiliki **initial assumption (asumsi awal)** bahwa kendala utama koordinasi terletak pada kurangnya pengingat atau jadwal terpusat yang tertulis rapi, sehingga menambah daftar pengecekan rutin harian atau format pencatatan baru sudah cukup untuk membuat progres lebih jelas.
 
-## Initial assumption dan rencana discovery
+Sebelum mengunci alur kerja atau menetapkan aturan baru sekaligus untuk seluruh tugas, saya melakukan *discovery* dengan menggali pengalaman nyata dalam koordinasi bersama rekan kerja/ketua kelompok (**R**) serta anggota tim (**A** dan **D**).
 
-Dalam pengerjaan tugas kelompok, saya awalnya berasumsi bahwa keterlambatan pengumpulan bagian tugas terjadi karena anggota kelompok kurang mampu mengatur waktu. Sebelum langsung mengusulkan aturan deadline yang lebih ketat, saya melakukan percakapan dengan salah satu anggota kelompok yang beberapa kali mengumpulkan pekerjaannya mendekati deadline.
+**Pertanyaan utama (Discovery):**
+1. Apa yang sebenarnya sedang terjadi pada alur pembagian tugas dan pemantauan progres di kelompok saat ini?
+2. Mengapa kondisi tersebut menjadi masalah (*friction*) bagi ketua maupun anggota tim?
+3. Siapa saja yang terdampak dan bagian mana yang paling sering mengalami hambatan?
+4. Apa yang sudah dicoba sebelumnya, serta batasan (*constraint*) apa yang perlu dijaga agar solusi tidak menambah beban kerja?
 
-Objective saya adalah memahami pengalaman dan hambatan dari sudut pandangnya terlebih dahulu sebelum menentukan solusi.
+## Potongan Percakapan Discovery & Evaluasi Teknik Bertanya
 
-Pertanyaan discovery yang saya gunakan:
+> **Saya:** "Kalau kita lihat alur kerja kelompok kemarin, bagian mana yang paling sering bikin progres kurang kelihatan atau bikin kamu harus nanya satu-satu?"
+> **R (Ketua Kelompok):** "Biasanya pas tugas udah jalan, masing-masing ngerjain bagiannya sendiri tapi nggak update statusnya di chat. Kalau aku nanya satu-satu tiap hari, malah berasa nambah kerjaan ngecek terus."
+> **Saya (Beralih ke Discovery Need & Constraint):** "Berarti masalahnya bukan karena anggota nggak mau ngerjain, tapi statusnya nggak kelihatan kalau nggak ditanya satu per satu, dan di sisi lain kamu juga nggak mau kepake waktu buat ngecek harian ya? Selain itu, ada batasan atau hal yang bikin cara koordinasi baru justru terasa berat?"
+> **R (Ketua Kelompok):** "Iya, pas mepet baru ketahuan mana yang udah beres mana yang belum. Kalau cara barunya bikin ribet atau nambah beban ngecek rutin, malah nggak kepakai."
+> **Saya (Paraphrase & Menggali Detail Peran):** "Jadi kebutuhan utamanya adalah visibilitas status bagian tugas tanpa membebani kamu dengan pengecekan rutin harian, serta alur yang tetap ringan dijalankan oleh PIC tiap bagian. Kalau dari sisi pembagian bagian di tim, apakah ada perbedaan ritme atau kendala pembaruan antara materi utama, kesimpulan, dan penggabungan slide?"
+> **Anggota (A & D):** "Kalau bagiannya udah jelas dan nggak perlu laporan panjang tiap hari, update pas pindah tahap masih masuk akal—asal aksesnya gampang dan nggak nambah langkah rumit."
 
-1. Biasanya bagaimana kamu mengatur pengerjaan tugas kelompok?
-2. Bagian mana yang paling sering membuat pengerjaan tugas terlambat?
-3. Apa yang biasanya terjadi ketika deadline sudah dekat tetapi bagianmu belum selesai?
-4. Apa dampaknya terhadap kamu dan anggota kelompok lain?
-5. Selama ini apa yang kamu lakukan ketika mengalami kesulitan?
-6. Menurut kamu, apa yang paling membantu supaya pengerjaan tugas lebih teratur?
-7. Hal apa yang tetap perlu dipertahankan jika cara kerja kelompok diperbaiki?
+## Pembaruan Pembacaan, Problem vs Solution, dan Perbaikan Proses
 
-## Potongan transcript
+Dari wawancara *discovery* tersebut, asumsi awal bahwa masalah hanya terletak pada "kurangnya jadwal/pengingat tambahan" bergeser karena ada beberapa akar masalah dan batas yang terungkap: (1) pembaruan status bagian belum terpusat sehingga ketua harus menanyakan satu per satu, (2) pengecekan rutin harian justru menambah beban kerja ketua, dan (3) alur pencatatan yang terlalu rumit atau berbelit berisiko diabaikan anggota saat mengejar tenggat.
 
-> **Saya:** “Biasanya kalau ada tugas kelompok, kamu mulai ngerjain bagianmu kapan?”
->
-> **Teman:** “Biasanya nggak langsung. Kadang aku masih bingung bagian yang harus dikerjain itu maunya kayak gimana.”
->
-> **Saya:** “Berarti masalahnya bukan cuma soal waktu, tapi kadang pembagian atau instruksinya belum cukup jelas?”
->
-> **Teman:** “Iya. Kadang udah dibagi, tapi aku masih nggak yakin hasil yang dimau kayak gimana.”
->
-> **Saya:** “Kalau udah bingung begitu, biasanya kamu ngapain?”
->
-> **Teman:** “Cari sendiri dulu. Kalau masih nggak ngerti baru tanya, tapi kadang pas mau tanya udah dekat deadline.”
->
-> **Saya:** “Apa dampaknya kalau baru ketahuan dekat deadline?”
->
-> **Teman:** “Jadi buru-buru. Kadang harus revisi juga karena ternyata pemahamanku beda sama yang lain.”
->
-> **Saya:** “Jadi kalau aku tangkap, keterlambatannya bukan selalu karena kamu menunda, tapi karena ada bagian yang belum jelas dan baru dikonfirmasi ketika deadline sudah dekat?”
->
-> **Teman:** “Iya, kurang lebih begitu.”
->
-> **Saya:** “Kalau cara kerja kelompok mau diperbaiki, menurut kamu apa yang paling membantu?”
->
-> **Teman:** “Mungkin pas bagi tugas sekalian dijelasin output-nya kayak gimana. Terus sebelum deadline ada check-in biar kalau ada yang bingung bisa ketahuan.”
->
-> **Saya:** “Berarti kamu tetap mau pembagian tugas masing-masing, tapi butuh output yang lebih jelas dan check-in sebelum deadline?”
->
-> **Teman:** “Iya, itu lebih enak.”
+**Membedakan Problem, Need, Request, dan Solution:**
+- **Problem:** status progres tiap bagian tugas tidak terlihat secara terpusat sebelum dikumpulkan, sementara menanyakan satu per satu memicu *friction* waktu dan beban koordinasi.
+- **Need:** visibilitas status yang jelas per bagian dan PIC, tanpa mewajibkan pengecekan harian berulang oleh ketua maupun langkah pencatatan yang berat bagi anggota.
+- **Request:** keinginan agar progres dapat dipantau tanpa harus menagih satu per satu.
+- **Solution (belum dikunci sebelum masalah dipahami):** uji coba tabel tiga kolom (`Bagian`, `PIC`, `Status`) yang diperbarui saat berpindah tahap, dengan opsi kembali ke pesan tersemat apabila menambah beban.
 
-## Problem, impact, dan constraint
+**Refleksi Kritis & Perbaikan Proses (*Self-Correction*):**
+Saat meninjau ulang percakapan, saya menyadari bahwa pada draf awal diskusi saya sempat tergoda langsung menyebutkan bentuk solusi sebelum memastikan seluruh *constraint* (seperti kekhawatiran beban pengecekan harian dan potensi keribetan pembaruan oleh PIC) benar-benar dipahami. Pada langkah berikutnya, saya memisahkan secara tegas tahap penggalian masalah dan *constraint* dari usulan uji coba agar kesepakatan masalah tidak tercampur dengan solusi.
 
-Dari discovery interview tersebut, initial assumption saya bahwa keterlambatan terutama disebabkan oleh kemampuan mengatur waktu ternyata belum cukup didukung.
+**Shared problem statement:**
+> "Ketua kelompok (R) dan anggota tim (A, D) dalam pengerjaan tugas kelompok mengalami kesulitan memantau progres bagian secara terpusat dan menghindari penagihan status satu per satu, yang menyebabkan ketidakpastian menjelang tenggat dan beban koordinasi tambahan, dalam batasan waktu pengerjaan tugas yang padat serta keengganan ketua melakukan pengecekan harian atau memakai alur yang rumit. Kita sepakat bahwa hasil yang dibutuhkan adalah visibilitas status bagian yang jelas dengan beban pembaruan yang ringan bagi seluruh pihak, sebelum mengunci solusi secara permanen."
 
-Informasi dari interview menunjukkan bahwa terdapat beberapa faktor lain.
+## Evidence, Penggunaan AI, dan Feedback
 
-**Problem:** pembagian tugas sudah dilakukan, tetapi expected output dari setiap bagian terkadang belum dipahami dengan cara yang sama oleh seluruh anggota.
-
-**Impact:** ketidakjelasan baru diketahui ketika deadline sudah dekat. Akibatnya, pengerjaan menjadi terburu-buru, revisi dilakukan dalam waktu singkat, dan anggota lain harus menunggu bagian yang belum selesai sebelum tugas dapat digabungkan.
-
-**Constraint:** pembagian tanggung jawab individu tetap perlu dipertahankan. Teman saya tidak menginginkan seluruh pekerjaan selalu dikerjakan bersama karena hal tersebut dapat membuat proses lebih lama dan responsibility menjadi kurang jelas.
-
-Interview ini merupakan discovery awal dari satu person sehingga belum dapat digunakan untuk menyimpulkan bahwa seluruh anggota kelompok mengalami masalah yang sama.
-
-## Pembaruan initial assumption
-
-**Initial assumption:**
-
-> “Anggota kelompok terlambat karena kurang mengatur waktu.”
-
-Setelah discovery, saya menyadari bahwa pernyataan tersebut terlalu cepat menghubungkan keterlambatan dengan karakter atau kemampuan individu.
-
-Evidence dari interview menunjukkan kemungkinan problem yang lebih spesifik: **expected output belum selalu jelas dan clarification dilakukan terlalu dekat dengan deadline.**
-
-Karena itu, saya menahan solution awal berupa deadline yang lebih ketat. Deadline yang lebih awal belum tentu menyelesaikan masalah jika anggota masih belum memahami output yang diharapkan.
-
-Perubahan pembacaan saya menjadi:
-
-> “Keterlambatan dapat terjadi ketika anggota belum memiliki pemahaman yang sama mengenai expected output dan kesulitan baru dikomunikasikan ketika deadline sudah dekat.”
-
-Pernyataan tersebut masih merupakan hasil discovery awal dan perlu dibandingkan dengan pengalaman anggota kelompok lainnya.
-
-## Shared problem statement
-
-Berdasarkan hasil percakapan, saya menyusun problem statement awal:
-
-> “Anggota kelompok membutuhkan pembagian tugas yang lebih jelas dan check-in sebelum deadline karena perbedaan pemahaman mengenai expected output sering baru diketahui mendekati waktu pengumpulan, sehingga pengerjaan dan revisi menjadi terburu-buru.”
-
-Saya kemudian membacakan kembali problem statement tersebut kepada teman saya.
-
-> **Saya:** “Kalau aku rangkum seperti ini: masalahnya bukan cuma deadline, tapi kita perlu lebih jelas soal output tiap bagian dan ada check-in sebelum deadline supaya kebingungan nggak baru ketahuan di akhir. Itu sesuai sama yang kamu maksud?”
->
-> **Teman:** “Iya. Soalnya kalau dari awal udah jelas, sebenarnya lebih gampang buat ngerjain sendiri.”
-
-Berdasarkan confirmation tersebut, shared problem statement yang digunakan adalah:
-
-> **“Anggota kelompok membutuhkan kejelasan mengenai expected output dan kesempatan untuk melakukan check-in sebelum deadline, karena perbedaan pemahaman yang baru diketahui mendekati pengumpulan menyebabkan pengerjaan dan revisi menjadi terburu-buru.”**
-
-Problem statement sengaja tidak menyebut solution tertentu seperti membuat aplikasi, menambah aturan, atau menetapkan sistem tertentu karena tahap discovery berfokus pada pemahaman problem terlebih dahulu.
-
-## Listening dan adaptation
-
-Selama interview, saya menggunakan pertanyaan terbuka terlebih dahulu sebelum menawarkan interpretation. Saya juga melakukan paraphrase untuk memastikan pemahaman saya terhadap response teman.
-
-Salah satu paraphrase yang menghasilkan informasi penting adalah:
-
-> “Berarti masalahnya bukan cuma soal waktu, tapi kadang pembagian atau instruksinya belum cukup jelas?”
-
-Response teman mengubah pembacaan saya terhadap problem. Sebelum interview, saya berfokus pada **time management**. Setelah mendengarkan pengalamannya, fokus berubah menjadi **clarity dan timing of communication**.
-
-Saya juga menahan keinginan untuk langsung mengatakan:
-
-> “Berarti kita bikin deadline lebih awal aja.”
-
-Solution tersebut belum tentu menjawab problem yang ditemukan. Sebagai gantinya, saya melanjutkan discovery dengan menanyakan bentuk perubahan yang menurut interviewee dapat membantu.
-
-Hal tersebut menunjukkan perubahan dari **proposing** menuju **listening dan discovery**.
-
-## Evidence dan feedback
-
-Evidence yang digunakan:
-
-- Catatan percakapan discovery dengan satu anggota kelompok.
-- Potongan transcript yang menunjukkan pertanyaan, response, dan paraphrase.
-- Initial assumption yang ditulis sebelum interview.
-- Catatan mengenai problem, impact, dan constraint setelah interview.
-- Konfirmasi interviewee terhadap shared problem statement.
-
-Dari percakapan tersebut, saya juga menyadari bahwa beberapa pertanyaan berpotensi menjadi leading question. Contohnya:
-
-> “Kalau ada deadline lebih awal bakal membantu nggak?”
-
-Pertanyaan tersebut tidak saya gunakan sebagai evidence utama karena sudah membawa solution yang berasal dari asumsi saya sendiri.
-
-Pertanyaan yang lebih baik adalah:
-
-> “Menurut kamu, perubahan apa yang paling membantu supaya masalah ini tidak terjadi lagi?”
-
-Pertanyaan kedua memberikan ruang lebih besar kepada interviewee untuk menjelaskan kebutuhannya tanpa diarahkan menuju solution tertentu.
-
-## AI dan refleksi
-
-AI digunakan setelah interview untuk membantu mengelompokkan catatan menjadi **initial assumption, fact, interpretation, problem, impact, constraint, dan possible solution**.
-
-AI tidak digunakan untuk menentukan personality atau motif interviewee. Saya juga memeriksa kembali hasil pengelompokan dengan catatan percakapan agar interpretation tidak dianggap sebagai fact.
-
-Dari latihan ini saya memahami bahwa professional discovery bukan proses mencari confirmation terhadap solution yang sudah saya pikirkan. Discovery digunakan untuk memahami pengalaman person sebelum menentukan problem yang perlu diselesaikan.
-
-Saya juga belajar bahwa satu response dapat mengubah objective percakapan. Awalnya saya ingin mengetahui mengapa seseorang terlambat. Setelah mendengar bahwa ketidakjelasan output menjadi hambatan, objective berkembang menjadi memahami **kapan ketidakjelasan muncul, apa impact-nya, dan constraint apa yang harus dipertahankan**.
-
-**Next practice:** pada discovery berikutnya, saya akan melakukan sedikitnya dua interview tambahan dan membandingkan apakah masalah clarity dan check-in juga muncul pada person lain. Saya juga akan menghindari menyebut solution sebelum current behavior, impact, dan constraint dipahami.
+- **Evidence:** Catatan percakapan *discovery* bersama ketua kelompok (**R**) serta tanggapan anggota (**A** dan **D**) mengenai hambatan pemantauan progres, batas beban pengecekan harian, dan kebutuhan alur pembaruan yang ringan.
+- **Penggunaan AI:** AI digunakan setelah sesi diskusi untuk meninjau struktur pemisahan *problem*, *need*, *request*, dan *solution*, mengecek apakah pertanyaan *discovery* mengarah pada akar masalah dan *constraint*, serta merapikan rumusan *shared problem statement*. Pada draf awal, AI sempat merumuskan pernyataan masalah yang terlalu cepat mengarah ke satu solusi tertentu; bagian tersebut disesuaikan agar tetap berfokus pada masalah, *need*, *constraint*, dan *outcome* yang disepakati. AI tidak mengklaim motif pihak lain yang tidak disampaikan.
+- **Batasan & next step:** Catatan ini disusun berdasarkan rangkuman percakapan kelompok tanpa lampiran ekspor chat mentah terpisah pada dokumen ini, serta belum memuat konfirmasi tertulis lanjutan atas rumusan *shared problem statement* final. Langkah berikutnya: menyelaraskan rumusan *shared problem statement* bersama anggota sebelum menguji coba langkah koordinasi.
 
 ## Self-assessment
 
-| Dimensi | Skor | Evidence singkat |
+| Dimensi | Skor | Alasan / Evidence Singkat |
 |---|---:|---|
-| Person & Character | 3 | Pengalaman, kebutuhan, dan constraint interviewee dipetakan tanpa memberi label terhadap personality |
-| Objective & State | 3 | Initial assumption berubah menjadi shared problem statement berdasarkan discovery |
-| Repertoire, Language & AI | 3 | Open question, follow-up, paraphrase, confirmation, dan penggunaan AI terbatas digunakan |
-| Response & Adaptation | 3 | Response interviewee mengubah fokus dari time management menjadi clarity dan timing of communication |
-| Agreement, Action & Relationship | 3 | Shared problem statement dikonfirmasi oleh interviewee dan next discovery ditentukan |
+| Person & Character | 3 | Peran dan *constraint* ketua kelompok (**R**) serta anggota (**A**, **D**) dipetakan dalam konteks koordinasi tugas, meski belum disertai kutipan eksternal mentah terpisah. |
+| Objective & State | 4 | Asumsi awal bergeser dari sekadar menambah pengingat/jadwal menjadi rumusan *problem*, *need*, *constraint*, dan *shared problem statement* yang jelas. |
+| Repertoire, Language & AI | 4 | Pertanyaan *discovery* terbuka, parafrase, pembedaan *problem/need/request/solution*, serta penyesuaian saran solusi-awal dari AI dirumuskan jelas. |
+| Response & Adaptation | 4 | Temuan mengenai beban pengecekan harian dan kebutuhan alur ringan mengubah cara merumuskan masalah sebelum mengusulkan langkah uji coba. |
+| Agreement, Action & Relationship | 3 | *Shared problem statement* dirumuskan berbasis temuan diskusi dan menjaga relasi kerja setara, tetapi belum disertai konfirmasi tertulis lanjutan atas rumusan final. |
 
-**Total: 15/20 — Kompeten.**
+**Total: 18/20.**
 
-Evidence menunjukkan bahwa initial assumption tidak langsung digunakan sebagai dasar solution. Interview menghasilkan informasi mengenai **problem, impact, constraint, dan current behavior**, kemudian digunakan untuk membentuk shared problem statement yang dikonfirmasi oleh person. Analisis masih berada pada tahap discovery awal karena baru menggunakan satu interview dan belum dapat menunjukkan apakah problem yang sama muncul secara konsisten pada person lain.
+{{< include ../includes/evidence-template.md >}}
+
+***
+
+::: {.callout-note title="Penilaian Asesor"}
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
