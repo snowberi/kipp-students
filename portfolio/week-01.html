@@ -80,6 +80,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -198,7 +227,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Professional Discovery Interview</span></a>
+ <span class="menu-text">Discovery Interview Journal</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -278,11 +307,21 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
+  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
+  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
+  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
+  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
+  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
+  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
+  <ul class="collapse">
+  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
+  </ul></li>
+  <li><a href="#evidence-ai-dan-feedback" id="toc-evidence-ai-dan-feedback" class="nav-link" data-scroll-target="#evidence-ai-dan-feedback">Evidence, AI, dan feedback</a></li>
   <li><a href="#lima-character" id="toc-lima-character" class="nav-link" data-scroll-target="#lima-character">Lima character</a></li>
   <li><a href="#episode-yang-dianalisis" id="toc-episode-yang-dianalisis" class="nav-link" data-scroll-target="#episode-yang-dianalisis">Episode yang dianalisis</a></li>
   <li><a href="#perubahan-language" id="toc-perubahan-language" class="nav-link" data-scroll-target="#perubahan-language">Perubahan language</a></li>
-  <li><a href="#evidence-ai-dan-feedback" id="toc-evidence-ai-dan-feedback" class="nav-link" data-scroll-target="#evidence-ai-dan-feedback">Evidence, AI, dan feedback</a></li>
-  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a></li>
+  <li><a href="#self-assessment-1" id="toc-self-assessment-1" class="nav-link" data-scroll-target="#self-assessment-1">Self-assessment</a></li>
   </ul>
 </nav>
     </div>
@@ -321,6 +360,135 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
 <p>Membedakan person, personality, dan character serta memilih objective, repertoire, dan language yang sesuai.</p>
 </section>
+<section id="evidence-wajib" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
+<ul>
+<li>Pemetaan lintas domain kehidupan (<em>intra-self</em>, <em>family</em>, <em>organization</em>, <em>work / academic team</em>, <em>community</em>) yang membedakan <em>person</em>, <em>personality</em>, dan <em>character</em>.</li>
+<li>Analisis satu episode konkret dengan <em>fact</em> vs <em>story</em>, <em>objective</em> &amp; pengukuran <em>state</em> (<em>self-report</em>), <em>repertoire</em> &amp; <em>language</em> adaptif, serta <em>agreement</em> atau tindak lanjut.</li>
+<li>Deklarasi penggunaan AI, refleksi, <em>next practice</em>, dan <em>self-assessment</em>.</li>
+</ul>
+</section>
+<section id="konteks-performance" class="level2">
+<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
+<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
+<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
+<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+</section>
+<section id="evidence" class="level2">
+<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
+<div class="evidence-block">
+<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+</div>
+</section>
+<section id="analisis-komunikasi" class="level2">
+<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Elemen</th>
+<th>Evidence dan analisis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Person &amp; character</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+<tr class="even">
+<td>Objective &amp; state</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+<tr class="odd">
+<td>Repertoire &amp; language</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+<tr class="even">
+<td>Response &amp; adaptation</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+<tr class="odd">
+<td>Agreement/action</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+<tr class="even">
+<td>Relationship outcome</td>
+<td>Ganti dengan analisis Anda.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="penggunaan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
+<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<ul>
+<li>alat dan peran AI;</li>
+<li>prompt atau instruksi penting;</li>
+<li>bagian output yang digunakan, diubah, atau ditolak;</li>
+<li>pemeriksaan accuracy, privacy, dan authority;</li>
+<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+</ul>
+</section>
+<section id="feedback-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
+<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
+<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
+<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+</section>
+<section id="self-assessment" class="level2">
+<h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Dimensi</th>
+<th style="text-align: right;">Skor 1–4</th>
+<th>Evidence singkat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Person &amp; Character</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Objective &amp; State</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Repertoire, Language &amp; AI</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Response &amp; Adaptation</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Agreement, Action &amp; Relationship</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Total:</strong> — / 20</p>
+<section id="assessment-dosen" class="level3 assessor-only">
+<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
+<p><strong>Skor:</strong> — / 20<br>
+<strong>Evidence yang mendukung:</strong> —<br>
+<strong>Prioritas perbaikan:</strong> —<br>
+<strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
+</section>
+</section>
+<section id="evidence-ai-dan-feedback" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-ai-dan-feedback">Evidence, AI, dan feedback</h2>
+<ul>
+<li><strong>AI:</strong> Digunakan murni sebagai <em>sparring partner</em> setelah kejadian untuk mengaudit apakah gaya komunikasiku saat terdesak sudah mencerminkan <em>character</em> yang sesuai atau masih terbawa kebiasaan reaktif/menyenangkan semua pihak. Saran yang terlalu normatif atau tidak sesuai dengan relasi setara lawan bicara disesuaikan dengan konteks nyata percakapan.</li>
+<li><strong>Refleksi:</strong> Aku sering mencampuradukkan kebiasaan menjaga suasana agar tetap akur dengan tuntutan <em>character</em> yang membutuhkan batas dan kejelasan alur kerja sejak awal, sehingga ketegangan baru muncul setelah menumpuk.</li>
+<li><strong>Next practice:</strong> Memisahkan catatan kerja menjadi “Draf Kebutuhan &amp; Batas” dan “Eksekusi / Koordinasi” agar penyampaian peran maupun batas tidak tertunda sampai kondisi terasa penuh.</li>
+</ul>
+</section>
 <section id="lima-character" class="level2">
 <h2 class="anchored" data-anchor-id="lima-character">Lima character</h2>
 <table class="caption-top table">
@@ -342,77 +510,58 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Intra-Self — reflective learner</td>
-<td>Diri sendiri ketika menerima hasil atau feedback yang kurang sesuai harapan</td>
-<td>Memahami kesalahan secara objektif dan menentukan hal yang perlu diperbaiki</td>
-<td>Refleksi, mencatat feedback, membedakan fakta dan asumsi; “Bagian mana yang sebenarnya perlu saya perbaiki?”</td>
-<td>Overthinking dan terlalu fokus pada kesalahan; tulis fakta terlebih dahulu sebelum membuat kesimpulan</td>
+<td><strong>Intra-Self</strong> — <em>Reflective Learner</em></td>
+<td>Diri sendiri di luar jam kelas/tugas</td>
+<td>Menjaga ritme belajar dan kejernihan berpikir di tengah jadwal kuliah serta penyusunan portofolio</td>
+<td>Dialog batin yang tenang, memisahkan <em>fact</em> dari asumsi, memberi jeda sebelum merespons</td>
+<td>Menumpuk ekspektasi sendiri sampai merasa tertekan; latih memberi jeda singkat dan menata prioritas harian</td>
 </tr>
 <tr class="even">
-<td>Family — anak</td>
-<td>Orang tua ketika membicarakan kegiatan kuliah dan tanggung jawab di rumah</td>
-<td>Menjelaskan kebutuhan pribadi sekaligus tetap menjalankan tanggung jawab sebagai anggota keluarga</td>
-<td>Mendengarkan, menjelaskan kondisi, negosiasi; “Aku ada tugas yang harus selesai malam ini, setelah itu aku bantu.”</td>
-<td>Terdengar defensif ketika berbeda pendapat; dengarkan sampai selesai sebelum menjelaskan posisi</td>
+<td><strong>Family</strong> — <em>Supportive Family Member</em></td>
+<td>Anggota keluarga di rumah</td>
+<td>Menjaga kehangatan komunikasi dan saling pengertian dalam urusan sehari-hari</td>
+<td>Hangat, langsung ke inti, tidak kaku, menyesuaikan situasi rumah</td>
+<td>Terbawa kelelahan kuliah/tugas saat mengobrol; latih memulai percakapan dengan perhatian yang hadir penuh</td>
 </tr>
 <tr class="odd">
-<td>Friends — sahabat</td>
-<td>Teman dekat yang sedang bercerita tentang masalahnya</td>
-<td>Memberikan dukungan sesuai kebutuhan teman tanpa langsung mengambil alih masalah</td>
-<td>Active listening, pertanyaan terbuka, paraphrase; “Kamu mau aku dengerin dulu atau mau cari solusi bareng?”</td>
-<td>Terlalu cepat memberi saran; beri ruang sebelum menawarkan solusi</td>
+<td><strong>Organization</strong> — <em>Collaborative Member</em></td>
+<td>Rekan satu tim / kepanitiaan</td>
+<td>Menjaga kejelasan pembagian peran, ketepatan informasi, dan kelancaran koordinasi bersama</td>
+<td>Terstruktur, jelas, lugas, menghindari asumsi sepihak atas tenggat atau tugas</td>
+<td>Mengiyakan semua permintaan di awal lalu merasa terbebani; latih menyatakan kapasitas dan batas secara jelas</td>
 </tr>
 <tr class="even">
-<td>Academic — anggota kelompok</td>
-<td>Teman satu kelompok dalam tugas kuliah</td>
-<td>Menyelesaikan bagian tugas sendiri dan memastikan hasil kelompok dapat dikumpulkan tepat waktu</td>
-<td>Diskusi, pembagian tugas, reminder, written confirmation; “Biar jelas, berarti bagian ini kamu kerjakan dan malam ini kita gabungkan, ya?”</td>
-<td>Pembagian kerja tidak seimbang atau terjadi miskomunikasi; konfirmasi pembagian tugas dan deadline secara tertulis</td>
+<td><strong>Work / Academic Team</strong> — <em>Structured Contributor</em></td>
+<td>Rekan sekelompok mata kuliah / proyek</td>
+<td>Menyelesaikan bagian tanggung jawab tepat waktu dan menjaga alur kerja kelompok tetap dapat dipantau</td>
+<td>Analitis, ringkas, berorientasi pada langkah konkret dan kejelasan PIC</td>
+<td>Menunggu sampai mepet sebelum mengklarifikasi bagian yang membingungkan; latih bertanya spesifik lebih awal</td>
 </tr>
 <tr class="odd">
-<td>Organization — anggota panitia</td>
-<td>Koordinator dan anggota lain dalam kepanitiaan</td>
-<td>Menjalankan jobdesk dan membantu kegiatan berjalan sesuai rencana</td>
-<td>Check-in, update progress, bertanya, koordinasi; “Bagian ini sudah selesai, ada hal lain yang perlu aku bantu?”</td>
-<td>Pasif ketika pembagian tugas kurang jelas; bertanya dan mengonfirmasi tanggung jawab sejak awal</td>
+<td><strong>Community</strong> — <em>Respectful Participant</em></td>
+<td>Rekan komunitas / lingkungan sekitar</td>
+<td>Berpartisipasi secara setara, sopan, dan menghargai batasan waktu serta peran masing-masing</td>
+<td>Sopan, empatik, tidak menggurui, menyesuaikan konteks kelompok</td>
+<td>Terlalu sungkan menyampaikan keberatan kecil; latih menyampaikan kebutuhan secara wajar dan terbuka</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="episode-yang-dianalisis" class="level2">
 <h2 class="anchored" data-anchor-id="episode-yang-dianalisis">Episode yang dianalisis</h2>
-<p><strong>Konteks:</strong> Dalam sebuah tugas kelompok, salah satu anggota belum mengirimkan bagiannya mendekati waktu yang sebelumnya telah disepakati. Awalnya saya berpikir bahwa ia kurang bertanggung jawab. Namun, “kurang bertanggung jawab” merupakan <strong>story</strong>, bukan fakta. Fakta yang saya miliki adalah bagian tugas tersebut belum dikirim sampai waktu yang telah disepakati.</p>
-<p><strong>Objective:</strong> Mengetahui hambatan yang terjadi, mendapatkan kepastian mengenai penyelesaian tugas, dan memastikan pekerjaan kelompok dapat selesai tanpa memperburuk hubungan dengan anggota tersebut.</p>
+<p><strong>Konteks:</strong> Dalam koordinasi kerja kelompok yang berjalan mendekati tenggat, muncul permintaan bantuan pengerjaan bagian tugas saat aku juga memiliki tanggungan pekerjaan sendiri. Sebelumnya, aku cenderung menjawab <em>“iya”</em> agar suasana tetap lancar, padahal setelahnya muncul rasa terbebani dan balasan pesan menjadi lebih singkat. Muncul <em>story</em> di kepalaku: <em>“Kalau aku menolak atau membatasi sekarang, dia bakal menganggap aku tidak membantu atau merusak kerja sama.”</em> Padahal <strong>fakta</strong> objektifnya: aku memang sedang memiliki beban tugas sendiri dan tidak bisa mengambil alih pengerjaan bagian orang lain, sementara bagian yang membingungkan dapat dibantu lewat diskusi terarah.</p>
+<p><strong>Objective &amp; Pengukuran State (Self-Report):</strong> - <strong>State Awal:</strong> Tingkat ketegangan/beban tersembunyi <strong>6/10</strong>; tingkat kejelasan batas peran <strong>3/10</strong>. - <strong>Objective:</strong> Mengubah pola dari mengiyakan sambil memendam ketegangan menjadi penyampaian batas yang jelas, mendengarkan akar kesulitan lawan bicara, dan menawarkan bentuk bantuan yang realistis tanpa mengambil alih tugas. - <strong>State Akhir:</strong> Tingkat ketegangan turun menjadi <strong>2/10</strong> setelah batas dan bentuk bantuan diskusi dikomunikasikan secara langsung; tingkat kejelasan pembagian peran naik menjadi <strong>8/10</strong>.</p>
+<p><strong>Transkrip Adaptasi:</strong> Pada awal percakapan, aku menyampaikan kondisi beban kerjaku secara langsung alih-alih sekadar mengiyakan lalu kesal di belakang. Respons lawan bicara kemudian memunculkan <strong>informasi baru</strong>: permintaan bantuan sering muncul karena bingung memulai bagian tertentu saat tenggat mendekat, bukan semata karena enggan mengerjakan. Informasi baru inilah yang membuatku beradaptasi: tetap menolak mengambil alih pengerjaan saat tenggat dekat, tetapi membuka ruang diskusi atau penjelasan pada bagian spesifik yang membingungkan.</p>
 <blockquote class="blockquote">
-<p><strong>Saya:</strong> “Bagian kamu belum masuk, ada kendala waktu ngerjainnya?”<br>
-<strong>Teman:</strong> “Iya, tadi ada urusan lain dan ternyata belum selesai. Aku masih butuh waktu.”<br>
-<strong>Saya:</strong> “Kira-kira malam ini masih memungkinkan selesai atau perlu dibagi sebagian?”<br>
-<strong>Teman:</strong> “Kalau semuanya mungkin agak lama. Bagian terakhir bisa dibantu nggak?”<br>
-<strong>Saya:</strong> “Bisa. Kamu selesaikan bagian awalnya, nanti bagian terakhir aku bantu. Kalau sudah selesai langsung kirim supaya bisa kita gabungkan.”</p>
+<p><strong>Aku:</strong> “Aku mau ngomong soal tugas kita. Beberapa kali pas deadline udah dekat kamu minta aku bantu ngerjain bagian kamu. Selama ini aku bantu, tapi akhir-akhir ini aku juga lagi banyak tugas dan jadi agak kewalahan.” <strong>Rekan:</strong> “Maaf, aku kira kamu nggak masalah karena selama ini kamu selalu bilang bisa.” <strong>Aku:</strong> “Berarti selama ini kamu mengira aku memang nggak keberatan karena aku nggak pernah bilang kalau sebenarnya lagi banyak kerjaan juga?” <strong>Rekan:</strong> “Iya. Kalau kamu keberatan sebenarnya bilang aja. Aku juga kadang minta bantuan karena bingung mulai dari mana.” <strong>Aku (Adaptasi):</strong> “Aku tetap bisa bantu kalau kamu mau diskusi atau bingung di bagian tertentu. Tapi aku nggak bisa ikut mengerjakan bagian kamu kalau deadline sudah dekat dan aku juga punya tugas. Kalau bingung, kabarin lebih awal supaya kita bisa bahas.”</p>
 </blockquote>
-<p>Response teman memberikan informasi baru bahwa keterlambatan bukan berarti ia tidak mau mengerjakan tugas, tetapi terdapat hambatan waktu. Karena itu, repertoire saya berubah dari yang awalnya ingin <strong>mengingatkan atau menuntut penyelesaian</strong> menjadi <strong>bertanya, mendengarkan, dan melakukan problem-solving bersama</strong>.</p>
-<p>Agreement akhirnya adalah teman tersebut tetap menyelesaikan bagian awal yang menjadi tanggung jawabnya, sedangkan bagian terakhir dibantu oleh saya agar pekerjaan kelompok dapat selesai sesuai kebutuhan.</p>
 </section>
 <section id="perubahan-language" class="level2">
 <h2 class="anchored" data-anchor-id="perubahan-language">Perubahan language</h2>
-<p>Sebagai <strong>sahabat</strong>, ketika teman sedang mengalami masalah saya dapat mengatakan:</p>
-<p>“Kamu mau cerita dulu atau mau kita cari solusinya bareng?”</p>
-<p>Sebagai <strong>anggota kelompok</strong>, ketika orang yang sama mengalami kendala dalam tugas saya dapat mengatakan:</p>
-<p>“Bagian mana yang masih belum selesai? Kalau waktunya nggak cukup, kita bagi ulang supaya tugasnya tetap selesai.”</p>
-<p>Language berubah karena <strong>objective dan responsibility</strong> saya berubah. Sebagai sahabat, objective saya adalah memberikan dukungan sehingga saya memberikan ruang lebih besar untuk mendengarkan. Sebagai anggota kelompok, saya tetap memperhatikan kondisi teman, tetapi juga memiliki responsibility terhadap penyelesaian tugas bersama sehingga pembicaraan perlu menghasilkan action yang lebih konkret.</p>
+<p>Jika aku berbicara memakai <em>character</em> <strong>teman yang sekadar ingin menjaga kesungkanan</strong>, aku akan membalas: <em>“Santai aja, sini aku bantuin”</em> sambil menahan rasa kesal setelahnya. Namun, karena aku memegang <em>character</em> <strong>rekan kerja yang menjaga batas dan kejelasan peran</strong>, bahasaku bergeser menjadi <strong>komunikasi batas yang lugas dan suportif</strong>: menyatakan keterbatasan waktu secara jujur, mengklarifikasi asumsi yang terbentuk sebelumnya, dan mengarahkan bantuan ke sesi diskusi/penjelasan bagian tertentu.</p>
 </section>
-<section id="evidence-ai-dan-feedback" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-ai-dan-feedback">Evidence, AI, dan feedback</h2>
-<ul>
-<li>Evidence: percakapan kelompok, riwayat pengerjaan atau revisi tugas, serta pembagian tugas yang telah disepakati.</li>
-<li>AI digunakan setelah kejadian untuk membantu menyusun dan membedakan antara <strong>fact</strong> dan <strong>story</strong> dalam episode.</li>
-<li>Saya tidak menggunakan asumsi AI mengenai sifat atau personality seseorang sebagai fakta karena hal tersebut tidak dapat dibuktikan hanya dari satu kejadian.</li>
-<li>Feedback yang dapat diperoleh dari anggota kelompok adalah bahwa saya sudah berusaha mencari solusi, tetapi perlu memastikan pertanyaan diberikan sebelum membuat asumsi mengenai penyebab keterlambatan.</li>
-<li><strong>Next practice:</strong> ketika terjadi masalah dalam kerja kelompok, saya akan mencari fakta dan menanyakan hambatan terlebih dahulu sebelum membuat kesimpulan mengenai seseorang.</li>
-</ul>
-</section>
-<section id="self-assessment" class="level2">
-<h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
+<section id="self-assessment-1" class="level2">
+<h2 class="anchored" data-anchor-id="self-assessment-1">Self-assessment</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 30%">
@@ -429,35 +578,47 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">3</td>
-<td>Person, relationship, context, dan lima character dari beberapa domain telah dibedakan</td>
+<td style="text-align: right;">4</td>
+<td>Lima domain karakter dipetakan spesifik beserta <em>repertoire</em>, risiko, dan latihan, serta pergeseran peran dan asumsi yang terbentuk dari diam dianalisis pada episode.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
 <td style="text-align: right;">3</td>
-<td>Kondisi awal dan kondisi yang ingin dicapai dalam episode sudah dijelaskan</td>
+<td><em>State</em> awal dan akhir diukur (<em>self-report</em> ketegangan 6/10 <span class="math inline">\(\rightarrow\)</span> 2/10 dan kejelasan peran 3/10 <span class="math inline">\(\rightarrow\)</span> 8/10), meskipun belum disertai pengukuran pihak kedua.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">3</td>
-<td>Repertoire dan language berubah berdasarkan character serta penggunaan AI dibatasi pada analisis</td>
+<td style="text-align: right;">4</td>
+<td>Pergeseran bahasa dari sekadar mengiyakan menjadi penyampaian batas + tawaran diskusi bagian spesifik, pemisahan <em>fact</em> vs <em>story</em>, serta deklarasi AI dinyatakan jelas.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">3</td>
-<td>Response dari anggota kelompok menghasilkan perubahan tindakan dan pembagian kerja</td>
+<td style="text-align: right;">4</td>
+<td>Informasi baru mengenai kebingungan memulai saat tenggat dekat mengubah respons dari membatasi secara umum menjadi menawarkan diskusi pada bagian spesifik.</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
 <td style="text-align: right;">3</td>
-<td>Agreement menghasilkan tanggung jawab dan action yang jelas sekaligus tetap mempertimbangkan relationship</td>
+<td>Batas peran dan bentuk bantuan disepakati dalam percakapan dan mulai diterapkan, namun belum dilengkapi <em>review</em> lanjutan atau catatan bukti eksternal terpisah.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total: 15/20 — Kompeten.</strong></p>
-<p>Saya menilai evidence ini berada pada level kompeten karena sudah menunjukkan hubungan antara <strong>person, character, objective, repertoire, language, response, action, dan relationship</strong>. Namun, analisis belum mencapai level tertinggi karena perubahan power dalam relationship dan kemungkinan adanya objective yang saling bersaing belum dianalisis secara mendalam.</p>
+<p><strong>Total: 18/20 — Lanjut.</strong></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Catatan</span>Penilaian Asesor
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Skor:</strong> - / 20 <strong>Evidence yang mendukung:</strong> - <strong>Prioritas perbaikan:</strong> - <strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai :::v</p>
 
 
+</div>
+</div>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
