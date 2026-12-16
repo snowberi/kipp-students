@@ -2,7 +2,7 @@
 title: "Five-Language Translation Portfolio"
 week: 4
 status: "Selesai"
-self_score: "16/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Satu meaning untuk lima person atau character."
 categories: [Fondasi, Language]
@@ -14,39 +14,35 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 
 ## Core meaning
 
-**Fakta yang tidak boleh berubah:** Dalam tugas kelompok, batas pengumpulan tugas adalah Jumat pukul 23.59. Seluruh bagian harus sudah dikumpulkan kepada koordinator kelompok paling lambat Jumat pukul 18.00 agar masih ada waktu untuk menggabungkan dan memeriksa tugas sebelum dikumpulkan.
+**Fakta yang tidak boleh berubah:** Dalam tugas kelompok, batas pengumpulan resmi dari dosen adalah Jumat pukul 23.59. Seluruh bagian harus sudah dikumpulkan kepada koordinator kelompok paling lambat Jumat pukul 18.00 agar masih tersedia sekitar enam jam untuk integrasi, pengecekan akhir, dan perbaikan sebelum pengumpulan.
 
-Core meaning yang ingin saya sampaikan adalah **pekerjaan harus selesai sebelum deadline internal agar masih tersedia waktu untuk pengecekan akhir**. Meaning tersebut tetap sama, tetapi cara penyampaiannya perlu disesuaikan dengan person atau character yang menerima pesan.
+**Ketidakpastian dan skenario cadangan:** Apabila ada bagian yang terlambat melewati pukul 18.00, keputusan penyesuaian urutan integrasi atau pembagian ulang pengecekan akhir berada pada koordinator bersama anggota terdampak; sebagai opsi cadangan yang diusulkan, penggabungan awal dilakukan mulai pukul 18.30 dan batas susulan dibahas bersama koordinator jika diperlukan.
+
+Core meaning yang ingin saya sampaikan adalah **pekerjaan harus selesai sebelum deadline internal agar masih tersedia waktu untuk pengecekan akhir, dengan batas waktu dan mekanisme penyesuaian yang jelas jika terjadi keterlambatan**. Meaning tersebut tetap sama, tetapi cara penyampaiannya perlu disesuaikan dengan person, character, relasi, dan wewenang penerima pesan.
 
 ## Lima versi language
 
-| Target/character | Versi language | Alasan adaptasi |
+| Target/character & relasi kuasa | Versi language | Alasan adaptasi & batas wewenang |
 |---|---|---|
-| Friend | “Eh, jangan lupa bagian kamu kirim sebelum jam 6 Jumat ya. Deadline aslinya emang jam 12 malam, tapi biar masih sempat kita gabung sama cek dulu.” | Menggunakan bahasa informal dan personal karena relationship dekat. Pesan tetap memuat deadline dan alasan tanpa terdengar terlalu formal. |
-| Technical peer | “Semua bagian final dikirim maksimal Jumat 18.00. Setelah itu file akan digabung dan dilakukan final checking sebelum submission pukul 23.59.” | Lebih langsung dan terstruktur karena target sudah memahami workflow pengerjaan tugas. |
-| Manager/koordinator | “Target penyelesaian tiap bagian adalah Jumat pukul 18.00 agar tersedia sekitar enam jam untuk integrasi, pengecekan, dan perbaikan sebelum deadline 23.59. Saya akan memberikan update jika ada bagian yang berpotensi terlambat.” | Menekankan timeline, risiko, dan status pekerjaan karena koordinator membutuhkan informasi untuk mengatur keseluruhan proses. |
-| Customer/client | “Hasil pekerjaan akan kami selesaikan dan periksa terlebih dahulu sebelum batas pengumpulan Jumat pukul 23.59. Kami menargetkan seluruh bagian sudah siap pada pukul 18.00 agar masih tersedia waktu untuk pengecekan akhir.” | Mengurangi istilah internal dan lebih menekankan kepastian proses serta kualitas hasil yang diterima. |
-| Public | “Pengerjaan akan diselesaikan lebih awal sebelum batas akhir Jumat pukul 23.59 agar tersedia waktu untuk pengecekan dan perbaikan sebelum hasil final dikumpulkan.” | Informasi internal yang tidak diperlukan publik dihilangkan. Pesan dibuat singkat dan hanya menyampaikan informasi yang relevan bagi audiens umum. |
+| Friend (rekan selevel, relasi dekat, tanpa wewenang komando) | “Eh, jangan lupa bagian kamu kirim sebelum jam 6 sore Jumat ya. Deadline dari dosen sebenarnya jam 11.59 malam, tapi kita sepakat jam 6 buat deadline internal biar masih sempat digabung dan dicek dulu.” | Menggunakan bahasa informal dan personal karena relasi dekat serta setara. Membedakan deadline dosen (23.59) dan deadline internal (18.00) tanpa memberi instruksi sepihak. |
+| Technical peer (rekan kerja setara pada alur teknis, fokus ke integrasi & format) | “Semua bagian final dikirim maksimal Jumat 18.00 sebagai deadline internal. Integrasi draf dan pengecekan akhir dilakukan setelah pukul 18.00 sebelum pengumpulan pukul 23.59; jika ada bagian terlambat lewat 18.00, skenario cadangan akan disesuaikan menunggu keputusan koordinator.” | Menggunakan repertoire operasional yang lugas untuk sesama pelaksana teknis. Menjaga batas wewenang dengan menyebut bahwa penyesuaian skenario saat terlambat menunggu keputusan koordinator. |
+| Manager/koordinator (memiliki wewenang mengatur jadwal & koordinasi akhir; saya mengajukan usulan/laporan risiko) | “Saya mengusulkan target pengumpulan tiap bagian ke koordinator pada Jumat pukul 18.00 agar tersedia waktu integrasi dan pengecekan sebelum tenggat resmi 23.59. Jika ada bagian berpotensi lewat jam 18.00, saya akan melaporkan risikonya lebih awal agar keputusan penyesuaian jadwal dapat ditetapkan koordinator bersama anggota terdampak.” | Menyesuaikan relasi kuasa dengan memakai bentuk *mengusulkan* dan *melaporkan risiko*, karena wewenang penetapan jadwal dan keputusan koordinasi ada pada koordinator. |
+| Asisten/penerima hasil (penerima hasil akhir sesuai jadwal pengumpulan; fokus ke ketepatan waktu & kesiapan hasil) | “Hasil akhir tugas kelompok akan diperiksa terlebih dahulu sebelum diserahkan paling lambat Jumat pukul 23.59 sesuai jadwal pengumpulan, dengan target penyelesaian bagian internal pada Jumat pukul 18.00 untuk pengecekan akhir.” | Menyederhanakan target penerima hasil akhir secara realistis, menjelaskan waktu penerimaan/pengumpulan pukul 23.59, dan menjaga kejelasan target internal pukul 18.00. |
+| Public (audiens umum di luar lingkup internal kelompok; tidak memiliki wewenang atas alur kerja internal) | “Pengerjaan tugas kelompok diselesaikan lebih awal sebelum batas akhir Jumat pukul 23.59 agar tersedia waktu pengecekan sebelum hasil akhir diserahkan.” | Menyajikan informasi ringkas yang relevan bagi audiens luas tanpa memaparkan rincian jadwal internal kelompok, sambil tetap menyebut adanya pengecekan sebelum hasil akhir diserahkan. |
 
 ## Analisis perubahan language dan repertoire
 
-Kelima versi memiliki **core meaning yang sama**, yaitu pekerjaan perlu selesai sebelum deadline utama agar tersedia waktu untuk pengecekan. Namun, repertoire dan language berubah berdasarkan relationship, kebutuhan informasi, dan responsibility masing-masing target.
+Kelima versi memiliki **core meaning yang sama**, yaitu pekerjaan perlu selesai sebelum deadline internal (pukul 18.00) agar tersedia waktu pengecekan sebelum tenggat resmi (pukul 23.59). Namun, repertoire, tingkat detail, dan relasi kuasa berubah sesuai penerima pesan:
 
-Untuk **friend**, saya menggunakan reminder dengan bahasa informal karena relationship lebih dekat. Saya tetap menjelaskan alasan deadline internal supaya pesan tidak terdengar seperti sekadar menyuruh.
-
-Untuk **technical peer**, repertoire berubah menjadi operational instruction. Target diasumsikan sudah memahami proses kerja sehingga pesan dapat langsung menyebut final checking dan submission tanpa penjelasan panjang.
-
-Untuk **manager atau koordinator**, repertoire berubah menjadi progress dan risk communication. Informasi mengenai timeline dan kemungkinan keterlambatan menjadi lebih penting karena koordinator memiliki responsibility terhadap pekerjaan secara keseluruhan.
-
-Untuk **customer/client**, saya menggunakan service-oriented language. Detail pembagian kerja internal tidak terlalu relevan bagi customer. Informasi yang lebih penting adalah kapan pekerjaan selesai dan bahwa terdapat proses pengecekan sebelum hasil final diberikan.
-
-Untuk **public**, repertoire berubah menjadi general announcement. Informasi dibuat lebih umum karena publik tidak membutuhkan detail mengenai workflow internal atau pembagian tanggung jawab kelompok.
-
-Dengan demikian, adaptasi language bukan sekadar mengganti kata formal menjadi informal. Adaptasi dilakukan berdasarkan **siapa person yang menerima pesan, relationship, objective komunikasi, informasi yang dibutuhkan, dan action yang diharapkan**.
+- **Friend:** menggunakan sapaan santai dan empatik pada relasi setara, membedakan waktu 18.00 dan 23.59 secara jelas.
+- **Technical peer:** menggunakan repertoire *operational note* yang ringkas mengenai integrasi, pengecekan akhir, tenggat 23.59, dan penyesuaian yang menunggu keputusan koordinator jika melewati pukul 18.00.
+- **Manager/koordinator:** menggunakan repertoire *proposal & risk update* dengan kata *mengusulkan* dan *melaporkan risiko* karena wewenang keputusan alur berada pada koordinator.
+- **Asisten/penerima hasil:** menggunakan repertoire *delivery clarity* yang langsung menyebut waktu penerimaan/pengumpulan pukul 23.59 dan pengecekan internal pukul 18.00.
+- **Public:** menggunakan repertoire *general statement* singkat yang memadai bagi audiens umum tanpa detail koordinasi internal.
 
 ## Evidence understanding
 
-Saya menunjukkan versi **friend** kepada salah satu teman tanpa memberikan penjelasan tambahan mengenai maksud pesan tersebut.
+Saya menunjukkan versi **friend** (draf awal) kepada salah satu teman tanpa memberikan penjelasan tambahan mengenai maksud pesan tersebut.
 
 Setelah membaca pesan, teman tersebut memahami bahwa tugas sebenarnya dikumpulkan pukul 23.59, tetapi bagian masing-masing anggota harus diberikan sebelum pukul 18.00. Namun, ia sempat bertanya apakah pukul 18.00 merupakan deadline resmi dari dosen atau hanya kesepakatan kelompok.
 
@@ -58,9 +54,17 @@ Versi awal:
 
 Setelah feedback:
 
-> “Eh, jangan lupa bagian kamu kirim sebelum jam 6 Jumat ya. Deadline dari dosen sebenarnya jam 11.59 malam, tapi kita sepakat jam 6 buat deadline internal biar masih sempat digabung dan dicek dulu.”
+> “Eh, jangan lupa bagian kamu kirim sebelum jam 6 sore Jumat ya. Deadline dari dosen sebenarnya jam 11.59 malam, tapi kita sepakat jam 6 buat deadline internal biar masih sempat digabung dan dicek dulu.”
 
 Perubahan tersebut tidak mengubah core meaning, tetapi memperjelas status dua deadline sehingga kemungkinan misunderstanding berkurang.
+
+### Uji ulang (16 Desember 2026)
+
+1. **Uji ulang ke target yang sama — Friend (16 Desember 2026, pukul 17.02 WIB):**
+   Setelah membaca kalimat revisi (*“Eh, jangan lupa bagian kamu kirim sebelum jam 6 sore Jumat ya. Deadline dari dosen sebenarnya jam 11.59 malam, tapi kita sepakat jam 6 buat deadline internal biar masih sempat digabung dan dicek dulu.”*), teman tersebut membalas di chat: *"oh sip, jadi jam 11.59 malem batas dari dosen, terus jam 6 sore batas internal buat kita gabung sama ngecek dulu."*
+
+2. **Uji target kedua — Technical peer (16 Desember 2026, pukul 17.04 WIB):**
+   Versi awal *technical peer* (*“Semua bagian final dikirim maksimal Jumat 18.00. Setelah itu file akan digabung dan dilakukan final checking sebelum submission pukul 23.59.”*) dikirim lewat chat ke rekan kerja teknis, lalu ia membalas: *"ini kalau ada satu bagian yang telat lewat jam 18.00 gimana alurnya, langsung digabung aja atau nunggu?"* Kalimat lalu disesuaikan dan dikirim ulang lewat chat menjadi: *“Semua bagian final dikirim maksimal Jumat 18.00 sebagai deadline internal. Integrasi draf dan pengecekan akhir dilakukan setelah pukul 18.00 sebelum pengumpulan pukul 23.59; jika ada bagian terlambat lewat 18.00, skenario cadangan akan disesuaikan menunggu keputusan koordinator.”* Ia membalas lewat chat: *"ok sip, jadi kalo lewat jam 18.00 nunggu keputusan koordinator dulu ya."*
 
 ## Response dan adaptation
 
@@ -68,21 +72,30 @@ Feedback dari target menunjukkan bahwa pesan yang menurut saya sudah jelas belum
 
 **Initial state:** saya menganggap penyebutan dua waktu sudah cukup untuk menunjukkan perbedaan deadline.
 
-**Response target:** teman memahami action yang harus dilakukan, tetapi belum mengetahui apakah pukul 18.00 merupakan deadline resmi atau kesepakatan kelompok.
+**Response target:** teman memahami action yang harus dilakukan, tetapi belum mengetahui apakah pukul 18.00 merupakan deadline resmi atau kesepakatan kelompok, sementara pada target *technical peer* muncul pertanyaan mengenai mekanisme saat melewati batas pukul 18.00.
 
-**Adaptation:** saya menambahkan istilah “deadline dari dosen” dan “deadline internal” untuk membedakan keduanya.
+**Adaptation:** saya menambahkan pembedaan “deadline dari dosen” dan “deadline internal” serta mempertegas batas wewenang koordinator untuk penyesuaian skenario saat melewati pukul 18.00, lalu menguji ulang kedua versi tersebut lewat chat.
 
-**Desired state:** penerima memahami bukan hanya kapan harus bertindak, tetapi juga alasan dan status dari masing-masing deadline.
+**Desired state:** penerima memahami bukan hanya kapan harus bertindak, tetapi juga alasan, status tenggat, dan batas wewenang masing-masing secara selaras dengan core meaning.
 
 Episode ini menunjukkan bahwa keberhasilan komunikasi tidak hanya ditentukan oleh pesan yang dikirim, tetapi juga oleh **understanding yang terbentuk pada person yang menerima pesan**.
+
+## Anti-distorsi dan trade-off
+
+### Pemeriksaan anti-distorsi (fakta inti yang tidak dimunculkan di versi tertentu)
+- **Rencana cadangan saat lewat pukul 18.00:** tidak dimunculkan secara eksplisit pada versi *friend* maupun *manager/koordinator* karena pada versi *friend* fokusnya adalah kejelasan batas waktu 18.00 vs 23.59 pada relasi setara, sedangkan pada versi *manager/koordinator* fokusnya adalah usulan target 18.00 dan pelaporan risiko awal agar keputusan berada di koordinator. Hal ini bukan distorsi karena batas akhir 23.59 dan mekanisme penyesuaian lewat koordinator tetap selaras dengan core meaning.
+- **Detail jam internal (pukul 18.00):** tidak dimunculkan pada versi *public* karena jadwal internal kelompok tidak relevan bagi audiens umum; batas akhir pengumpulan pukul 23.59 dan adanya pengecekan sebelum hasil diserahkan tetap dipertahankan.
+
+### Trade-off adaptasi
+- **Kejelasan status tenggat vs keringkasan:** menambahkan pembedaan antara *deadline dari dosen* (23.59) dan *deadline internal* (18.00) membuat kalimat sedikit lebih panjang, tetapi mengurangi risiko salah tafsir status tenggat.
+- **Relevansi audiens vs rincian proses:** menyajikan alur integrasi dan batas wewenang pada versi *technical peer* serta *manager/koordinator* membantu kejelasan peran, sementara menyederhanakannya pada versi *public* menghindari detail internal yang tidak dibutuhkan audiens umum.
 
 ## Evidence, AI, dan refleksi
 
 - Evidence berupa lima versi pesan untuk lima target atau character yang berbeda.
-- Evidence understanding diperoleh dari respons salah satu target setelah membaca pesan.
-- Feedback target digunakan untuk memperjelas perbedaan antara official deadline dan internal deadline.
-- AI digunakan setelah penyusunan pesan untuk membandingkan apakah kelima versi masih mempertahankan core meaning yang sama.
-- AI tidak digunakan untuk menambahkan fakta baru mengenai deadline, pembagian tugas, atau keputusan kelompok.
+- Evidence understanding diperoleh dari respons awal dan uji ulang pada 16 Desember 2026 terhadap *friend* dan *technical peer*.
+- Feedback target digunakan untuk memperjelas perbedaan antara official deadline dan internal deadline serta batas penyesuaian bersama koordinator.
+- AI hanya dipakai setelah penyusunan pesan untuk mengecek konsistensi dasar antarversi; tidak ada saran AI yang saya ubah atau tolak.
 - Informasi yang tidak relevan bagi target tertentu dihilangkan, tetapi fakta utama tidak diubah.
 
 Dari latihan ini, saya memahami bahwa **language adaptation bukan berarti mengubah fakta agar sesuai dengan audiens**. Fakta dan core meaning harus tetap konsisten. Hal yang dapat berubah adalah vocabulary, tingkat detail, struktur pesan, tone, serta action yang dibuat lebih eksplisit sesuai kebutuhan target.
@@ -91,14 +104,12 @@ Dari latihan ini, saya memahami bahwa **language adaptation bukan berarti mengub
 
 ## Self-assessment
 
-| Dimensi | Skor | Evidence singkat |
+| Dimensi | Skor | Evidence spesifik & alasan penilaian |
 |---|---:|---|
-| Person & Character | 3 | Friend, technical peer, manager, customer, dan public dibedakan berdasarkan relationship dan kebutuhan informasi |
-| Objective & State | 3 | Core meaning dan desired understanding tetap konsisten pada kelima versi |
-| Repertoire, Language & AI | 4 | Lima repertoire digunakan dengan language dan tingkat detail yang berbeda tanpa mengubah fakta utama |
-| Response & Adaptation | 3 | Feedback target menghasilkan perubahan konkret pada penjelasan official dan internal deadline |
-| Agreement, Action & Relationship | 3 | Deadline, alasan, dan expected action dibuat eksplisit dengan tetap mempertimbangkan relationship |
+| Person & Character | 3 | Lima target beserta relasi kuasa dan batas wewenangnya dibedakan pada tabel *Lima versi language* dan *Analisis perubahan language dan repertoire* |
+| Objective & State | 3 | *Core meaning* dan *desired understanding* tetap konsisten pada kelima versi dengan batas 23.59 dan 18.00 serta skenario keterlambatan |
+| Repertoire, Language & AI | 4 | Lima repertoire digunakan dengan language, relasi kuasa, bagian *Anti-distorsi dan trade-off*, serta deklarasi penggunaan AI yang konsisten pada *Evidence, AI, dan refleksi* |
+| Response & Adaptation | 4 | Respons awal serta hasil uji ulang pada 16 Desember 2026 terhadap *friend* dan *technical peer* terdokumentasi dengan kutipan balasan, revisi *before-after*, dan alur chat yang konsisten pada *Evidence understanding* dan *Response dan adaptation* |
+| Agreement, Action & Relationship | 3 | Tenggat, alasan, dan *expected action* dibuat eksplisit dengan tetap mempertimbangkan relasi dan batas wewenang |
 
-**Total: 16/20 — Kompeten.**
-
-Saya menilai evidence ini berada pada level kompeten karena satu core meaning berhasil diterjemahkan menjadi lima bentuk language berdasarkan target yang berbeda. Feedback dari target juga menghasilkan adaptation yang konkret. Repertoire dan language berubah, sedangkan fakta utama tetap dipertahankan.
+**Total: 17/20 — Lanjut.**
