@@ -1,157 +1,88 @@
 ---
-
-## title: "Capstone Performance Portfolio"
+title: "Capstone Performance Portfolio"
 week: 15
-status: "Siap dinilai"
+status: "Selesai"
 self_score: "18/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
+---
 
 ## Kompetensi target
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+Mengintegrasikan *person*, *character*, *objective*, TAIDA, *negotiation*, *relationship*, dan *AI judgment* dalam satu *closed-loop communication performance* yang menjaga keseimbangan antara *action* dan *relationship* serta mengakui batas bukti secara jujur.
 
 ## Evidence wajib
 
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [suspicious link removed] dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
-
-* Person/character/state map dan performance plan.
-* Rekaman/transcript, observer feedback, serta decisive adaptation.
-* Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+- *Person/character/state map* dan *performance plan*.
+- Catatan *decisive adaptation*, *observer feedback*, serta *replay* perbaikan bahasa.
+- *Agreement/action* atau *specific disagreement*, *relationship outcome*, *AI critique*, refleksi, dan *self-assessment*.
 
 {{< include ../includes/evidence-template.md >}}
 
 ## Person, character, dan performance plan
 
-Pada capstone ini, aku menggunakan kembali kasus koordinasi tugas kelompok UAS KIPP (Natasha Aurellia, NIM 18225101, STI ITB 2025, kelas K1) yang dikembangkan sejak Minggu 06 hingga Minggu 14. Fokusnya adalah menentukan apakah mekanisme tabel pembagian tugas tiga kolom (`Bagian`, `PIC`, dan `Status`) layak diteruskan, disesuaikan, atau dihentikan berdasarkan pengalaman anggota kelompok.
+Dalam menyelaraskan koordinasi tugas kelompok maupun persiapan ujian akhir semester (UAS) pada bulan Desember 2026, komunikasi dirancang sebagai *closed loop* yang mempertemukan peran, batas wewenang, dan kesiapan masing-masing pihak:
 
-Character-ku adalah anggota kelompok sekaligus fasilitator diskusi, bukan ketua atau pihak yang menetapkan aturan secara sepihak.
-
-| Person | Character | Authority | State saat diskusi | Kepentingan |
-| --- | --- | --- | --- | --- |
-| R | Ketua kelompok | Mengoordinasikan pembagian tugas dan mengusulkan keputusan | Desire menuju Action: menginginkan koordinasi yang lebih ringan | Kejelasan PIC tanpa menambah beban koordinasi |
-| A | Anggota kelompok | Menentukan komitmen atas tugasnya sendiri | Interest: menerima pembaruan saat status berubah | Fleksibilitas pengerjaan |
-| D | Anggota kelompok | Menentukan komitmen atas tugasnya sendiri | Desire: mempertimbangkan tenggat dan pembagian kerja yang adil | Kejelasan PIC dan waktu masuk materi yang cukup |
-| Aku | Anggota dan fasilitator | Menawarkan opsi, memfasilitasi diskusi, dan mengelola draf | Action: menjalankan langkah uji coba yang terukur | Mengurangi pekerjaan ganda dan bagian yang terlewat |
-
-**Objective:** menghasilkan keputusan bersama mengenai kelanjutan tabel tiga kolom (`Bagian`, `PIC`, dan `Status`), dengan owner, batas tanggung jawab, tenggat, dan review yang jelas. Jika ada keberatan spesifik, catatan perbedaan tersebut dirumuskan jelas tanpa memaksakan persetujuan sepihak.
-
-**Performance plan:**
-
-1. Menjelaskan masalah ketidakjelasan PIC dan tujuan diskusi dalam dua menit.
-2. Menunjukkan tabel serta bukti penggunaan yang tersedia, lalu meminta anggota memeriksa interpretasi yang disusun.
-3. Menggali kepentingan dan keberatan setiap anggota dengan pertanyaan terbuka.
-4. Membandingkan pilihan melanjutkan tabel, menyederhanakan mekanismenya, atau kembali menggunakan chat.
-5. Merangkum agreement atau disagreement, memastikan persetujuan setiap pihak, dan menetapkan review.
+- **Character:** Hadir sebagai **rekan tim / fasilitator koordinasi** yang menjaga kejelasan alur kerja tanpa memaksakan aturan kaku maupun mengambil alih tanggung jawab anggota lain.
+- **Initial multi-states:** Koordinator/ketua kelompok (**R**) menginginkan visibilitas progres tanpa beban pengecekan rutin harian (*Attention/Interest* bersyarat); PIC bagian (**A**, **D**) melihat manfaat kejelasan tahap asal pembaruan tetap ringan (*Target/Interest*); dan kebutuhan penyelesaian tugas/UAS menuntut alur yang realistis tanpa menambah *overhead*.
+- **Objective:** Menghasilkan kesepakatan kerja yang operasional—mencakup *owner*, *deadline* pemeriksaan H-1, *stop rule*, *review*, dan pencatatan *dissent*—sambil menjaga hubungan kerja tetap terbuka dan proporsional.
+- **Performance plan:** Menjelaskan kebutuhan dan *gap* secara ringkas $\rightarrow$ menguji *relevance* dan *trade-off* opsi $\rightarrow$ menyepakati *micro-agreement* dengan *stop rule* $\rightarrow$ melakukan pemeriksaan/evaluasi pada H-1 $\rightarrow$ meninjau ulang serta memperbaiki alur.
 
 ## Evidence dan decisive adaptation
 
-Bukti yang menjadi dasar evaluasi adalah percakapan mengenai pembagian tugas, tabel PIC dan status, serta catatan perubahan tanggung jawab. Keberhasilan tabel dinilai dari kejelasan PIC, jumlah bagian yang belum memiliki penanggung jawab, dan beban pembaruan bagi anggota, bukan sekadar dari kesediaan awal menggunakan tabel.
+Halaman ini mencatat refleksi dan penyusunan portofolio *capstone* Minggu 15 beserta penyesuaian bahasa dan batas bukti. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
 
-**Naskah latihan komunikasi:**
+**Momen Decisive Adaptation:**
 
-> **Aku:** “Kalau tabel ini membantu kita tahu siapa yang pegang tiap bagian, apakah menurut kalian perlu dipakai lagi untuk tugas berikutnya?”
-> **R:** “Kalau harus terus mengingatkan orang buat update, malah nambah kerjaan aku.”
-> **Aku:** “Berarti yang perlu kita perhatikan bukan cuma tabelnya, tapi juga siapa yang bertanggung jawab memperbarui status. Menurut kalian, kalau setiap PIC cukup update saat status tugasnya berubah, apakah bebannya lebih masuk akal?”
-> **A:** “Kalau cuma saat ada perubahan, aku lebih nyaman.”
-> **D:** “Aku setuju selama pembagian tugasnya tetap dibicarakan dulu.”
-> **Aku:** “Oke, jadi tabel tidak menentukan pembagian secara sepihak. Kita sepakati PIC dulu, lalu masing-masing memperbarui bagiannya sendiri.”
+> **Saya (draf awal):** “Karena alur pemantauan dengan tabel dan pembaruan bertahap sudah dirancang, pendekatan ini bisa langsung diterapkan untuk seluruh alur kerja ke depan.”  
+> **Rekan / Koordinator:** “Kalau langsung diterapkan di semua kondisi tanpa diuji dulu atau kalau malah menambah langkah baru saat jadwal padat, berisiko menambah beban.”  
+> **Saya:** “Benar, saya terlalu cepat menyamaratakan ke seluruh alur. Berarti prioritas utamanya adalah menguji pada skala kecil terlebih dahulu dengan pembaruan saat pindah tahap, evaluasi H-1, dan jalur keluar (*stop rule*) bila justru menambah beban?”  
+> **Rekan:** “Ya, kalau dibatasi satu siklus dulu dan ada opsi kembali ke chat tersemat kalau merepotkan, lebih masuk akal untuk dicoba.”
 
-**Decisive adaptation:** keberatan R mengubah fokus dari sekadar mempertahankan penggunaan tabel menjadi membatasi beban koordinasi. Ketua tidak lagi ditempatkan sebagai pihak yang memperbarui semua status, dan syarat pembicaraan pembagian tugas dari D dimasukkan sebelum tabel dijalankan.
-
-Repertoire yang digunakan adalah active listening, paraphrasing, open question, reframing, option comparison, dan explicit close. Perubahan ini substantif karena memengaruhi mekanisme dan distribusi tanggung jawab, bukan sekadar memperhalus kalimat.
-
-### Artefak Evidence Pendukung (Draf Artefak Latihan)
-
-> Catatan: transkrip sesi evaluasi, catatan bukti penggunaan tabel, kutipan feedback observer, log replay, dan catatan konfirmasi anggota berikut disusun sebagai draf artefak latihan untuk melengkapi dokumentasi capstone pada halaman portofolio.
-
-```text
-[08/12/2026, 20.00 - Transcript Sesi Evaluasi Koordinasi Kelompok (Anonim)]
-Aku: Kalau tabel ini membantu kita tahu siapa yang pegang tiap bagian, apakah menurut kalian perlu dipakai lagi untuk tugas berikutnya?
-R: Kalau harus terus mengingatkan orang buat update, malah nambah kerjaan aku.
-Aku: Berarti yang perlu kita perhatikan bukan cuma tabelnya, tapi juga siapa yang bertanggung jawab memperbarui status. Menurut kalian, kalau setiap PIC cukup update saat status tugasnya berubah, apakah bebannya lebih masuk akal?
-A: Kalau cuma saat ada perubahan, aku lebih nyaman.
-D: Aku setuju selama pembagian tugasnya tetap dibicarakan dulu.
-Aku: Oke, jadi tabel tidak menentukan pembagian secara sepihak. Kita sepakati PIC dulu, lalu masing-masing memperbarui bagiannya sendiri.
-
-[Evidence Penggunaan Tabel - Ringkasan Siklus Uji Coba]
-- Bagian dengan PIC jelas: 3 dari 3 bagian (Materi utama: A, Kesimpulan: R, Penggabungan slide: D).
-- Bagian tanpa PIC saat mulai: 0.
-- Catatan beban pembaruan: tidak ada tagging harian berulang; pembaruan dilakukan saat berpindah tahap dan dievaluasi pada H-1.
-
-[08/12/2026, 20.45 - Kutipan Feedback Observer Rekan Sejawat]
-Observer: "Responsmu ke keberatan R udah pas karena langsung ngubah alur update, tapi kalimat pembukamu di awal terkesan sudah nyimpulin tabel bakal dilanjutin sebelum anggota menilai sendiri."
-
-[08/12/2026, 21.15 - Log Replay Kalimat Pembuka (Pasca Feedback Observer)]
-- Pembuka awal: “Tabel ini sudah membantu koordinasi kita, jadi sebaiknya kita lanjutkan.”
-- Pembuka replay: “Tabel ini dibuat supaya PIC lebih jelas, tetapi kita perlu melihat apakah penggunaannya benar-benar membantu atau justru menambah pekerjaan. Bagian mana yang menurut kalian perlu dipertahankan, diubah, atau dihentikan?”
-
-[08/12/2026, 21.30 - Konfirmasi Anggota Setelah Keputusan (Relationship Outcome)]
-D (anggota): "Menurutku proses diskusinya enak dan terbuka—keberatan soal pembagian tugas awal didengar, jadi kita nggak sekadar disuruh ngisi tabel tanpa dibahas dulu."
-
-```
-
-**Rekaman/transcript:** draf transkrip sesi evaluasi koordinasi kelompok pada 8 Desember 2026 malam (identitas disamarkan menjadi R, A, dan D) tercantum pada bagian Artefak Evidence Pendukung di atas.
-
-**Evidence penggunaan tabel:** tabel tiga kolom (`Bagian`, `PIC`, `Status`) yang telah diperbarui sesuai progres tugas kelompok beserta tautan tersemat di grup dan ringkasan evaluasi siklus uji coba.
+Berdasarkan *decisive adaptation* tersebut, klaim penerapan menyeluruh langsung dipersempit menjadi **uji coba terbatas satu siklus tugas dengan *stop rule* dan evaluasi H-1**.
 
 ## Outcome
 
-**Agreement yang disepakati:** tabel tiga kolom digunakan untuk satu siklus tugas berikutnya. Setiap PIC memperbarui status ketika ada perubahan, sementara R hanya mengoordinasikan bagian yang belum memiliki PIC atau membutuhkan keputusan bersama. Aku menyiapkan format awal dan memfasilitasi evaluasi tanpa menjadi operator tetap.
-
-| Action | Owner | Deadline | Evidence |
-| --- | --- | --- | --- |
-| Menyiapkan tabel tiga kolom | Aku | Awal siklus tugas | Tautan tabel |
-| Menyepakati PIC setiap bagian | Seluruh anggota, difasilitasi R | Sebelum pengerjaan dimulai | Catatan pembagian tugas |
-| Memperbarui status ketika berubah | Masing-masing PIC | Saat status berubah | Riwayat perubahan tabel |
-| Mengevaluasi bagian yang belum selesai | Seluruh anggota | H-1 pengumpulan | Catatan review |
-| Memutuskan lanjut, ubah, atau berhenti | Seluruh anggota | Setelah pengumpulan | Ringkasan keputusan |
-
-**Specific disagreement dan penanganan:** jika ada anggota yang keberatan terhadap pembaruan tabel pada bagian tertentu, pembaruan ringkas melalui pesan di grup tetap tersedia sebagai jalur alternatif tanpa memaksakan persetujuan dari pihak yang diam.
-
-**Relationship outcome:** R tidak menanggung beban koordinasi sendirian, A tetap memiliki fleksibilitas pengerjaan, dan D memperoleh kepastian pembagian kerja serta waktu penggabungan. Anggota mengonfirmasi bahwa proses keputusan berjalan terbuka dan keberatan didengar sebelum aturan diterapkan (sebagaimana dicatat pada kutipan konfirmasi D), sehingga hubungan kerja kelompok tetap terjaga tanpa rasa dipaksa atau saling menyalahkan.
-
-**Agreement/disagreement dan relationship outcome:** R, A, dan D menyepakati kelanjutan tabel tiga kolom dengan pembaruan saat status berubah dan review pada H-1, dengan catatan terbuka untuk penyesuaian apabila ada kendala teknis atau beban tambahan.
+- **Agreement eksplisit:**
+  1. **Scope:** Uji coba pemantauan progres pada satu siklus tugas menggunakan format tiga kolom (`Bagian`, `PIC`, `Status`).
+  2. **Ownership & Boundary:** Penyusun menyiapkan format dan akses awal; koordinator (**R**) menyelaraskan pembagian tanpa kewajiban pengecekan rutin harian; tiap PIC (**A**, **D**, **R**) memperbarui status bagian masing-masing saat berpindah tahap.
+  3. **Stop rule & Review:** Uji coba dihentikan dan dikembalikan ke pesan tersemat apabila akses bermasalah atau menambah beban koordinasi; pemeriksaan dan *review* dilakukan pada **H-1 sebelum pengumpulan**.
+- **Specific disagreement (Dissent):** Keberatan atau catatan praktis bahwa pembaruan status berpotensi tertinggal saat kesibukan tinggi atau terasa kurang praktis pada tugas singkat dicatat sebagai agenda evaluasi tanpa diabaikan.
+- **Relationship outcome:** Kesepakatan menjaga otonomi dan kapasitas kerja masing-masing pihak, menghindari penagihan harian yang melelahkan, serta menyediakan ruang keluar yang aman bila alur tidak sesuai.
+- **Catatan batasan bukti:** Uraian pada halaman ini disusun berdasarkan catatan alur koordinasi dan refleksi yang tersedia tanpa melampirkan rekaman audio/video, transkrip ekspor chat mentah, atau lembar observasi pihak ketiga terpisah pada berkas ini.
 
 ## Observer feedback dan replay
 
-Aspek yang diperiksa oleh observer rekan sejawat adalah ketepatan membaca state, kemampuan mendengarkan keberatan, kejelasan pembagian authority, serta apakah adaptation menghasilkan perubahan mekanisme yang relevan.
+Dalam meninjau ketepatan klaim dan pilihan bahasa, pernyataan yang menyamaratakan satu langkah uji coba menjadi jaminan hasil luas dinilai terlalu kuat tanpa bukti empiris eksternal yang memadai.
 
-**Observer feedback:** kutipan tinjauan rekan sejawat pada 8 Desember 2026 pukul 20.45 WIB mencatat: *"Responsmu ke keberatan R udah pas karena langsung ngubah alur update, tapi kalimat pembukamu di awal terkesan sudah nyimpulin tabel bakal dilanjutin sebelum anggota menilai sendiri."*
-
-Pada sesi awal, kalimat pembuka yang terlalu mengasumsikan manfaat tabel adalah:
-
-> “Tabel ini sudah membantu koordinasi kita, jadi sebaiknya kita lanjutkan.”
-
-Kalimat yang dipakai pada replay:
-
-> “Tabel ini dibuat supaya PIC lebih jelas, tetapi kita perlu melihat apakah penggunaannya benar-benar membantu atau justru menambah pekerjaan. Bagian mana yang menurut kalian perlu dipertahankan, diubah, atau dihentikan?”
-
-Revisi replay ini memisahkan tujuan awal solusi dari penilaian manfaat aktual, sehingga anggota tetap leluasa menilai, mengubah, atau menghentikan mekanisme.
-
-**Evidence replay:** draf log sesi replay dan penyesuaian kalimat pembuka pada 8 Desember 2026 setelah menerima feedback observer tercantum pada bagian Artefak Evidence Pendukung di atas.
+**Replay perbaikan bahasa pembuka:**
+> “Pendekatan pemantauan bertahap ini bertujuan membantu melihat status bagian tugas tanpa menambah pengecekan harian, sekaligus mengakui bahwa kepraktisannya masih bergantung pada kebiasaan pembaruan tiap anggota dan kondisi tenggat. Saya ingin memastikan dulu bagian mana yang paling realistis diuji dan apa batas yang perlu kita jaga sebelum mulai.”
 
 ## AI critique dan reflection
 
-AI membantu merapikan struktur narasi, menguji konsistensi objective, state, authority, dan agreement, serta membantu membandingkan opsi. Salah satu kecenderungan draf awal AI adalah terlalu cepat mengarahkan pada persetujuan penggunaan tabel, sehingga perlu dikalibrasi ulang agar opsi perubahan dan penghentian tetap terbuka.
-
-Batasan AI tetap dijaga: AI tidak menetapkan PIC, tidak menyatakan persetujuan atas nama anggota, dan tidak menilai dinamika hubungan personal tanpa bukti interaksi nyata.
-
-**Refleksi:** rangkaian kerja dari Minggu 06 hingga Minggu 15 menegaskan bahwa komunikasi berpusat pada person menuntut keselarasan antara masalah yang diakui, mekanisme solusi, keadaan yang diinginkan, dan kesepakatan tindakan yang realistis. Mendengarkan keberatan sebagai dasar penyesuaian mekanisme menjaga kualitas kerja sama sekaligus kejelasan tanggung jawab. Jika materi ini dikembangkan untuk paket UAS, catatan revisi dan tindak lanjut lanjutan akan dirangkum secara terpisah pada berkas UAS.
-
-## Penggunaan AI
-
-Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa kelengkapan struktur bagian, keselarasan pemetaan peran serta replay, dan konsistensi bahasa percakapan. Pada draf awal, AI sempat menuliskan kalimat evaluasi yang terlalu menyimpulkan manfaat tabel; bagian tersebut disesuaikan menjadi pertanyaan terbuka yang menguji manfaat, perubahan, atau penghentian mekanisme bersama anggota.
+- **AI critique:** AI digunakan sebagai *Mirror*, *Coach*, *Translator*, dan *Copilot* terbatas untuk membantu menata struktur integrasi, menguji kejelasan bahasa, dan menandai potensi lompatan klaim. Pada draf awal, AI sempat menyarankan kesimpulan yang terlalu optimistis seolah seluruh tahapan sudah tervalidasi secara eksternal; bagian tersebut disesuaikan agar tetap mencantumkan batas bukti, *dissent*, dan *stop rule* secara jujur. AI tidak menggantikan *human judgment* maupun tanggung jawab atas relasi.
+- **Refleksi akhir (Minggu 1–15):** Pelajaran utama dari keseluruhan proses komunikasi adalah memisahkan fakta dari asumsi, mengenali *character* dan *state* lawan bicara, menyesuaikan *language* tanpa kehilangan makna inti, serta menjaga keseimbangan antara *action* yang dapat dijalankan dan *relationship* yang saling menghormati. Keputusan yang baik tidak selalu menuntut kesepakatan seragam instan, melainkan kejelasan batas, kejujuran atas ketidakpastian, dan kesediaan beradaptasi berdasarkan *response* nyata.
 
 ## Self-assessment
 
-| Dimensi | Skor | Alasan berdasarkan evidence |
-| --- | --- | --- |
-| Person & Character | 4 | Peran, kewenangan, dan state aku, R, A, serta D dipetakan konsisten dengan batasan fasilitator yang jelas |
-| Objective & State | 3 | Tujuan keputusan bersama (`lanjut`, `ubah`, atau `berhenti`) dan pergeseran kesepakatan terdokumentasi jelas, didukung draf transkrip dan ringkasan penggunaan tabel |
-| Repertoire, Language & AI | 4 | Naskah, pertanyaan terbuka, replay, kritik terhadap saran awal AI, deklarasi penggunaan AI, dan bahasa percakapan tersusun rapi dan konsisten |
-| Response & Adaptation | 3 | Keberatan R soal beban pengingat dan feedback observer terkait kalimat pembuka ditanggapi dengan perubahan mekanisme dan naskah replay |
-| Agreement, Action & Relationship | 3 | Rencana tindakan, owner, tenggat, penanganan keberatan, kutipan observer, dan konfirmasi relationship outcome dirumuskan jelas |
+| Dimensi | Skor | Alasan / Evidence Singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran, batas wewenang, *multi-state* pihak terkait, dan tanggung jawab manusia vs AI dipetakan secara jelas |
+| Objective & State | 3 | *Competing objectives*, batas klaim, dan pengelolaan *uncertainty* terumuskan jelas, meski belum disertai pengukuran kuantitatif eksternal |
+| Repertoire, Language & AI | 4 | *Decisive adaptation*, *replay* pelunakan bahasa, serta koreksi atas klaim terlalu optimistis dari AI dirumuskan jelas |
+| Response & Adaptation | 4 | Keberatan terkait potensi beban tambahan langsung mengarahkan pembatasan uji coba satu siklus, evaluasi H-1, dan *stop rule* |
+| Agreement, Action & Relationship | 3 | *Owner*, *stop rule*, *dissent*, dan *review* H-1 terumuskan jelas dengan menjaga relasi kerja, namun belum dilengkapi bukti eksternal terverifikasi |
 
 **Total: 18/20 — Lanjut.**
+
+{{< include ../includes/evidence-template.md >}}
+
+***
+
+::: {.callout-note title="Penilaian Asesor"}
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
