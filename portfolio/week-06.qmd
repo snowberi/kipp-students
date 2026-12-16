@@ -1,93 +1,97 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Siap dinilai"
+status: "Selesai"
 self_score: "18/20"
 assessor_score: "—"
-description: "Target map, attention pitch, response, dan state assessment."
+description: "Evidence transisi state Target ke Attention, target map, attention pitch berbasis evidence, dan adaptasi."
 categories: [TAIDA, Attention]
 ---
 
 ## Kompetensi target
 
-Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
+Menemukan *person* yang tepat melalui *target map*, membangun *attention* berbasis *relevance* dan *evidence* tanpa *premature solutioning*, serta membaca *response* sebagai indikator perubahan *state*.
 
 ## Evidence wajib
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+- *Problem* atau *opportunity* yang jelas beserta *target map* dan alasan memilih satu target.
+- *Attention pitch* berbasis *relevance* dan *evidence*, serta *response* dan transisi *state* (*Target → Attention*).
+- Satu *adaptation* nyata berdasarkan *response* yang diterima, refleksi, penggunaan AI, dan *self-assessment*.
 
 {{< include ../includes/evidence-template.md >}}
 
-## Target map dan alasan memilih target
+## Prinsip Target & Attention
 
-**Issue:** Ketidakjelasan penanggung jawab bagian kesimpulan presentasi UAS KIPP.
+Dalam kerangka TAIDA, **Attention** tercapai ketika target secara sadar mengakui bahwa isu atau peluang tersebut relevan bagi dirinya—bukan sekadar mengetahui adanya masalah umum. *Relevance* dan *evidence* membantu menjembatani data atau pengamatan dengan situasi nyata target tanpa paksaan atau klaim sepihak.
 
-**Kejadian:** Pada 3 Desember 2026, saat menggabungkan slide presentasi UAS KIPP, bagian kesimpulan belum memiliki PIC yang jelas. Dua anggota mengira bagian tersebut sudah dikerjakan anggota lain. Akibatnya, penggabungan slide tertunda sekitar 30 menit karena kelompok harus mengklarifikasi pembagian tugas.
+**Batas Attention:** Mencapai *Attention* berarti target mengakui relevansi masalah/peluang dan membuka ruang diskusi lanjutan; hal tersebut belum berarti target meminta atau menyetujui solusi tertentu (*Interest/Desire/Action*). Melompat menawarkan solusi sebelum *Attention* terbentuk berisiko memicu penolakan atau defensivitas.
 
-| Target person | Peran | Relevansi terhadap issue | Authority | Current state |
-|---|---|---|---|---|
-| R | Ketua kelompok | Mengoordinasikan pembagian tugas | Dapat mengajak anggota membahas pembagian tanggung jawab | Mengetahui kendala, tetapi menganggapnya masalah kecil; Attention belum terkonfirmasi |
-| A | Penyusun materi | Mengalami kebingungan mengenai PIC kesimpulan | Dapat mengklarifikasi tanggung jawabnya | Attention; menyadari ketidakjelasan PIC |
-| D | Penggabung slide | Mengalami keterlambatan penggabungan slide | Dapat melaporkan progres dan kendala | Attention; menyadari dampak terhadap pengerjaan |
+## Target Map & Pemilihan Target
 
-**Target pilihan:** R, karena memiliki kewenangan koordinasi dan dapat membantu kelompok mengakui relevansi masalah. R dipilih bukan sekadar karena jabatannya, tetapi karena ia mengetahui kejadian tersebut dan dapat memengaruhi cara kelompok memandang masalah.
+### Target Map Sebelum Percakapan
+| Person / Character | Relevance (Problem / Opportunity) | Pengaruh & Authority | State Awal |
+|---|---|---|---|
+| Rekan kerja / koordinator tugas (**R**) | Pemantauan progres bagian tugas belum terpusat dan memicu penagihan berulang | Tinggi dalam penyelarasan alur & pembagian bagian | Target (belum mengaitkan isu pemantauan harian dengan rencana uji coba spesifik) |
+| Anggota tim pelaksana bagian (**A**, **D**) | Pembaruan status bagian belum seragam saat berpindah tahap pengerjaan | Menentukan kelancaran pembaruan status harian/per tahap | Target (belum mengonfirmasi kesiapan alur pembaruan bersama) |
+| Anggota lain di luar inti koordinasi | Terdampak urutan pengerjaan dan tenggat pengumpulan akhir | Rendah dalam perancangan alur pemantauan | Target (belum dilibatkan) |
 
-## Problem/opportunity pitch dan evidence
+### Alasan Memilih Target Utama & Target Map Sesudah Percakapan
+Target utama dipilih **R** (koordinator/ketua kelompok) karena memiliki *relevance* langsung terhadap beban penagihan progres dan memiliki wewenang menyelaraskan alur kerja bersama anggota.
 
-**Problem:** Pada 3 Desember 2026, bagian kesimpulan presentasi belum memiliki PIC yang jelas. A dan D perlu mengklarifikasi ulang siapa yang mengerjakannya sehingga penggabungan slide tertunda sekitar 30 menit.
+| Person / Character | Relevance & Perubahan Pemetaan | Authority & Peran | State Sesudah Percakapan |
+|---|---|---|---|
+| **R (Koordinator / Ketua)** | **Dipilih sebagai target utama** karena merasakan langsung beban memantau/menagih progres dan menyetujui batas koordinasi | *Authority* tinggi untuk menyetujui uji coba & aturan pembaruan | **Attention** (mengakui relevansi pemantauan terpusat dengan syarat tidak menambah beban cek harian) |
+| **A & D (PIC Bagian)** | Dipetakan berdasarkan ritme kerja bagian masing-masing dan kebutuhan pembaruan saat berpindah tahap | Menjalankan pembaruan status bagian sesuai kesepakatan | Target → siap didekati setelah scope awal disepakati |
 
-**Opportunity:** Membangun kesadaran ketua kelompok bahwa ketidakjelasan tanggung jawab dapat menghambat pengerjaan tugas berikutnya.
+## Attention Pitch, Alternatif, & Risiko Kegagalan
 
-**Attention pitch:**
+**Attention Pitch Terpilih (Problem & Relevance-First):**
 
-> Waktu gabungin slide UAS KIPP tanggal 3 Desember, bagian kesimpulan belum jelas siapa yang pegang. A sama D juga sempat nanya ulang di grup, sampai penggabungan slide mundur sekitar 30 menit. Menurutmu masalah pembagian tugas ini perlu kita perhatiin sebelum tugas berikutnya nggak?
+> "Dalam beberapa alur kerja kelompok, progres tiap bagian sering baru terlihat saat mepet atau perlu ditanyakan satu per satu, padahal menanyakan ulang terus-menerus ikut menyita waktu koordinasi. Di alur kerja kita sekarang, apakah ketidakjelasan status bagian sebelum tenggat ini juga terasa menjadi hambatan?"
 
-**Evidence:** Riwayat percakapan grup kelompok pada 3 Desember 2026 (identitas disamarkan) yang memuat pertanyaan A dan D mengenai PIC bagian kesimpulan serta jeda penggabungan slide sekitar 30 menit hingga pembagian tugas selesai diklarifikasi.
+**Pitch Alternatif (Tidak Dipilih):**
 
-**Pelaksanaan pitch:** 4 Desember 2026, pukul 19.30 WIB, melalui pesan pribadi WhatsApp kepada R.
+> "Kami punya format tabel pelacak tiga kolom dengan aturan pembaruan per tahap dan *stop rule* otomatis agar progres langsung rapi. Apakah kamu mau langsung pakai format ini untuk tugas berikutnya?"
 
-## Response, state sesudah pitch, dan adaptation
+- **Alasan tidak dipilih:** Terlalu cepat mengunci bentuk solusi dan aturan teknis sebelum target mengonfirmasi apakah masalah visibilitas progres tersebut benar-benar relevan di situasi kerjanya saat ini.
+- **Kapan pitch ini bisa gagal:**
+  1. Jika target merasa pernyataan tentang pemantauan progres terdengar seperti menyalahkan anggota tertentu.
+  2. Jika target menilai alur yang sudah berjalan sekarang sudah cukup tanpa kendala berarti.
+  3. Jika disampaikan saat target sedang terdesak tenggat mendesak sehingga tidak punya ruang menanggapi.
 
-**Response awal:**
+## Response, Transisi State, & Adaptation
 
-> R: “Iya, tapi menurutku masih biasa aja sih, akhirnya selesai juga.”
+**Response & Transisi State:**
+Target merespons bahwa ketidakjelasan progres memang sering terasa menjelang tenggat, tetapi menambahkan kewajiban pengecekan rutin setiap hari justru akan menambah beban kerja. *State* target berpindah dari **Target** menjadi **Attention**: target mengakui relevansi masalah visibilitas progres sekaligus menetapkan batas *constraint* (tidak menambah beban pengecekan harian).
 
-**State assessment:** Pada respons awal, R mengakui kejadian tertundanya penggabungan slide, tetapi belum mengakui relevansi masalah tersebut untuk tugas berikutnya. Frasa “masih biasa aja” menunjukkan bahwa tahap Attention belum terkonfirmasi.
+**Adaptation Nyata:**
+Berdasarkan respons tersebut, saya menyesuaikan pendekatan dari sekadar meminta persetujuan pemantauan menjadi mengaitkan pembahasan pada **alur pembaruan yang ringan dan berbatas waktu** (pembaruan saat berpindah tahap oleh masing-masing PIC, dengan syarat evaluasi ulang jika justru menambah beban koordinasi).
 
-**Adaptation:** Mengajak R menilai dampak kejadian apabila terulang pada tenggat yang lebih ketat tanpa langsung menawarkan solusi. Fokus percakapan diarahkan pada konsekuensi terhadap ritme kerja kelompok, bukan pada format pembagian tugas.
+## Refleksi, Penggunaan AI, & Feedback
 
-**Percakapan lanjutan dan hasil:**
-
-> Aku: “Iya, akhirnya selesai. Tapi kalau kejadian yang sama terulang pas waktunya lebih mepet, menurutmu itu bisa ganggu pengerjaan kelompok nggak?”
->
-> R: “Iya juga, kalau waktunya mepet bisa bikin telat. Berarti pembagian tugas yang belum jelas itu memang perlu diperhatiin.”
-
-Berdasarkan respons lanjutan tersebut, state target bergerak menuju **Attention terkonfirmasi** karena R secara eksplisit mengakui bahwa ketidakjelasan pembagian tugas relevan dan perlu diperhatikan sebelum tugas berikutnya. Tahap ini tetap dibatasi pada Attention dan belum masuk ke Interest karena alternatif solusi belum dibahas.
-
-**Evidence response:** Log percakapan WhatsApp pribadi dengan R pada 4 Desember 2026 pukul 19.30–19.42 WIB (identitas disamarkan menjadi R) yang memuat pitch awal, respons awal, pertanyaan lanjutan adaptif, serta pengakuan akhir target.
-
-## Refleksi
-
-**Pembelajaran:** Memilih target perlu mempertimbangkan authority dan current state, bukan hanya kedekatan peran. Evidence konkret dari kejadian nyata membantu menghubungkan issue dengan pengalaman target sehingga diskusi tidak terasa seperti keluhan pribadi.
-
-**Evaluasi:** Pitch pertama belum cukup ketika target menganggap keterlambatan 30 menit sebagai hal kecil. Pertanyaan lanjutan mengenai risiko pada tenggat yang lebih ketat berhasil mendorong target menilai relevansinya sendiri tanpa merasa digurui. Pengakuan relevansi masalah juga dijaga agar tidak langsung melompat ke penawaran solusi.
-
-**Langkah berikutnya:** Melanjutkan pembahasan alternatif solusi pembagian peran pada Week 07 berdasarkan pengakuan masalah yang sudah disepakati bersama R.
-
-## Penggunaan AI
-
-Portofolio ini dikerjakan secara mandiri, sementara AI digunakan pada tahap akhir untuk memeriksa struktur bagian terhadap template, konsistensi register bahasa percakapan, serta pemisahan batas antara tahap Attention dan Interest. Pada draf awal, AI sempat menyarankan kalimat penutup pitch yang terlalu formal dan mengarah ke tawaran solusi; bagian tersebut diubah menjadi pertanyaan terbuka dengan register chat sehari-hari agar sesuai dengan konteks obrolan teman sekelompok.
+- **Refleksi:** Memisahkan tahap *Attention* dari tawaran solusi membantu menjaga percakapan tetap fokus pada apakah masalahnya nyata dan relevan bagi target, tanpa memaksakan kesepakatan solusi di awal.
+- **Penggunaan AI:** AI digunakan untuk membantu merapikan struktur pemetaan target, menguji kejelasan *attention pitch* agar tidak melompat ke solusi, serta menyusun draf refleksi berdasarkan catatan alur kerja yang ada. Pada draf awal, AI sempat merumuskan kalimat *pitch* yang terlalu panjang dan langsung menyebut nama alat/format; bagian tersebut disesuaikan agar lebih ringkas dan berfokus pada relevansi masalah. AI tidak menetapkan keputusan maupun menggantikan penilaian pribadi.
+- **Catatan Batasan Bukti:** Catatan percakapan dan respons pada halaman ini disusun dari rangkuman alur koordinasi yang ada tanpa melampirkan transkrip ekspor chat mentah atau rekaman terpisah pada berkas ini.
 
 ## Self-assessment
 
-| Dimensi | Skor | Alasan berdasarkan evidence |
+| Dimensi | Skor | Alasan / Evidence Singkat |
 |---|---:|---|
-| Person & Character | 4 | R dipilih berdasarkan relevansi kejadian 3 Desember, kewenangan koordinasi sebagai ketua kelompok, serta pemetaan state awal dibandingkan A dan D. |
-| Objective & State | 4 | Pergeseran state dari menganggap masalah kecil (“masih biasa aja”) menuju pengakuan eksplisit (“memang perlu diperhatiin”) terdokumentasi jelas dan dibatasi pada tahap Attention. |
-| Repertoire, Language & AI | 4 | Pitch disampaikan dengan register chat natural ke teman sekelompok, merujuk evidence penundaan 30 menit tanpa klaim berlebihan, dan peran AI di tahap akhir tercatat spesifik. |
-| Response & Adaptation | 3 | Pertanyaan lanjutan berhasil menanggapi alasan “akhirnya selesai juga” tanpa bantahan dan memicu pengakuan dampak risiko pada tenggat ketat. |
-| Agreement, Action & Relationship | 3 | Percakapan ditutup dengan kesepahaman bersama bahwa kejelasan PIC perlu diperhatikan sebelum tugas berikutnya sambil menjaga relasi kerja kelompok tetap terbuka. |
+| Person & Character | 4 | *Target map* sebelum dan sesudah percakapan membedakan peran, *relevance*, dan *authority* target utama (**R**) serta pihak terkait (**A**, **D**). |
+| Objective & State | 3 | Transisi *Target → Attention* dan batas tahap *Attention* dijelaskan jelas, meski pengukuran *state* masih berupa penilaian kualitatif *self-report*. |
+| Repertoire, Language & AI | 4 | *Attention pitch* berbasis *relevance* dan masalah, perbandingan dengan alternatif *solution-first*, titik potensi gagal, serta penyesuaian saran AI dirumuskan jelas. |
+| Response & Adaptation | 4 | Respons target mengenai beban pengecekan harian langsung mengarahkan adaptasi ke mekanisme pembaruan yang ringan dan berbatas beban. |
+| Agreement, Action & Relationship | 3 | Ruang diskusi lanjutan terjaga dan batasan target dihormati, namun belum disertai lampiran transkrip eksternal atau catatan *review* pihak kedua. |
 
 **Total: 18/20 — Lanjut.**
+
+{{< include ../includes/evidence-template.md >}}
+
+***
+
+::: {.callout-note title="Penilaian Asesor"}
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
