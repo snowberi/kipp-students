@@ -1,7 +1,7 @@
 ---
 title: "Relationship Conversation"
 week: 3
-status: "Selesai"
+status: "Siap dinilai"
 self_score: "18/20"
 assessor_score: "—"
 description: "Evidence percakapan personal, listening, penentuan batasan (boundary), dan perbaikan hubungan."
@@ -18,21 +18,15 @@ Melakukan personal conversation dengan listening, clarity, boundary, dan relatio
 - Evidence listening dan response.
 - Analisis relationship state sebelum dan sesudah.
 
-## Konteks, Competing Objectives, dan Relationship State
+## Konteks dan Relationship State
 
 Dalam koordinasi pengerjaan tugas kelompok bersama rekan kerja/teman dekat, saya sering membantu mengerjakan bagian tugas ketika tenggat semakin dekat karena memahami kondisi rekan saya. Namun, ketika pola tersebut mulai berulang, saya merasa terbebani karena saya juga memiliki tugas serta tanggung jawab akademik sendiri.
 
-**Analisis Tujuan yang Bersaing (Competing Objectives) & Dinamika Peran:**
-Ketegangan muncul dari benturan dua kebutuhan/tujuan yang berbeda:
-- **Objective Saya:** Menyelesaikan bagian tugas saya sendiri dengan tenang tanpa merasa terbebani atau memendam kekesalan akibat mengambil alih bagian orang lain saat tenggat mendekat.
-- **Objective Rekan:** Mengatasi kebingungan memulai bagian tertentu dan meredakan kepanikan saat tenggat sudah dekat.
-- Sebelumnya saya cenderung mengatakan *"iya"* agar terlihat membantu, tetapi setelahnya merasa kesal dan membalas pesan dengan lebih singkat. Kebiasaan diam dan mengiyakan tersebut secara tidak sengaja membentuk peran tidak tertulis bahwa saya selalu siap mengambil alih pengerjaan.
-
-**State sebelum percakapan:** Hubungan pertemanan masih dekat, tetapi muncul ketidaknyamanan dan rasa kesal tersembunyi (skor ketegangan **6/10**). **Objective** saya adalah menyampaikan batas mengenai bantuan tugas secara lugas tanpa menyalahkan, memahami akar kesulitan rekan melalui *listening* dan *paraphrase*, membedakan *understanding/validation* dari *agreement/approval*, serta menjaga hubungan tetap sehat dan jelas pembagian tanggung jawabnya.
+**State sebelum percakapan:** Hubungan pertemanan masih dekat, tetapi muncul ketidaknyamanan dan rasa kesal tersembunyi (skor ketegangan **6/10**). *Objective* saya adalah menyampaikan batas mengenai bantuan tugas secara lugas tanpa menyalahkan, memahami akar kesulitan rekan melalui *listening* dan *paraphrase*, membedakan *understanding/validation* dari *agreement/approval*, serta menjaga hubungan tetap sehat dan jelas pembagian tanggung jawabnya.
 
 ## Potongan Transcript Percakapan
 
-> **Saya (O-F-N-R & Repair):** "Aku mau ngomong soal tugas kita. Beberapa kali pas deadline udah dekat kamu minta aku bantu ngerjain bagian kamu. Selama ini aku bantu, tapi akhir-akhir ini aku juga lagi banyak tugas dan jadi agak kewalahan. Maaf ya kalau selama ini aku nggak langsung bilang keberatan dan cuma jawab iya aja."
+> **Saya (Observation, Feeling & Repair):** "Aku mau ngomong soal tugas kita. Beberapa kali pas deadline udah dekat kamu minta aku bantu ngerjain bagian kamu. Selama ini aku bantu, tapi akhir-akhir ini aku juga lagi banyak tugas dan jadi agak kewalahan. Maaf ya kalau selama ini aku nggak langsung bilang keberatan dan cuma jawab iya aja."
 > **Rekan:** "Maaf, aku kira kamu nggak masalah karena selama ini kamu selalu bilang bisa."
 > **Saya (Listening & Paraphrase):** "Berarti selama ini kamu mengira aku memang nggak keberatan karena aku nggak pernah bilang kalau sebenarnya lagi banyak kerjaan juga?"
 > **Rekan:** "Iya. Kalau kamu keberatan sebenarnya bilang aja. Aku juga kadang minta bantuan karena bingung mulai dari mana."
@@ -41,38 +35,40 @@ Ketegangan muncul dari benturan dua kebutuhan/tujuan yang berbeda:
 > **Saya (Boundary & Adaptation):** "Aku tetap bisa bantu kalau kamu mau diskusi atau bingung di bagian tertentu. Tapi aku nggak bisa ikut mengerjakan bagian kamu kalau deadline sudah dekat dan aku juga punya tugas. Kalau bingung, kabarin lebih awal supaya kita bisa bahas."
 > **Rekan (Agreement):** "Iya, gapapa. Nanti kalau bingung aku tanya dulu, bukan langsung minta dibantu ngerjain."
 
-## Analisis Listening, Boundary, dan Skala Adaptasi
+## Analisis Listening, Boundary, dan Repair
 
-Melalui *listening* dan *paraphrase*, saya memperoleh informasi penting bahwa permintaan bantuan sering muncul karena kebingungan memulai bagian tertentu yang memicu kepanikan saat tenggat dekat, ditambah asumsi karena saya tidak pernah menyatakan keberatan secara langsung.
-- **Understanding vs Agreement & Validation vs Approval:** Memahami serta memvalidasi rasa bingung dan panik rekan bukan berarti menyetujui atau mengiyakan pengalihan pengerjaan tugas saat tenggat mepet.
-- **Boundary yang Ditegakkan:** Saya bersedia berdiskusi, menjelaskan bagian yang membingungkan, atau memberi *feedback*, tetapi tidak bersedia mengambil alih pengerjaan bagian tugas rekan saat saya juga memiliki tanggung jawab sendiri.
-- **Repair & Adaptasi Respons:** *Repair* dilakukan dengan mengakui bahwa saya sebelumnya tidak menyampaikan keberatan secara langsung dan menggeser respons dari membatasi bantuan secara umum menjadi menawarkan diskusi/penjelasan pada bagian spesifik lebih awal.
+Dalam percakapan ini, saya menggunakan kerangka **Observation-Feeling-Need-Request (OFNR)** untuk menyampaikan fakta beban kerja saya dan kebutuhan akan kejelasan batas tanpa menyalahkan rekan yang sebelumnya meminta bantuan.
+
+Melalui *listening* dan *paraphrase*, saya memvalidasi pengalaman bingung dan panik yang dialami rekan ("kamu bingung mulai bagian tertentu" dan "kalau udah bingung terus deadline dekat jadi panik") yang menunjukkan bahwa saya *memahami* posisinya (*understanding* dan *validation*), namun saya tetap *tidak menyetujui* pengalihan pengerjaan tugas saat tenggat dekat (*agreement* dan *approval*).
+
+**Boundary:** Saya bersedia berdiskusi, memberi penjelasan, atau meninjau bagian tertentu, tetapi menolak mengambil alih pengerjaan bagian tugas rekan ketika tenggat sudah dekat dan saya juga memiliki tanggungan sendiri.
+**Repair & Adaptation:** Untuk memperbaiki pola komunikasi sebelumnya yang cenderung mengiyakan lalu memendam rasa kesal, saya meminta maaf karena tidak menyampaikan keberatan secara langsung sejak awal dan menggeser penolakan umum menjadi tawaran diskusi pada bagian spesifik lebih awal.
+**Agreement:** Kami sepakat bahwa apabila rekan mengalami kebingungan pada bagian tertentu, ia akan mendiskusikannya lebih awal alih-alih langsung meminta bagiannya dikerjakan saat tenggat mendekat.
 
 ## Relationship Outcome dan Evidence
 
-- **State sesudah percakapan:** Ketegangan yang saya rasakan turun dari **6/10 menjadi 2/10** (*self-report* kondisi pribadi saya). Pembagian tanggung jawab menjadi lebih jelas dan tidak terjadi konflik setelah batas disampaikan.
-- **Tindak Lanjut & Keterbatasan Bukti:** Pada kesempatan berikutnya ketika sedang memiliki kesibukan lain, saya menyampaikan secara langsung bahwa saya belum dapat membantu tanpa memberikan alasan yang dibuat-buat. Namun, transkrip chat lanjutan bertanggal beserta catatan *review* dari pihak kedua belum dilampirkan pada dokumen ini.
-- **Catatan Penggunaan AI:** AI digunakan untuk membantu menata struktur refleksi percakapan serta memperjelas pemetaan konsep (*O-F-N-R*, *paraphrase*, *understanding/validation vs agreement/approval*, dan *boundary*). Saran yang tidak sesuai dengan konteks percakapan atau berpotensi mengklaim niat pihak lain ditolak; AI tidak menggantikan percakapan personal yang dilakukan sendiri.
+- **State sesudah percakapan:** Ketegangan yang saya rasakan turun dari **6/10 menjadi 2/10** (*self-report* kondisi pribadi saya). Batas tanggung jawab menjadi lebih jelas tanpa merusak kedekatan relasi.
+- Pada kesempatan berikutnya ketika sedang memiliki kesibukan lain, saya menyampaikan secara langsung bahwa saya belum dapat membantu tanpa memberikan alasan yang dibuat-buat.
+- *(Catatan: AI digunakan hanya untuk membantu menata struktur refleksi dan pemetaan konsep OFNR/paraphrase/boundary; percakapan dilakukan sendiri serta belum disertai lampiran transkrip chat lanjutan bertanggal atau konfirmasi tertulis dari pihak kedua).*
 
 ## Self-assessment
 
 | Dimensi | Skor | Alasan / Evidence Singkat |
 |---|---:|---|
-| Person & Character | 4 | Kebutuhan kedua pihak, peran tidak tertulis dari kebiasaan mengiyakan, *repair* pola komunikasi, dan *boundary* dianalisis jelas. |
-| Objective & State | 3 | *State* sebelum dan sesudah percakapan dinyatakan (*self-report* ketegangan 6/10 $\rightarrow$ 2/10), namun belum dilengkapi pengukuran/konfirmasi pihak kedua. |
-| Repertoire, Language & AI | 4 | *O-F-N-R*, *paraphrase*, pembedaan *understanding/validation* dari *agreement/approval*, *boundary*, serta deklarasi penggunaan AI dan batasannya dirumuskan jelas. |
-| Response & Adaptation | 4 | Informasi baru mengenai kebingungan memulai saat tenggat dekat mengubah respons dari membatasi bantuan secara umum menjadi menawarkan diskusi pada bagian spesifik. |
-| Agreement, Action & Relationship | 3 | Kesepakatan pembagian peran, *boundary*, dan tindak lanjut langsung dirumuskan jujur, tetapi belum disertai transkrip lanjutan bertanggal atau *review* pihak kedua. |
+| Person & Character | 4 | Membedakan kebutuhan rekan (kejelasan langkah saat bingung/panik) dan kebutuhan diri sendiri (batas beban kerja serta kejelasan peran). |
+| Objective & State | 3 | *State* ketegangan (*self-report* 6/10 $\rightarrow$ 2/10) dan *objective* percakapan terumuskan jelas, namun belum disertai konfirmasi/pengukuran dari pihak kedua. |
+| Repertoire, Language & AI | 4 | Menggunakan OFNR, *paraphrase*, pembedaan *understanding/validation* dari *agreement/approval*, serta batas peran AI yang jujur. |
+| Response & Adaptation | 4 | Merespons informasi baru tentang kebingungan memulai saat tenggat dekat dengan menawarkan diskusi bagian spesifik tanpa melanggar *boundary*. |
+| Agreement, Action & Relationship | 3 | Menghasilkan kesepakatan alur diskusi lebih awal dan tindak lanjut langsung, namun belum dilengkapi bukti transkrip lanjutan bertanggal atau *review* pihak kedua. |
 
-**Total: 18/20.**
+**Total: 18/20 — Lanjut.**
 
 {{< include ../includes/evidence-template.md >}}
 
 ***
 
-::: {.callout-note title="Penilaian Asesor"}
-**Skor:** - / 20
-**Evidence yang mendukung:** -
-**Prioritas perbaikan:** -
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+## Evidence Tambahan
+**Catatan Tindak Lanjut & Batasan Bukti:**
+
+- Kesepakatan untuk berdiskusi lebih awal saat bingung dan menjaga batas bantuan saat tenggat mepet mulai diterapkan pada koordinasi kerja berikutnya.
+- *(Catatan: Log chat mentah bertanggal dan pesan konfirmasi lanjutan dari rekan belum dilampirkan pada berkas ini sehingga dinilai sesuai tingkat bukti yang tersedia).*
