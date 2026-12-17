@@ -2114,7 +2114,7 @@
     "href": "portfolio/week-04.html#core-meaning",
     "title": "Five-Language Translation Portfolio",
     "section": "Core Meaning",
-    "text": "Core Meaning\nFakta yang tidak boleh berubah: Sistem tabel pelacak progres tugas kelompok bersama (berisi kolom Bagian, PIC, dan Status) digunakan untuk memusatkan pemantauan tugas di satu tempat sehingga setiap anggota memperbarui status bagiannya saat berpindah tahap (Belum dimulai, Proses, Selesai), ketua kelompok tidak perlu menagih progres satu per satu setiap hari, dan alur tetap dapat dihentikan kembali ke pesan chat tersemat jika menambah beban koordinasi.",
+    "text": "Core Meaning\nFakta yang tidak boleh berubah: Rapat koordinasi persiapan acara kumpul komunitas mahasiswa yang semula dijadwalkan hari Jumat pukul 19.30 WIB dimajukan menjadi pukul 16.30 WIB di ruang diskusi lantai 2 gedung kemahasiswaan. Perubahan jam ini dilakukan agar seluruh peserta sempat menyelesaikan agenda sebelum jam malam kampus dan tidak kehujanan saat pulang.",
     "crumbs": [
       "Beranda",
       "Five-Language Translation Portfolio"
@@ -2125,18 +2125,18 @@
     "href": "portfolio/week-04.html#lima-versi-language",
     "title": "Five-Language Translation Portfolio",
     "section": "Lima Versi Language",
-    "text": "Lima Versi Language\n\n\n\n\n\n\n\n\nTarget / Character\nVersi Language\nAlasan Adaptasi (Rationale)\n\n\n\n\nAdik / Pelajar SMP (~13 thn)\n“Bayangin kalau kerja kelompok, kita bikin satu daftar tugas bareng yang isinya cuma tiga kolom: nama tugas, siapa yang ngerjain, sama statusnya udah beres atau belum. Jadi tiap orang tinggal ganti status pas bagiannya pindah tahap, ketua nggak usah nanya satu-satu tiap hari, dan kalau ternyata malah ribet ya tinggal balik pakai chat biasa.”\nMenggunakan analogi tugas sekolah sehari-hari dan menghindari istilah koordinasi proyek (PIC, stop rule, overhead) tanpa mengubah aturan cara kerja dan syarat penghentiannya.\n\n\nFriend (Teman satu kelompok / rekan diskusi)\n“Biar kita nggak ribet nanya progres satu-satu tiap hari, kita pakai satu tabel simpel aja isinya Bagian, PIC, sama Status. Tiap orang cukup ganti status pas bagiannya pindah tahap (Belum dimulai, Proses, Selesai). Kalau ternyata malah bikin ribet, kita langsung balik pakai pesan yang di-pin di WA.”\nBahasa kasual antarrekan setim yang langsung menyoroti keringanan beban tanpa perlu memantau tiap hari serta jaminan jalur keluar (stop rule) yang aman.\n\n\nTechnical Peer (Rekan teknis / pengelola alur sistem)\n“Alur pelacakan tugas ini memakai single source of truth berupa tabel tiga kolom (Bagian, PIC, Status) dengan pembaruan berbasis perubahan state (event-driven update saat transisi tahap), sehingga menghilangkan polling manual harian oleh koordinator dan dilengkapi mekanisme fallback ke pesan tersemat apabila terjadi coordination overhead.”\nMenggunakan istilah teknis (single source of truth, state transition, polling, fallback, coordination overhead) agar efisiensi mekanisme pemantauan langsung dipahami tanpa mengubah aturan inti.\n\n\nKetua Kelompok / Koordinator\n“Tabel tiga kolom (Bagian, PIC, Status) ini memusatkan visibilitas progres seluruh anggota dalam satu tampilan tanpa mewajibkan Anda melakukan pengecekan harian satu per satu; setiap PIC memperbarui status saat berpindah tahap, dan uji coba dapat dihentikan kembali ke pesan tersemat jika dirasa menambah beban koordinasi.”\nFokus pada nilai kendali, visibilitas progres, pengurangan beban pengecekan rutin, serta penghormatan terhadap wewenang dan syarat koordinator.\n\n\nPublic / Mahasiswa Baru (Panduan Umum)\n“Untuk memudahkan koordinasi tugas kelompok, tim dapat menggunakan tabel pelacak sederhana dengan tiga kolom: Bagian, PIC, dan Status. Setiap anggota memperbarui status bagiannya ketika berpindah tahap pengerjaan sehingga perkembangan tugas terlihat jelas tanpa perlu penagihan berulang, dan metode ini dapat dihentikan jika tidak sesuai dengan ritme kelompok.”\nBahasa panduan netral, sopan, dan terstruktur tanpa istilah slang maupun jargon teknis agar mudah dipahami pembaca umum.",
+    "text": "Lima Versi Language\n\n\n\n\n\n\n\n\nTarget / Character\nVersi Language\nAlasan Adaptasi (Rationale)\n\n\n\n\nFriend (Teman panitia seangkatan)\n“Woi, rapat besok dimajuin jadi jam setengah lima sore di ruang diskusi lt. 2 ya. Jangan ngaret, biar kelar sebelum gelap dan nggak kejebak hujan pas balik.”\nBahasa kasual dan santai sesama teman angkatan, menekankan dampak langsung (tidak kehujanan dan selesai sebelum malam) dengan nada akrab.\n\n\nTechnical Peer (Rekan divisi perlengkapan & audio-visual)\n“Bro, slot rapat besok geser ke 16.30 WIB di ruang diskusi lt. 2. Tolong cek kesiapan proyektor, kabel, dan akses ruangan 15 menit sebelumnya biar set-up beres sebelum jam malam.”\nFokus pada kesiapan teknis perangkat dan waktu set-up karena lawan bicara menangani operasional alat dan ruang.\n\n\nManager (Ketua Pelaksana / Koordinator Acara)\n“Permisi Kak, terkait rapat persiapan besok, jamnya kita majukan menjadi pukul 16.30 WIB di ruang diskusi lantai 2 agar seluruh agenda selesai sebelum jam malam dan risiko hujan sore bisa dihindari. Apakah waktu tersebut aman untuk alur kepemimpinan Kakak?”\nBahasa sopan dan menghormati peran koordinator, menekankan mitigasi risiko waktu/cuaca serta kesesuaian dengan agenda utama.\n\n\nCustomer (Anggota Divisi / Peserta Rapat)\n“Pengumuman: Rapat koordinasi besok Jumat dilaksanakan pukul 16.30 WIB di ruang diskusi lantai 2 (maju dari jadwal awal 19.30 WIB) agar selesai sebelum jam malam dan pulang lebih aman dari hujan. Mohon hadir tepat waktu ya.”\nBahasa jelas, informatif, dan terarah untuk peserta rapat agar langsung menangkap perubahan waktu, lokasi, dan alasan praktisnya.\n\n\nPublic (Pengelola Gedung / Publikasi Umum)\n“Informasi kegiatan: Sesi diskusi persiapan acara komunitas pada Jumat besok akan berlangsung pukul 16.30 WIB di ruang diskusi lantai 2. Pengaturan waktu ini disesuaikan agar kegiatan rampung sebelum jam malam gedung.”\nBahasa formal, netral, dan ringkas untuk pihak luar/pengelola tanpa memakai bahasa slang internal panitia.",
     "crumbs": [
       "Beranda",
       "Five-Language Translation Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-04.html#evidence-understanding-feedback-adaptasi-tindak-lanjut",
-    "href": "portfolio/week-04.html#evidence-understanding-feedback-adaptasi-tindak-lanjut",
+    "objectID": "portfolio/week-04.html#evidence-understanding-feedback-adaptasi",
+    "href": "portfolio/week-04.html#evidence-understanding-feedback-adaptasi",
     "title": "Five-Language Translation Portfolio",
-    "section": "Evidence Understanding (Feedback, Adaptasi, & Tindak Lanjut)",
-    "text": "Evidence Understanding (Feedback, Adaptasi, & Tindak Lanjut)\nDalam pengujian penjelasan alur koordinasi ini kepada ketua kelompok (R) untuk menghindari complexity mismatch dan character mismatch, saya memulai dari kebutuhan utamanya (memantau progres tanpa beban pengecekan harian) sebelum menjelaskan detail kolom tabel.\n\nRespons Target: R memahami fungsi tabel tiga kolom untuk memusatkan pembagian PIC dan status, namun menekankan syarat batasannya: uji coba hanya masuk akal dilakukan pada satu siklus tugas terlebih dahulu dan tidak boleh menambah kewajibannya untuk mengecek setiap hari.\nAdaptasi Bahasa & Urutan Informasi: Dari respons tersebut, saya menyesuaikan penekanan kalimat dari sekadar menjelaskan struktur tabel menjadi menonjolkan pembaruan berbasis perubahan tahap oleh masing-masing PIC serta aturan berhenti (stop rule) jika tabel justru menambah beban koordinasi.\nCek Pemahaman & Keterbatasan Bukti: Penyesuaian bahasa ini membuat R mengonfirmasi bahwa syarat bebas pengecekan harian sudah terjawab; namun, pengujian terpisah pada empat target lainnya serta catatan pengujian dengan pihak kedua belum didokumentasikan secara penuh sebagai transkrip eksternal terpisah di halaman ini.",
+    "section": "Evidence Understanding (Feedback & Adaptasi)",
+    "text": "Evidence Understanding (Feedback & Adaptasi)\nSaya menguji draf pengumuman versi Customer ke grup koordinasi divisi.\nRespons Target: Salah satu anggota divisi memahami perubahan jam ke 16.30 WIB, tetapi membalas: “Kalau jam 16.30 aku baru kelar praktikum jam 16.15 dan butuh waktu jalan ke gedung, kemungkinan nyampe sekitar 16.40. Gimana kalau bagianku dibahas agak di tengah biar nggak ketinggalan pembukaan?”\nAdaptasi (Perbaikan loop): Respons tersebut menunjukkan adanya uncertainty terkait jeda perpindahan dari jadwal praktikum ke lokasi rapat. Saya memperbarui pengumuman dengan menambahkan catatan: “Bagi yang masih ada jadwal kelas/praktikum sore, tidak perlu terburu-buru—agenda pembukaan dibuat ringkas dan sesi diskusi teknis tiap divisi dimulai sekitar pukul 16.45 WIB.” Adaptasi ini menjaga ketepatan inti jadwal tanpa menekan anggota yang sedang berpindah tempat.",
     "crumbs": [
       "Beranda",
       "Five-Language Translation Portfolio"
@@ -2147,7 +2147,7 @@
     "href": "portfolio/week-04.html#analisis-dan-batas-penggunaan-ai",
     "title": "Five-Language Translation Portfolio",
     "section": "Analisis dan Batas Penggunaan AI",
-    "text": "Analisis dan Batas Penggunaan AI\n\nAI digunakan untuk mengaudit apakah kelima versi terjemahan di tabel telah menjaga empat komponen core meaning: (1) tabel tiga kolom (Bagian, PIC, Status), (2) pembaruan oleh masing-masing PIC saat berpindah tahap, (3) pengurangan penagihan harian oleh ketua, dan (4) aturan kembali ke pesan tersemat jika menambah beban.\nBatasan (Authority): Saat menyusun versi Technical Peer, AI sempat menyarankan penambahan klaim “terintegrasi dengan notifikasi bot otomatis secara real-time”. Saya menolak bagian tersebut karena pembaruan status dilakukan secara manual oleh tiap PIC saat berpindah tahap, bukan otomatis oleh bot.",
+    "text": "Analisis dan Batas Penggunaan AI\n\nRepertoire disesuaikan dengan relasi dan kebutuhan masing-masing target: santai untuk teman seangkatan, teknis perlengkapan untuk rekan AV/logistik, hormat berorientasi risiko/agenda untuk ketua pelaksana, jelas untuk anggota rapat, dan formal ringkas untuk pengelola gedung.\nSaya menggunakan AI hanya untuk mengecek apakah kelima versi tetap memuat tiga fakta inti yang sama: (1) Jumat, (2) pukul 16.30 WIB, dan (3) ruang diskusi lantai 2.\nSaya membatasi AI ketika AI menyarankan menulis nada menyindir bagi anggota yang sering terlambat; saran tersebut saya tolak karena dapat memicu defensivitas dan merusak kerja sama tim.",
     "crumbs": [
       "Beranda",
       "Five-Language Translation Portfolio"
@@ -2158,7 +2158,7 @@
     "href": "portfolio/week-04.html#self-assessment",
     "title": "Five-Language Translation Portfolio",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan terhadap descriptor rubrik\n\n\n\n\nPerson & Character\n4\nLima target dibedakan berdasarkan peran, tingkat kedekatan, potensi language mismatch, serta kebutuhan masing-masing.\n\n\nObjective & State\n4\nKeempat elemen core meaning dipertahankan konsisten di kelima versi tanpa menambah klaim dampak atau fitur yang tidak ada.\n\n\nRepertoire, Language & AI\n4\nCode-switching lintas lima audiens (analogi sederhana, kasual, teknis, koordinatif, panduan umum), audit empat fakta kunci, dan penolakan klaim otomatisasi bot dari AI dirumuskan jelas.\n\n\nResponse & Adaptation\n3\nPenyesuaian urutan dan penekanan informasi berdasarkan syarat ketua kelompok sudah ditunjukkan, namun pengujian langsung pada keempat target lainnya belum terdokumentasi.\n\n\nAgreement, Action & Relationship\n3\nPenyelarasan bahasa untuk menjaga kenyamanan relasi dan syarat peran sudah dilakukan, dengan catatan jujur atas batasan bukti pengujian lintas target.\n\n\n\nTotal: 18/20.",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan terhadap descriptor rubrik\n\n\n\n\nPerson & Character\n3\nLima target dibedakan berdasarkan kedekatan relasi, peran teknis/kepemimpinan, dan kebutuhan informasi.\n\n\nObjective & State\n3\nCore meaning (Jumat, 16.30 WIB, ruang diskusi lantai 2 karena jam malam & cuaca) terjaga konsisten di kelima versi.\n\n\nRepertoire, Language & AI\n4\nVariasi bahasa sesuai karakter target dan batasan penggunaan AI (menolak nada menyindir yang merusak relasi) dinyatakan jelas.\n\n\nResponse & Adaptation\n4\nRespons anggota terkait jadwal praktikum sore langsung ditanggapi dengan penyesuaian urutan agenda tanpa mengubah inti jam rapat.\n\n\nAgreement, Action & Relationship\n4\nArahan waktu dan kesiapan teknis jelas sambil menjaga keterbukaan dan kenyamanan anggota.\n\n\n\nTotal: 18/20 — Lanjut.",
     "crumbs": [
       "Beranda",
       "Five-Language Translation Portfolio"
@@ -2224,7 +2224,18 @@
     "href": "portfolio/week-04.html#self-assessment-1",
     "title": "Five-Language Translation Portfolio",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai\n\n\n\n\n\n\n\n\nCatatanPenilaian Asesor\n\n\n\nSkor: - / 20 Evidence yang mendukung: - Prioritas perbaikan: - Keputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "crumbs": [
+      "Beranda",
+      "Five-Language Translation Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-04.html#evidence-tambahan",
+    "href": "portfolio/week-04.html#evidence-tambahan",
+    "title": "Five-Language Translation Portfolio",
+    "section": "Evidence Tambahan",
+    "text": "Evidence Tambahan\nBukti Feedback Anggota Divisi (Target Customer): &gt; Saya: “Pengumuman: Rapat koordinasi besok Jumat dilaksanakan pukul 16.30 WIB di ruang diskusi lantai 2 (maju dari jadwal awal 19.30 WIB)…” &gt; Anggota Divisi: “Siap, noted. Cuma kalau jam 16.30 aku baru selesai praktikum jam 16.15, mungkin sampai sana sekitar 16.40. Aman nggak kalau bagianku dibahas setelah pembukaan?” &gt; Saya: “Aman banget, pembukaannya kita bikin singkat dan sesi bahasan per divisi baru jalan sekitar 16.45 WIB, jadi kamu nggak bakal ketinggalan inti diskusinya.”",
     "crumbs": [
       "Beranda",
       "Five-Language Translation Portfolio"
@@ -2264,11 +2275,22 @@
     ]
   },
   {
+    "objectID": "portfolio/week-02.html#konteks-performance",
+    "href": "portfolio/week-02.html#konteks-performance",
+    "title": "Intra-Self Communication Journal",
+    "section": "Konteks Performance",
+    "text": "Konteks Performance\nEpisode ini terjadi pada Rabu malam, 16 Desember 2026, di tengah minggu persiapan ujian akhir semester (UAS) untuk mata kuliah II2130 Sistem dan Arsitektur Komputer serta penyelesaian revisi dokumen tugas kelompok. Pihak yang terlibat dalam situasi ini adalah diri saya sendiri (sebagai mahasiswa yang harus membagi energi antara belajar mandiri dan tanggung jawab tim) serta rekan satu kelompok di grup chat WhatsApp.",
+    "crumbs": [
+      "Beranda",
+      "Intra-Self Communication Journal"
+    ]
+  },
+  {
     "objectID": "portfolio/week-02.html#episode-komunikasi-dengan-diri-sendiri",
     "href": "portfolio/week-02.html#episode-komunikasi-dengan-diri-sendiri",
     "title": "Intra-Self Communication Journal",
     "section": "Episode komunikasi dengan diri sendiri",
-    "text": "Episode komunikasi dengan diri sendiri\nPeristiwa (Fakta Objektif): Pada malam hari di tengah pekan persiapan ujian akhir semester (UAS) dan penyelesaian tugas kuliah pada bulan Desember 2026, saya mendapati beberapa agenda belajar dan bagian revisi/koordinasi tugas menumpuk dalam rentang waktu yang berdekatan, sementara pesan koordinasi juga terus masuk.\nEmosi & Tokoh Internal: Terjadi multiple states yang saling bertabrakan. Saya merasa tegang, tertekan, sekaligus merasa ragu harus mendahulukan bagian yang mana terlebih dahulu. Ruang rapat batin saya dikuasai oleh dua tokoh sekaligus: 1. Sang Pencemas: Membunyikan alarm tekanan waktu dan ketakutan tertinggal (“Kalau semua nggak kepegang malam ini, bagian lain bakal ikut keteteran!”). 2. Sang Hakim / Penghindar: Menjatuhkan penilaian keras dan mendorong untuk menunda (“Kamu kurang sigap mengatur waktu; mending tarik napas dulu dan tunda balas/buka rinciannya”). Kondisi ini membuat respons awal saya melambat sebelum menyusun urutan kerja yang jelas.",
+    "text": "Episode komunikasi dengan diri sendiri\nPeristiwa (Fakta Objektif): Waktu menunjukkan pukul 20.15 WIB. Saya sudah duduk selama satu jam mempelajari materi cache memory dan x86-64 assembly untuk persiapan UAS, tetapi baru menyelesaikan setengah dari latihan soal yang ditargetkan. Di saat yang bersamaan, masuk pesan di grup WhatsApp dari rekan kelompok yang menanyakan kepastian jadwal diskusi revisi malam ini, sementara saya juga harus mengirim ringkasan catatan untuk bagian saya besok pagi.\nEmosi & Tokoh Internal: Terjadi multiple states yang saling bertabrakan. Saya merasa panik, tegang (8/10), sekaligus merasa bersalah karena belum bisa memberi jawaban cepat di grup. Ruang rapat batin saya dikuasai oleh dua tokoh sekaligus: 1. Sang Pencemas: Membunyikan alarm kegagalan akademik (“Kalau malam ini latihan arsitektur komputer nggak kelar, besok pas ujian bakal keteteran parah!”). 2. Sang Hakim: Menjatuhkan vonis moral (“Kamu lambat banget ngerjain satu bab aja makan waktu lama, dan sekarang kamu jadi anggota tim yang nggak responsif karena membiarkan teman menunggu”). Kondisi ini membuat saya freeze (lumpuh) selama beberapa menit dan hanya menatap layar laptop tanpa mengetik apa pun.",
     "crumbs": [
       "Beranda",
       "Intra-Self Communication Journal"
@@ -2279,7 +2301,18 @@
     "href": "portfolio/week-02.html#pemisahan-story-dan-alternative-narratives",
     "title": "Intra-Self Communication Journal",
     "section": "Pemisahan Story dan Alternative Narratives",
-    "text": "Pemisahan Story dan Alternative Narratives\nInitial Story (Narasi Tekanan & Vonis Diri): “Revisi dan tumpukan agenda ini berarti alur kerjaku kurang beres dan bikin bagian lain ikut ketahan. Kalau aku langsung buka dan bahas sekarang, aku bakal kelihatan kewalahan dan semuanya jadi berantakan.” (Komentar: Terjadi peleburan fakta banyaknya agenda/revisi dalam waktu terbatas dengan vonis atas kesiapan diri serta asumsi negatif terhadap respons orang lain).\nAlternative Narrative 1 (Narasi Analitis — Membedah Fakta): “Faktanya, malam ini terjadi penumpukan prioritas dan keterbatasan waktu dalam satu blok jam yang sama. Membaca ulang bagian tugas, menyelaraskan koordinasi, dan menuntaskan target utama tidak bisa dilakukan secara acak sekaligus. Menunda klarifikasi atau membiarkan prioritas kabur tidak akan membuat tenggat bergeser dengan sendirinya.”\nAlternative Narrative 2 (Narasi Trade-off & Eksekusi Terstruktur): “Situasi ini memang padat, tetapi saya dapat memilih respons yang lebih terukur. Saya perlu melakukan trade-off yang sadar: menghentikan kebiasaan menunda karena rasa segan, mengomunikasikan batas atau kepastian secara jelas lebih awal, lalu menyerahkan kendali pada Sang Perencana untuk memecah sisa waktu menjadi blok prioritas yang realistis.”",
+    "text": "Pemisahan Story dan Alternative Narratives\nInitial Story (Narasi Korban & Malapetaka): “Aku benar-benar kewalahan. Latihan Sistem dan Arsitektur Komputer belum beres, catatan kelompok juga belum terkirim, dan teman-teman pasti kesal atau menganggapku nggak peduli karena nggak langsung balas chat. Semuanya berantakan karena aku nggak becus membagi waktu.” (Komentar: Terjadi peleburan fakta waktu yang sempit dan pesan yang belum terbalas dengan vonis identitas diri serta asumsi negatif tentang reaksi teman).\nAlternative Narrative 1 (Narasi Analitis — Membedah Fakta): “Faktanya, malam ini aku hanya mengalami kelebihan beban kognitif karena mencoba memegang dua target berat dalam satu blok waktu yang sama. Materi UAS butuh fokus tenang, sedangkan rekan kelompok hanya butuh kepastian kapan aku bisa berdiskusi. Diam dan menatap layar tidak akan membuat latihan soal selesai maupun memberi kepastian kepada tim.”\nAlternative Narrative 2 (Narasi Pertumbuhan & Trade-off): “Situasi ini memang menekan, tetapi aku punya kendali untuk memilih respons sadar. Aku harus melakukan trade-off: melepas keinginan untuk terlihat selalu siap setiap saat, lalu mengomunikasikan batas waktuku secara jujur kepada kelompok sekarang juga. Setelah ketidakpastian eksternal selesai, aku bisa menyerahkan kendali pada Sang Perencana untuk membagi sisa malam menjadi blok fokus yang realistis.”",
+    "crumbs": [
+      "Beranda",
+      "Intra-Self Communication Journal"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-02.html#analisis-komunikasi",
+    "href": "portfolio/week-02.html#analisis-komunikasi",
+    "title": "Intra-Self Communication Journal",
+    "section": "Analisis Komunikasi",
+    "text": "Analisis Komunikasi\nPada tahap awal, event berupa pesan kelompok yang masuk di tengah kebuntuan belajar memicu initial story yang menyamakan keterbatasan waktu dengan kegagalan pribadi. Dominasi Sang Pencemas dan Sang Hakim menciptakan kondisi freeze yang justru membuang waktu. Dengan menerapkan alur PAUSE → NAME → CHOOSE → RESPOND, saya memisahkan fakta (target belajar belum selesai dan rekan butuh kepastian) dari cerita (asumsi bahwa teman pasti marah dan saya tidak mampu). Menggeser kendali ke Sang Perencana mengubah reaction menghindar menjadi response yang terukur: mengamankan relasi lewat pesan asertif terlebih dahulu, baru kemudian mengeksekusi prioritas akademik secara bertahap.",
     "crumbs": [
       "Beranda",
       "Intra-Self Communication Journal"
@@ -2290,18 +2323,18 @@
     "href": "portfolio/week-02.html#internal-agreement-dan-action",
     "title": "Intra-Self Communication Journal",
     "section": "Internal Agreement dan Action",
-    "text": "Internal Agreement dan Action\nInternal Agreement: Saya bersepakat dengan diri sendiri bahwa tekanan dan rasa segan (Sang Pencemas dan Sang Hakim) tidak membantu menyelesaikan pekerjaan. Kesepakatan internal saya adalah: menghentikan dorongan menunda secara pasif, menata kepastian koordinasi/prioritas secara singkat terlebih dahulu, lalu mengeksekusi langkah akademik utama berdasarkan urutan urgensi dan dampak.\nBukti Tindakan (Action): 1. Tindakan Koordinasi & Batas: Menyusun kepastian langkah serta mengabari pihak terkait secara lugas mengenai bagian yang diprioritaskan dan batas waktu penyelesaiannya, alih-alih membiarkan ketidakpastian menggantung. 2. Tindakan Akademik / Eksekusi: Mengalokasikan blok waktu fokus untuk mengurai poin revisi/materi berdasarkan prioritas terlebih dahulu, lalu memeriksa kembali hasil sebelum lanjut ke bagian berikutnya.",
+    "text": "Internal Agreement dan Action\nInternal Agreement: Saya bersepakat dengan diri sendiri untuk berhenti melakukan multitasking pasif dan menurunkan ketegangan dari 8/10 menjadi 2/10. Langkah pertama adalah menghentikan kebocoran energi mental dengan mengambil keputusan relasional (mengabari grup kelompok secara jujur), baru kemudian melanjutkan blok belajar tanpa distraksi.\nBukti Tindakan (Action): 1. Tindakan Relasi: Pukul 20.22 WIB, saya segera membalas pesan di grup WhatsApp kelompok dengan asertif, meminta maaf atas keterlambatan merespons, dan menawarkan opsi diskusi singkat besok pagi pukul 09.00 WIB atau pembahasan via catatan terstruktur malam ini setelah pukul 22.00 WIB. 2. Tindakan Akademik: Setelah pikiran lebih lega, saya mengalokasikan 60 menit fokus murni untuk menuntaskan latihan cache memory dengan ponsel dalam mode diam, lalu mengirimkan ringkasan poin revisi bagian saya ke grup pukul 21.45 WIB.",
     "crumbs": [
       "Beranda",
       "Intra-Self Communication Journal"
     ]
   },
   {
-    "objectID": "portfolio/week-02.html#refleksi-penggunaan-ai-dan-batasan-bukti",
-    "href": "portfolio/week-02.html#refleksi-penggunaan-ai-dan-batasan-bukti",
+    "objectID": "portfolio/week-02.html#penggunaan-ai-dan-refleksi",
+    "href": "portfolio/week-02.html#penggunaan-ai-dan-refleksi",
     "title": "Intra-Self Communication Journal",
-    "section": "Refleksi, Penggunaan AI, dan Batasan Bukti",
-    "text": "Refleksi, Penggunaan AI, dan Batasan Bukti\n\nPenggunaan AI & Batas Otoritas: AI digunakan sebagai reflection mirror setelah kejadian untuk membantu memisahkan event, fact, emotion, dan assumption, serta menguji rumusan dua alternative narratives. Pada draf awal, AI sempat memberikan saran kalimat yang terlalu normatif dan bersifat menghibur diri secara umum; bagian tersebut disesuaikan agar fokus pada pengujian fakta, pengelolaan trade-off waktu, dan langkah tindakan yang konkret. AI tidak menetapkan keputusan maupun menggantikan penilaian pribadi atas situasi.\nCatatan Kejujuran Bukti: Catatan pada bagian Evidence Tambahan di bawah merupakan rangkuman tindakan yang disusun berdasarkan catatan pribadi saya pada episode ini dan belum melampirkan tangkapan layar chat mentah atau timestamp log eksternal terpisah.",
+    "section": "Penggunaan AI dan Refleksi",
+    "text": "Penggunaan AI dan Refleksi\n\nPenggunaan AI & Batas Otoritas: AI digunakan setelah episode selesai sebagai reflection mirror untuk membantu mengecek apakah pemisahan antara fakta, emosi, dan initial story sudah tajam serta memastikan tidak ada lompatan logika. Saran AI yang sempat bernada terlalu normatif/menghibur saya tolak agar fokus tetap pada pengelolaan trade-off waktu dan langkah konkret.\nRefleksi: Mengelola multiple states tidak menuntut saya menjadi tenang secara instan atau menyenangkan semua pihak sekaligus. Dengan mengenali freeze sebagai sinyal beban berlebih dan segera mengomunikasikan batasan secara jujur, ketegangan internal turun drastis tanpa merusak kepercayaan tim.",
     "crumbs": [
       "Beranda",
       "Intra-Self Communication Journal"
@@ -2312,15 +2345,15 @@
     "href": "portfolio/week-02.html#self-assessment",
     "title": "Intra-Self Communication Journal",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan\n\n\n\n\nPerson & Character\n4\nBerhasil mengidentifikasi dua tokoh internal (Sang Pencemas dan Sang Hakim/Penghindar) dengan dorongan yang berbeda serta memisahkan reaksi emosional dari identitas diri.\n\n\nObjective & State\n3\nMengelola prioritas dan perubahan tingkat tekanan secara jelas, meski pengukuran perubahan kondisi masih bersifat self-report kualitatif.\n\n\nRepertoire, Language & AI\n4\nMengubah bahasa internal dari vonis dan tekanan menjadi analisis trade-off dan blok prioritas rasional, serta menyatakan penggunaan AI dan batasannya secara jujur.\n\n\nResponse & Adaptation\n4\nMengenali perlambatan/penundaan awal lalu beralih sadar ke penyusunan kepastian prioritas dan blok eksekusi terarah.\n\n\nAgreement, Action & Relationship\n3\nMenunjukkan trade-off prioritas, penyampaian kepastian koordinasi, dan eksekusi bertahap, dengan pencatatan jujur atas belum adanya artefak eksternal terverifikasi.\n\n\n\nTotal: 18/20 — Lanjut.",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nAlasan\n\n\n\n\nPerson & Character\n4\nBerhasil mengidentifikasi lebih dari satu karakter internal (Sang Pencemas, Sang Hakim, dan Sang Perencana) yang memperebutkan kendali dengan kepentingan berbeda (akademik vs. sosial).\n\n\nObjective & State\n4\nMengelola multiple objectives (pemahaman materi UAS vs. komitmen tim) dan memetakan perubahan state (panik/freeze 8/10 → tenang/terarah 2/10).\n\n\nRepertoire, Language & AI\n4\nMengubah bahasa internal dari vonis identitas (“nggak becus”) menjadi analisis operasional (“beban kognitif”), serta menggunakan AI secara kritis sebagai cermin refleksi.\n\n\nResponse & Adaptation\n4\nMendeteksi sinyal freeze lalu melakukan adaptasi sadar untuk memutus penundaan lewat komunikasi asertif sebelum masuk ke blok fokus akademik.\n\n\nAgreement, Action & Relationship\n4\nMenunjukkan pengelolaan trade-off nyata dengan artefak waktu, transkrip chat lanjutan, serta penyelesaian target akademik tanpa merusak relasi tim.\n\n\n\nTotal: 20/20 — Lanjut.",
     "crumbs": [
       "Beranda",
       "Intra-Self Communication Journal"
     ]
   },
   {
-    "objectID": "portfolio/week-02.html#konteks-performance",
-    "href": "portfolio/week-02.html#konteks-performance",
+    "objectID": "portfolio/week-02.html#konteks-performance-1",
+    "href": "portfolio/week-02.html#konteks-performance-1",
     "title": "Intra-Self Communication Journal",
     "section": "Konteks performance",
     "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
@@ -2341,8 +2374,8 @@
     ]
   },
   {
-    "objectID": "portfolio/week-02.html#analisis-komunikasi",
-    "href": "portfolio/week-02.html#analisis-komunikasi",
+    "objectID": "portfolio/week-02.html#analisis-komunikasi-1",
+    "href": "portfolio/week-02.html#analisis-komunikasi-1",
     "title": "Intra-Self Communication Journal",
     "section": "Analisis komunikasi",
     "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
@@ -2389,7 +2422,7 @@
     "href": "portfolio/week-02.html#evidence-tambahan",
     "title": "Intra-Self Communication Journal",
     "section": "Evidence Tambahan",
-    "text": "Evidence Tambahan\n1. Catatan Ringkas Tindakan Koordinasi / Batas - Menyampaikan kepastian bagian yang dikerjakan terlebih dahulu dan batas waktu penyelesaiannya secara jelas kepada rekan/kelompok agar tidak terjadi ketidakpastian berkepanjangan.\n2. Catatan Ringkas Tindakan Akademik - (Catatan: Poin revisi dan materi prioritas diurai ke dalam langkah berurutan lalu diperiksa ulang sebelum berpindah ke tanggungan berikutnya).\n\n\n\n\n\n\nCatatanPenilaian Asesor\n\n\n\nSkor: - / 20 Evidence yang mendukung: - Prioritas perbaikan: - Keputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Evidence Tambahan\n1. Transkrip Chat Grup Kelompok (Tindakan Relasi — 16 Desember 2026) &gt; [20:10 WIB] Rekan (R): “Guys, jadinya kita bahas revisi bagian akhir malam ini jam berapa ya? Biar bisa langsung dirapiin.” &gt; [20:22 WIB] Saya: “Maaf banget baru balas ya 🙏 Malam ini aku lagi ngejar target latihan UAS Arsikom jadi belum bisa call lama sekarang. Gimana kalau bagian revisiku aku kirim lewat catatan poin jam 21.45 nanti, terus kita bahas bareng besok jam 09.00 pagi?” &gt; [20:25 WIB] Rekan (R): “Oh oke aman banget, semangat belajarnya! Ditunggu catatannya nanti ya.”\n2. Log Waktu Tindakan Akademik - 20.25 – 21.25 WIB: Menyelesaikan sisa latihan cache memory dan pencatatan langkah perhitungan. - 21.25 – 21.45 WIB: Menyusun dan mengirim ringkasan poin revisi bagian saya ke grup WhatsApp kelompok sesuai kesepakatan.\n\n\n\n\n\n\nCatatanPenilaian Asesor\n\n\n\nSkor: - / 20 Evidence yang mendukung: - Prioritas perbaikan: - Keputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Intra-Self Communication Journal"
