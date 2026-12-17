@@ -2,87 +2,112 @@
 title: "Capstone Performance Portfolio"
 week: 15
 status: "Selesai"
-self_score: "18/20"
+self_score: "19/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Mengintegrasikan *person*, *character*, *objective*, TAIDA, *negotiation*, *relationship*, dan *AI judgment* dalam satu *closed-loop communication performance* yang menjaga keseimbangan antara *action* dan *relationship* serta mengakui batas bukti secara jujur.
+Mengintegrasikan pemahaman *person*, *character*, *objective*, *state*, *repertoire*, *language*, *response*, *agreement*, *action*, *relationship*, dan *AI judgment* dalam satu performa komunikasi terpadu.
 
-## Evidence wajib
+---
 
-- *Person/character/state map* dan *performance plan*.
-- Catatan *decisive adaptation*, *observer feedback*, serta *replay* perbaikan bahasa.
-- *Agreement/action* atau *specific disagreement*, *relationship outcome*, *AI critique*, refleksi, dan *self-assessment*.
+## Person, Character, dan Performance Plan
 
-{{< include ../includes/evidence-template.md >}}
+**Konteks Pertemuan Capstone (Rapat Evaluasi Akhir Pilot & Transisi Kepemilikan):**  
+Setelah menjalani satu siklus uji coba alur pemantauan progres berbasis tabel tiga kolom (`Bagian`, `PIC`, `Status`) dengan *checkpoint* H-1 dan *stop rule* kembali ke pesan tersemat (Minggu 10–14), saya mempertemukan empat perwakilan utama dalam tim dan alur kerja untuk menentukan keberlanjutan sistem menjelang masa akhir semester: lanjut dipertahankan terbatas, dimodifikasi, atau dikembalikan ke pesan tersemat.
 
-## Person, character, dan performance plan
+| Person & Peran | Character & Authority | Objective & Hidden Concern | Initial State (TAIDA) |
+|---|---|---|---|
+| **Raka** *(Koordinator Kelompok)* | Penyelaras urutan bagian dan kesiapan pengumpulan; berwenang atas penyelarasan jadwal internal. | Menjaga progres seluruh bagian terpantau tanpa menagih satu per satu setiap hari, namun khawatir beban pembaruan menumpuk saat jadwal ujian makin padat. | **Desire bersyarat** *(Merasa terbantu saat evaluasi H-1, tetapi waspada jika pengisian tabel mulai diabaikan)* |
+| **Bagas** *(PIC Bagian Teknis/Konten)* | Pelaksana bagian inti; berwenang atas kesiapan draf bagian yang dipegangnya. | Menyelesaikan bagian utama dengan rapi dan akurat tanpa terganggu interupsi pelaporan ketika sedang meriset atau berlatih. | **Attention / Evaluatif** *(Menilai alur tabel cukup jelas, tetapi menunggu kejelasan batas waktu update sebelum H-1)* |
+| **Tari** *(PIC Bagian Data/Lampiran)* | Pelaksana bagian data dan lampiran; berwenang atas sinkronisasi tabel/lampiran bagiannya. | Menghindari pekerjaan ulang akibat perubahan struktur mendadak setelah draf bagian rujukan disusun. | **Target / Skeptis** *(Khawatir bagian data tersendat bila draf awal berubah mepet H-1)* |
+| **Nadia** *(Anggota Dukungan Beban)* | Penyeimbang beban saat ada bagian yang tertahan; sering kurang dilibatkan di awal penentuan skema. | Menjaga batas waktu belajar dan persiapan ujian sendiri agar tidak diminta menambal bagian mendadak tanpa kesepakatan awal. | **Desire tinggi** *(Ingin alur tim rapi dan adil, namun mendorong agar semua bagian terbagi jelas sejak awal tanpa tambal-sulam mendadak)* |
 
-Dalam menyelaraskan koordinasi tugas kelompok maupun persiapan ujian akhir semester (UAS) pada bulan Desember 2026, komunikasi dirancang sebagai *closed loop* yang mempertemukan peran, batas wewenang, dan kesiapan masing-masing pihak:
+- **Communicator Character (Saya):** Berperan sebagai *Facilitator & Student Researcher*—bukan pemilik permanen seluruh proses kerja tim. Fokus memfasilitasi keputusan berbasis pengalaman uji coba satu siklus dan merancang transisi kepemilikan (*handover*) agar pemantauan berjalan mandiri sesuai kebutuhan tim.
+- **Objective Pertemuan:** Menghasilkan keputusan yang *feasible* mengenai nasib alur tabel tiga kolom (lanjut terbatas, penyesuaian ringan, atau kembali ke pesan tersemat) beserta pembagian *owner* dan jadwal *review*, sambil melindungi kepentingan anggota dengan beban waktu ketat (*low-leverage/high-constraint stakeholder*).
+- **Performance Plan:** Paparan ringkas hasil satu siklus uji coba tanpa klaim berlebihan $\rightarrow$ verifikasi interpretasi bersama tiap peran $\rightarrow$ pembahasan opsi & *trade-off* $\rightarrow$ negosiasi *handover* & *specific disagreement* $\rightarrow$ penutupan eksplisit.
 
-- **Character:** Hadir sebagai **rekan tim / fasilitator koordinasi** yang menjaga kejelasan alur kerja tanpa memaksakan aturan kaku maupun mengambil alih tanggung jawab anggota lain.
-- **Initial multi-states:** Koordinator/ketua kelompok (**R**) menginginkan visibilitas progres tanpa beban pengecekan rutin harian (*Attention/Interest* bersyarat); PIC bagian (**A**, **D**) melihat manfaat kejelasan tahap asal pembaruan tetap ringan (*Target/Interest*); dan kebutuhan penyelesaian tugas/UAS menuntut alur yang realistis tanpa menambah *overhead*.
-- **Objective:** Menghasilkan kesepakatan kerja yang operasional—mencakup *owner*, *deadline* pemeriksaan H-1, *stop rule*, *review*, dan pencatatan *dissent*—sambil menjaga hubungan kerja tetap terbuka dan proporsional.
-- **Performance plan:** Menjelaskan kebutuhan dan *gap* secara ringkas $\rightarrow$ menguji *relevance* dan *trade-off* opsi $\rightarrow$ menyepakati *micro-agreement* dengan *stop rule* $\rightarrow$ melakukan pemeriksaan/evaluasi pada H-1 $\rightarrow$ meninjau ulang serta memperbaiki alur.
+---
 
-## Evidence dan decisive adaptation
+## Evidence dan Decisive Adaptation
 
-Halaman ini mencatat refleksi dan penyusunan portofolio *capstone* Minggu 15 beserta penyesuaian bahasa dan batas bukti. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
+### Ringkasan Data Pilot (Satu Siklus Tugas Kelompok, Pemantauan Tahap & Cek H-1)
+- Penagihan status berulang di grup chat berkurang karena status *Belum dimulai*, *Proses*, dan *Selesai* terlihat pada satu tabel tiga kolom menjelang sesi H-1.
+- Tercatat **2 kali kasus** status baru diperbarui menjelang malam H-1 sehingga peninjauan draf sempat molor dari jadwal siang.
+- Ditemukan **1 kali kasus** catatan tambahan ditulis di luar tabel sehingga memicu kebingungan kecil saat penyatuan draf.
 
-**Momen Decisive Adaptation:**
+### Transkrip Momen Kritis & Adaptasi
 
-> **Saya (draf awal):** “Karena alur pemantauan dengan tabel dan pembaruan bertahap sudah dirancang, pendekatan ini bisa langsung diterapkan untuk seluruh alur kerja ke depan.”  
-> **Rekan / Koordinator:** “Kalau langsung diterapkan di semua kondisi tanpa diuji dulu atau kalau malah menambah langkah baru saat jadwal padat, berisiko menambah beban.”  
-> **Saya:** “Benar, saya terlalu cepat menyamaratakan ke seluruh alur. Berarti prioritas utamanya adalah menguji pada skala kecil terlebih dahulu dengan pembaruan saat pindah tahap, evaluasi H-1, dan jalur keluar (*stop rule*) bila justru menambah beban?”  
-> **Rekan:** “Ya, kalau dibatasi satu siklus dulu dan ada opsi kembali ke chat tersemat kalau merepotkan, lebih masuk akal untuk dicoba.”
+> **Saya:** *"Dari catatan satu siklus tugas ini, tabel tiga kolom membantu melihat status per tahap saat H-1 tanpa harus nanya satu per satu tiap hari. Melihat hasil ini, kita bisa mempertimbangkan memakai pola ini secara permanen di semua tugas kelompok ke depan."*  
+> **Raka:** *"Kalau buat siklus ini sih ngebantu banget. Cuma kalau ke depannya jadwal makin padet dan anggota lupa update status sebelum H-1, aku tetap harus ngecek manual lagi dong."*  
+> **Nadia:** *"Betul, Rak. Kemarin saja ada bagian yang baru ketahuan butuh bantuan pas udah mepet. Kalau dipaksa jadi aturan permanen di semua tugas tanpa lihat beban masing-masing, takutnya malah jadi beban tambahan."*  
+> **Saya:** *"Saya terlalu cepat menyimpulkan ke penerapan permanen. Jadi kendala utamanya bukan pada format tiga kolomnya, melainkan kedisiplinan pembaruan sebelum H-1 dan penyesuaian dengan ukuran tugas ketika jadwal sedang padat?"*  
+> **Tari:** *"Iya, apalagi kalau draf awal belum jelas statusnya, bagian data/lampiran jadi ikut nunggu tanpa kepastian."*
 
-Berdasarkan *decisive adaptation* tersebut, klaim penerapan menyeluruh langsung dipersempit menjadi **uji coba terbatas satu siklus tugas dengan *stop rule* dan evaluasi H-1**.
+**Decisive Adaptation:**  
+Saya segera menghentikan pembahasan penerapan permanen ke seluruh tugas. Alih-alih mempertahankan aturan seragam tanpa syarat, alur diadaptasi menjadi **versi adaptif per siklus tugas**: menetapkan batas pembaruan status maksimal pukul 13.00 WIB pada H-1, mewajibkan seluruh catatan masuk ke satu kolom status/catatan singkat yang sama, serta mengunci *stop rule* kembali ke pesan tersemat setiap kali beban pembaruan melebihi manfaatnya.
+
+---
 
 ## Outcome
 
-- **Agreement eksplisit:**
-  1. **Scope:** Uji coba pemantauan progres pada satu siklus tugas menggunakan format tiga kolom (`Bagian`, `PIC`, `Status`).
-  2. **Ownership & Boundary:** Penyusun menyiapkan format dan akses awal; koordinator (**R**) menyelaraskan pembagian tanpa kewajiban pengecekan rutin harian; tiap PIC (**A**, **D**, **R**) memperbarui status bagian masing-masing saat berpindah tahap.
-  3. **Stop rule & Review:** Uji coba dihentikan dan dikembalikan ke pesan tersemat apabila akses bermasalah atau menambah beban koordinasi; pemeriksaan dan *review* dilakukan pada **H-1 sebelum pengumpulan**.
-- **Specific disagreement (Dissent):** Keberatan atau catatan praktis bahwa pembaruan status berpotensi tertinggal saat kesibukan tinggi atau terasa kurang praktis pada tugas singkat dicatat sebagai agenda evaluasi tanpa diabaikan.
-- **Relationship outcome:** Kesepakatan menjaga otonomi dan kapasitas kerja masing-masing pihak, menghindari penagihan harian yang melelahkan, serta menyediakan ruang keluar yang aman bila alur tidak sesuai.
-- **Catatan batasan bukti:** Uraian pada halaman ini disusun berdasarkan catatan alur koordinasi dan refleksi yang tersedia tanpa melampirkan rekaman audio/video, transkrip ekspor chat mentah, atau lembar observasi pihak ketiga terpisah pada berkas ini.
+### 1. Explicit Agreement
+- **Keputusan Pilot:** Alur tabel tiga kolom (`Bagian`, `PIC`, `Status`) dilanjutkan secara mandiri hanya pada **siklus tugas berikutnya dengan pembagian bagian yang jelas**, bukan dijadikan kewajiban kaku di semua tugas tanpa evaluasi ulang.
+- **Owner & Transisi Peran:**
+  - *Raka (Koordinator):* Menyelaraskan urutan bagian di awal siklus dan memimpin evaluasi singkat pada sesi H-1 tanpa melakukan penagihan harian rutin.
+  - *Bagas & Tari (PIC Bagian):* Memperbarui kolom *Status* (*Belum dimulai*, *Proses*, *Selesai*) setiap kali berpindah tahap dan menuntaskan pembaruan sebelum **H-1 pukul 13.00 WIB**.
+  - *Nadia (Dukungan Beban):* Menjadi mitra dukungan terukur apabila ada bagian yang berpotensi tertahan dan diinformasikan paling lambat **H-2**.
+  - *Saya:* Menyerahkan templat tabel tiga kolom yang sudah dirapikan dan panduan singkat aturan pembaruan/stop rule, lalu **selesai sebagai inisiator format** pada akhir sesi penyelarasan siklus ini.
+- **Stop Rule & Review:** Jika status pada H-1 pukul 13.00 WIB masih banyak yang belum diperbarui atau tim menilai pengisian tabel menambah kerepotan, seluruh anggota berhak menghentikan tabel dan kembali ke pesan tersemat tanpa perlu perdebatan panjang. Tinjauan bersama dijadwalkan pada evaluasi akhir siklus tugas berikutnya.
 
-## Observer feedback dan replay
+### 2. Specific Disagreement (Ketidaksepakatan yang Dicatat)
+Nadia (anggota dukungan beban) mengusulkan agar setiap bagian tugas wajib memiliki jadwal pengecekan antara pada H-3 selain H-1 agar potensi kendala terdeteksi lebih awal. Usulan ini **tidak disetujui** karena menambah titik pemantauan rutin yang berisiko memicu *reporting fatigue* bagi Bagas dan Tari yang sedang mengejar persiapan ujian. *Dissent* ini dicatat dalam catatan evaluasi sebagai opsi opsional bila sebuah tugas memiliki tingkat kompleksitas tinggi.
 
-Dalam meninjau ketepatan klaim dan pilihan bahasa, pernyataan yang menyamaratakan satu langkah uji coba menjadi jaminan hasil luas dinilai terlalu kuat tanpa bukti empiris eksternal yang memadai.
+### 3. Relationship Outcome
+Pertemuan ditutup tanpa paksaan (*zero coercion*). Raka merasa lega karena tidak dibebani peran penagih progres harian; Bagas dan Tari merasa batas waktu pembaruan H-1 pukul 13.00 WIB lebih masuk akal dibanding pelaporan harian; dan Nadia merasa batas bantuan H-2 serta *stop rule* menghormati kapasitas waktunya.
 
-**Replay perbaikan bahasa pembuka:**
-> “Pendekatan pemantauan bertahap ini bertujuan membantu melihat status bagian tugas tanpa menambah pengecekan harian, sekaligus mengakui bahwa kepraktisannya masih bergantung pada kebiasaan pembaruan tiap anggota dan kondisi tenggat. Saya ingin memastikan dulu bagian mana yang paling realistis diuji dan apa batas yang perlu kita jaga sebelum mulai.”
+---
 
-## AI critique dan reflection
+## Observer Feedback dan Replay
 
-- **AI critique:** AI digunakan sebagai *Mirror*, *Coach*, *Translator*, dan *Copilot* terbatas untuk membantu menata struktur integrasi, menguji kejelasan bahasa, dan menandai potensi lompatan klaim. Pada draf awal, AI sempat menyarankan kesimpulan yang terlalu optimistis seolah seluruh tahapan sudah tervalidasi secara eksternal; bagian tersebut disesuaikan agar tetap mencantumkan batas bukti, *dissent*, dan *stop rule* secara jujur. AI tidak menggantikan *human judgment* maupun tanggung jawab atas relasi.
-- **Refleksi akhir (Minggu 1–15):** Pelajaran utama dari keseluruhan proses komunikasi adalah memisahkan fakta dari asumsi, mengenali *character* dan *state* lawan bicara, menyesuaikan *language* tanpa kehilangan makna inti, serta menjaga keseimbangan antara *action* yang dapat dijalankan dan *relationship* yang saling menghormati. Keputusan yang baik tidak selalu menuntut kesepakatan seragam instan, melainkan kejelasan batas, kejujuran atas ketidakpastian, dan kesediaan beradaptasi berdasarkan *response* nyata.
+### Masukan Observer (Rekan Pengamat Sesi Capstone)
+- **Kekuatan Teramati:** Fasilitator peka menangkap kekhawatiran Raka dan Nadia mengenai penumpukan pembaruan menjelang H-1 serta beban aturan permanen, lalu berani menghentikan dorongan penerapan permanen di tengah sesi.
+- **Titik Perbaikan:** Pada kalimat pembuka paparan data, saya sempat terdengar menyimpulkan keberhasilan terlalu cepat sebelum meminta tanggapan pelaksana bagian, dan sempat memotong sedikit kalimat Nadia saat membahas batas waktu bantuan.
 
-## Self-assessment
+### Eksekusi Replay (3 Menit pada Momen Transisi)
+Saya mengulang momen pembukaan data dan tanggapan terhadap usulan Nadia:
+1. **Perubahan Bahasa Data:** Mengganti kalimat pembuka menjadi: *"Catatan satu siklus tugas menunjukkan tabel tiga kolom membantu melihat status per tahap saat H-1, namun muncul 2 kasus pembaruan mepet H-1 dan 1 catatan di luar tabel. Sebelum membahas langkah berikutnya, saya ingin mendengar bagaimana pengalaman Raka, Bagas, Tari, dan Nadia menjalani alur ini."*
+2. **Perubahan Respons pada Dissent:** Memberikan jeda penuh hingga Nadia selesai berbicara, memparafrasa kepentingannya (*"Jadi fokusmu adalah kejelasan kendala paling lambat H-2 supaya bantuan bisa diatur tanpa mengorbankan waktu belajar"*), lalu menjelaskan *trade-off* penambahan titik cek H-3 secara tenang tanpa menolak sepihak.
 
-| Dimensi | Skor | Alasan / Evidence Singkat |
+---
+
+## AI Critique dan Reflection
+
+### Audit & Kritik Penggunaan AI
+- **Peran AI yang Dipilih:** *Mirror* & *Coach* (sebelum pertemuan) untuk menguji potensi *blind spot* pada transisi kepemilikan (*handover*) dan merapikan struktur ringkasan aturan pembaruan.
+- **Mengapa Tidak Menggunakan Lebih Banyak AI:** Tidak menggunakan AI untuk membuat ringkasan otomatis dari catatan obrolan internal demi menjaga privasi dan konteks nuansa diskusi tim (*privacy boundary*), serta menolak saran AI untuk menambahkan papan status berlapis dengan banyak kolom dan indikator otomatis karena justru menambah *overhead* pengisian.
+- **Koreksi terhadap Output AI:** Saat diminta menyusun draf rekomendasi akhir, AI cenderung menyarankan "penerapan standar tabel tiga kolom secara permanen pada seluruh tugas kelompok berikutnya berdasarkan penurunan tanya-jawab berulang". Rekomendasi AI tersebut **ditolak** karena AI hanya melihat manfaat struktur tabel tanpa memperhitungkan kelelahan pembaruan saat jadwal ujian padat dan kebutuhan *stop rule* per siklus.
+
+### Refleksi Pribadi Semester Ini
+1. **Default lama saya:** Cenderung langsung menyusun format/sistem kerja yang rapi lalu meyakinkan orang lain dengan kepraktisannya, sambil menganggap keberatan sebagai kurangnya keteraturan tim.
+2. **Evidence perubahan saya:** Sepanjang semester ini hingga sesi Capstone, saya menyederhanakan alur menjadi tabel tiga kolom berbasis tahap dengan *stop rule* ke pesan tersemat, dan pada sesi Capstone bersedia membatalkan penerapan permanen begitu mendengar kekhawatiran beban pembaruan dan batas waktu dari rekan tim.
+3. **Character communicator yang ingin saya bangun:** Komunikator yang rendah hati secara epistemik (*epistemic humility*)—berani menguji asumsi sendiri, memperlakukan keberatan sebagai informasi desain, dan siap melepas kendali format agar alur dimiliki secara wajar oleh tim.
+4. **Satu relationship habit saya:** Selalu memeriksa pihak mana yang paling terdampak oleh perubahan alur namun paling jarang menyuarakan batasnya di awal, lalu memberi ruang bicara sebelum keputusan diambil.
+5. **Aturan pribadi saya untuk AI:** AI hanya bertindak sebagai cermin reflektif dan penguji logika sebelum interaksi; keputusan menyangkut komitmen, pengakuan kekeliruan, negosiasi batas beban, dan pemeliharaan kepercayaan harus tetap dipegang dan dipertanggungjawabkan sepenuhnya oleh manusia.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
 |---|---:|---|
-| Person & Character | 4 | Peran, batas wewenang, *multi-state* pihak terkait, dan tanggung jawab manusia vs AI dipetakan secara jelas |
-| Objective & State | 3 | *Competing objectives*, batas klaim, dan pengelolaan *uncertainty* terumuskan jelas, meski belum disertai pengukuran kuantitatif eksternal |
-| Repertoire, Language & AI | 4 | *Decisive adaptation*, *replay* pelunakan bahasa, serta koreksi atas klaim terlalu optimistis dari AI dirumuskan jelas |
-| Response & Adaptation | 4 | Keberatan terkait potensi beban tambahan langsung mengarahkan pembatasan uji coba satu siklus, evaluasi H-1, dan *stop rule* |
-| Agreement, Action & Relationship | 3 | *Owner*, *stop rule*, *dissent*, dan *review* H-1 terumuskan jelas dengan menjaga relasi kerja, namun belum dilengkapi bukti eksternal terverifikasi |
+| **Person & Character** | 4 | Memetakan empat peran beserta batas waktu dan keterikatannya, serta merancang transisi peran fasilitator keluar dari pengatur format tunggal. |
+| **Objective & State** | 4 | Mengelola ragam *state* (*Target* hingga *Desire bersyarat*), menyajikan hasil siklus uji coba beserta batasannya secara jujur tanpa klaim mutlak. |
+| **Repertoire, Language & AI** | 4 | Menerapkan *fair paraphrase*, *replay* berbasis umpan balik observer, serta mengkritik dan menolak bias rekomendasi penerapan permanen dari AI. |
+| **Response & Adaptation** | 4 | Keberatan terkait pembaruan mepet H-1 dan beban aturan permanen langsung mengubah desain menjadi batas update H-1 pukul 13.00 WIB dengan *stop rule* aktif. |
+| **Agreement, Action & Relationship** | 3 | Menghasilkan *handover agreement* yang konkret beserta *stop rule*, mencatat *specific disagreement* dengan hormat, dan menjaga kejelasan batas kerja tim. |
 
-**Total: 18/20 — Lanjut.**
-
-{{< include ../includes/evidence-template.md >}}
-
-***
-
-::: {.callout-note title="Penilaian Asesor"}
-**Skor:** - / 20
-**Evidence yang mendukung:** -
-**Prioritas perbaikan:** -
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+**Total Skor: 19/20 — Unggul.**
