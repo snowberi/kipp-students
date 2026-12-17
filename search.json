@@ -8638,7 +8638,7 @@
     "href": "portfolio/week-11.html",
     "title": "Multi-Person Negotiation Challenge",
     "section": "",
-    "text": "Memfasilitasi deliberasi multi-pihak dengan objective, constraint, authority, dan state TAIDA yang berbeda secara adil dan terbuka, merumuskan common ground spesifik, membandingkan opsi serta trade-off, dan mencapai kesepakatan tanpa false consensus[cite: 1].",
+    "text": "Memfasilitasi deliberasi multi-pihak dengan objective, constraint, authority, dan state TAIDA yang berbeda-beda secara adil, empatik, dan bermartabat hingga menghasilkan konsensus tindakan yang operasional tanpa meniadakan hak berpendapat.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -8649,95 +8649,29 @@
     "href": "portfolio/week-11.html#kompetensi-target",
     "title": "Multi-Person Negotiation Challenge",
     "section": "",
-    "text": "Memfasilitasi deliberasi multi-pihak dengan objective, constraint, authority, dan state TAIDA yang berbeda secara adil dan terbuka, merumuskan common ground spesifik, membandingkan opsi serta trade-off, dan mencapai kesepakatan tanpa false consensus[cite: 1].",
+    "text": "Memfasilitasi deliberasi multi-pihak dengan objective, constraint, authority, dan state TAIDA yang berbeda-beda secara adil, empatik, dan bermartabat hingga menghasilkan konsensus tindakan yang operasional tanpa meniadakan hak berpendapat.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#evidence-wajib",
-    "href": "portfolio/week-11.html#evidence-wajib",
+    "objectID": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
+    "href": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPemetaan stakeholder (person/character, objective, interest, constraint, authority, dan state TAIDA awal) serta analisis posisi vs kepentingan[cite: 1].\nCommon ground spesifik, sedikitnya tiga opsi beserta matriks trade-off, dan kesepakatan eksplisit (owner, deadline, review, serta pencatatan specific disagreement / dissent)[cite: 1].\nRefleksi fasilitasi power imbalance & false consensus, penggunaan AI, dan self-assessment[cite: 1].",
+    "section": "Stakeholder Person Map dan Multi-State TAIDA",
+    "text": "Stakeholder Person Map dan Multi-State TAIDA\nPasca-uji coba pemantauan progres berbasis tabel tiga kolom pada satu siklus tugas kelompok (Minggu 10), timbul kebutuhan untuk menyelaraskan alur koordinasi lintas beberapa bagian dan tenggat berdekatan menjelang akhir semester. Langkah ini memicu perbedaan prioritas di antara lima pihak yang memiliki batasan kewenangan dan posisi TAIDA awal yang berbeda:\n\n\n\n\n\n\n\n\n\n\nPemangku Kepentingan\nPeran & Nama Simulasi\nObjective (Tujuan Utama)\nConstraint & Authority\nState TAIDA Awal\n\n\n\n\n1. Koordinator Kelompok (Raka — Pengatur Alur)\nPenyelaras urutan bagian dan kesiapan pengumpulan\nMenjaga seluruh bagian terintegrasi tepat waktu tanpa harus menagih progres satu per satu setiap hari.\nBerwenang atas penyelarasan jadwal internal kelompok; waktu terbatas karena juga memegang bagian tugas sendiri.\nDesire (D) (Ingin alur terpantau rapi, namun waspada jika pengecekan menambah beban harian)\n\n\n2. PIC Bagian Teknis/Konten (Bagas — Pelaksana Bagian)\nPenanggung jawab penyusunan draf bagian utama\nMenyelesaikan bagian inti dengan kualitas rapi dan akurat sebelum digabung ke draf akhir.\nJadwal kuliah dan praktikum padat; sering butuh jeda riset/latihan sebelum status bagian berubah.\nInterest (I) (Tertarik pada kejelasan urutan, belum konsisten memperbarui status di tengah sesi)\n\n\n3. PIC Bagian Data/Lampiran (Tari — Pelaksana Bagian)\nPenanggung jawab pengolahan data, tabel, dan lampiran\nMemastikan data dan format pendukung sinkron dengan bagian inti tanpa tumpang tindih revisi.\nBergantung pada pembaruan draf bagian awal dan terikat tenggat mata kuliah paralel.\nAttention (A) (Sadar pentingnya sinkronisasi, tapi berhati-hati jika perubahan mendadak terjadi di menit akhir)\n\n\n4. Rekan Penelaah Kualitas (Dimas — Reviewer & Format)\nPeninjau konsistensi struktur, bahasa, dan kelengkapan\nMenyeragamkan format dan ketepatan isi sebelum draf dikumpulkan agar tidak ada bagian terlewat.\nWaktu peninjauan paling efektif pada H-1; tidak memiliki wewenang memaksa perubahan tanpa diskusi.\nDesire (D) (Ingin proses review H-1 berjalan lancar dan tidak menumpuk di jam-jam terakhir)\n\n\n5. Anggota Cadangan/Dukungan (Nadia — Penyeimbang Beban)\nPendukung saat ada bagian yang tertahan atau terbentur jadwal\nMembantu bagian yang macet tepat waktu agar beban tidak menumpuk pada satu orang saja.\nKapasitas waktu terbatas oleh persiapan ujian sendiri; jarang dilibatkan sejak awal penentuan skema.\nTarget (T) (Defensif; khawatir diminta menambal bagian mendadak tanpa kejelasan batas waktu)",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#konteks-performance",
-    "href": "portfolio/week-11.html#konteks-performance",
+    "objectID": "portfolio/week-11.html#positioninterest-analysis-dan-common-ground",
+    "href": "portfolio/week-11.html#positioninterest-analysis-dan-common-ground",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#evidence",
-    "href": "portfolio/week-11.html#evidence",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#analisis-komunikasi",
-    "href": "portfolio/week-11.html#analisis-komunikasi",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#penggunaan-ai",
-    "href": "portfolio/week-11.html#penggunaan-ai",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#self-assessment",
-    "href": "portfolio/week-11.html#self-assessment",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#stakeholder-map-multi-state-taida-posisi-vs-kepentingan",
-    "href": "portfolio/week-11.html#stakeholder-map-multi-state-taida-posisi-vs-kepentingan",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Stakeholder Map, Multi-State TAIDA, & Posisi vs Kepentingan",
-    "text": "Stakeholder Map, Multi-State TAIDA, & Posisi vs Kepentingan\nDalam koordinasi tugas kelompok maupun persiapan ujian akhir semester (UAS) pada bulan Desember 2026, kesepakatan alur kerja perlu mempertemukan beberapa pihak dengan peran, batas wewenang, dan kesiapan yang berbeda[cite: 1]:\n\n\n\n\n\n\n\n\n\n\nPemangku Kepentingan\nPeran & Fokus\nObjective Utama\nConstraint & Authority\nState TAIDA Awal\n\n\n\n\nKetua Kelompok (R)\nMenyelaraskan alur & tenggat kelompok\nMemantau kesiapan tugas tanpa beban pengecekan rutin harian\nAuthority tinggi menyetujui scope uji coba; kendala waktu & keengganan cek harian\nAttention / Interest (Sadar masalah pemantauan & tertarik pada alur ringan)\n\n\nPIC Materi (A)\nMenyusun bagian materi utama\nMenyelesaikan materi tepat waktu dengan langkah koordinasi yang jelas\nAuthority pembaruan status bagian materi; kendala waktu & beban tugas paralel\nInterest (Melihat manfaat kejelasan bagian bila alur tidak berbelit)\n\n\nPIC Penggabungan (D)\nMenyatukan & merapikan draf/slide akhir\nMenerima bagian siap gabung sesuai urutan sebelum tenggat\nAuthority pembaruan status bagian penggabungan; bergantung pada ketepatan tahap awal\nTarget / Attention (Sadar ketergantungan tahap, belum mengunci kebiasaan update)\n\n\nFasilitator / Penyusun Alur (Saya)\nMenyiapkan format & memfasilitasi kesepakatan\nMenguji alur pemantauan ringan yang realistis dijalankan tim\nAuthority menyiapkan tabel & akses; tidak dapat memaksa kepatuhan anggota\nDesire (Ingin kesepakatan jelas dan dapat ditinjau ulang)\n\n\n\n\nPosisi vs. Kepentingan\n\nKetua (R) — Posisi: “Boleh dicoba asal aku nggak perlu ngecek tiap hari.” → Kepentingan: Menjaga kejelasan progres menjelang tenggat tanpa mengorbankan waktu untuk follow-up harian berulang.\nPIC Materi (A) & PIC Penggabungan (D) — Posisi: “Update dilakukan saat bagian berpindah tahap saja.” → Kepentingan: Menjaga fokus pengerjaan inti tanpa menambah kewajiban pelaporan rutin yang menyita tenaga.\nFasilitator (Saya) — Posisi: “Uji coba dulu di satu siklus tugas dengan tabel tiga kolom.” → Kepentingan: Mendapatkan bukti kepraktisan alur di lapangan kecil sebelum diterapkan lebih luas atau dihentikan jika menambah beban.\n\n\n\nCommon Ground Spesifik (Kriteria Penilaian Opsi)\nDeliberasi mengacu pada tiga kriteria terukur: 1. Beban pemantauan ringan: Tidak menambah kewajiban pengecekan rutin harian bagi ketua kelompok. 2. Pembaruan berbasis tahap: Setiap PIC memperbarui status hanya saat bagian berpindah tahap (Belum dimulai → Proses → Selesai) menjelang pemeriksaan H-1. 3. Jalur keluar jelas (stop rule): Dapat dihentikan dan dikembalikan ke pesan tersemat apabila akses bermasalah atau justru menambah beban koordinasi.",
+    "section": "Position–Interest Analysis dan Common Ground",
+    "text": "Position–Interest Analysis dan Common Ground\nSelama 10 menit pertama deliberasi meja bundar, fasilitator (saya) menggunakan teknik mendengarkan aktif untuk memisahkan Posisi (tuntutan kaku permukaan) dari Kepentingan (kebutuhan batin dan operasional):\n\n\n\n\n\n\n\n\nPemangku Kepentingan\nPosisi (Tuntutan Kaku yang Disuarakan)\nKepentingan (Kebutuhan Batin & Alasan Nyata)\n\n\n\n\nRaka (Koordinator)\n“Setiap anggota wajib lapor progres singkat tiap sore di grup supaya aku gampang ngontrol.”\nMemastikan tidak ada bagian yang mendadak kosong menjelang tenggat tanpa mengorbankan waktu belajarnya sendiri.\n\n\nBagas (PIC Teknis/Konten)\n“Jangan suruh update sebelum bagianku benar-benar selesai; yang penting pas digabung udah beres.”\nMenjaga kedalaman fokus saat merangkai bagian inti tanpa terganggu interupsi pelaporan setengah jalan.\n\n\nTari (PIC Data/Lampiran)\n“Aku baru mulai susun tabel setelah draf utama dikunci, jadi kasih tahu jam pastinya.”\nMenghindari pekerjaan ulang akibat revisi struktur yang berubah setelah data/lampiran disusun.\n\n\nDimas (Reviewer)\n“Semua draf harus masuk paling lambat H-2 malam supaya H-1 bisa direview dengan tenang.”\nMemiliki waktu yang cukup dan terukur untuk memeriksa konsistensi tanpa terburu-buru menjelang deadline.\n\n\nNadia (Dukungan Beban)\n“Kalau ada bagian yang macet, kabarin jauh-jauh hari, jangan minta tolong pas H-1 malem.”\nMenjaga batas energi pribadi di tengah jadwal ujian agar bantuan yang diberikan tetap realistis dan terukur.\n\n\n\n\nCommon Ground (Titik Temu Kepentingan Bersama)\nSeluruh pihak ternyata memiliki satu titik temu kepentingan yang sama: menyelesaikan tugas kelompok tepat waktu dengan kualitas rapi dan alur koordinasi yang ringan—tanpa menambah kewajiban laporan harian yang melelahkan, tanpa revisi mendadak yang membuang tenaga, dan tanpa mengorbankan waktu belajar masing-masing anggota.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -8748,106 +8682,106 @@
     "href": "portfolio/week-11.html#options-dan-trade-off-deliberation",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Options dan Trade-Off Deliberation",
-    "text": "Options dan Trade-Off Deliberation\nSebelum memutuskan, tiga opsi dibandingkan berdasarkan scope, effort, visibility, dan risiko beban kerja[cite: 1]:\n\nOpsi 1 — Uji coba tabel tiga kolom (Bagian, PIC, Status) pada satu siklus tugas: Visibilitas status terpusat dan mudah dibaca menjelang H-1; trade-off: memerlukan pembiasaan membuka/memperbarui tabel saat perpindahan tahap dan berisiko tertinggal jika lupa di tengah kesibukan.\nOpsi 2 — Satu pesan pembagian tugas tersemat di WhatsApp: Tidak perlu membuka lembar kerja terpisah; trade-off: riwayat perubahan status mudah tenggelam saat diskusi grup ramai.\nOpsi 3 — Tetap memakai alur chat biasa tanpa format bersama: Tidak mengubah kebiasaan lama; trade-off: pemantauan status masih bergantung pada tanya jawab satu per satu.\n\n\n\n\n\n\n\n\n\n\n\nOpsi\nKejelasan Status\nBeban Harian Ketua\nBeban Update Anggota\nKemudahan Evaluasi\n\n\n\n\nOpsi 1: Tabel 3 kolom (1 siklus)\nTinggi\nRendah\nRendah–Sedang (saat pindah tahap)\nTinggi (dievaluasi pada H-1)\n\n\nOpsi 2: Pesan tersemat WA\nSedang\nRendah–Sedang\nRendah\nSedang\n\n\nOpsi 3: Chat biasa\nRendah\nTinggi (tanya ulang)\nRendah\nRendah\n\n\n\nOpsi 1 dipilih untuk diuji pada satu siklus tugas karena memenuhi kriteria beban pemantauan ringan, pembaruan per tahap, dan stop rule yang jelas[cite: 1].",
+    "text": "Options dan Trade-Off Deliberation\nBerdasarkan common ground tersebut, kelompok melakukan brainstorming tanpa menghakimi ide dan mengevaluasi trade-off dari empat opsi solusi:\n\nOpsi 1 — Pelaporan Wajib Harian Setiap Sore (Usulan Awal Koordinator):\nTrade-off: Memberikan pembaruan paling sering; namun memicu reporting fatigue saat jadwal padat dan memaksa pembaruan ketika belum ada perpindahan tahap.\nOpsi 2 — Menunggu Pengumpulan Akhir Tanpa Pemantauan Antara:\nTrade-off: Beban pembaruan selama proses nol; namun risiko keterlambatan bagian dan benturan format baru terlihat saat waktu sudah sangat sempit.\nOpsi 3 — Rapat Koordinasi Sinkron Setiap Malam:\nTrade-off: Memungkinkan klarifikasi langsung secara lisan; namun menyita blok waktu belajar malam seluruh anggota dan sulit disesuaikan dengan jadwal berbeda.\nOpsi 4 — Tabel Status Tiga Kolom Berbasis Tahap + Checkpoint H-1 + Stop Rule (Solusi Hibrida):\nTrade-off: Membutuhkan kedisiplinan memperbarui status saat berganti tahap; namun menggabungkan visibilitas terpusat tanpa chat berulang, menjaga fokus kerja harian, dan memiliki jalur keluar jika menambah beban.\n\nPilihan Konsensus:\nKelima pihak menyepakati Opsi 4 dengan skema uji coba pada satu siklus tugas terlebih dahulu sebelum diterapkan secara permanen.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#agreement-eksplisit-dissent-fasilitasi-power-imbalance",
-    "href": "portfolio/week-11.html#agreement-eksplisit-dissent-fasilitasi-power-imbalance",
+    "objectID": "portfolio/week-11.html#negotiation-evidence-agreementdissent-dan-relationship-review",
+    "href": "portfolio/week-11.html#negotiation-evidence-agreementdissent-dan-relationship-review",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Agreement Eksplisit, Dissent, & Fasilitasi Power Imbalance",
-    "text": "Agreement Eksplisit, Dissent, & Fasilitasi Power Imbalance\n\nScope & Owner: Satu siklus tugas kelompok menggunakan tabel tiga kolom (Bagian, PIC, Status); fasilitator menyiapkan tabel dan akses, ketua (R) menyelaraskan pembagian tanpa pengecekan harian, serta A, R, dan D memperbarui status bagian masing-masing.\nDeadline & Review: Tabel disiapkan sebelum siklus tugas berjalan, pembaruan dilakukan saat berpindah tahap, pemeriksaan progres dilakukan pada H-1 sebelum pengumpulan, dan evaluasi bersama dilakukan setelah pemeriksaan untuk menentukan kelanjutan pada tugas berikutnya.\nStop Rule: Uji coba dihentikan dan kembali ke pesan tersemat apabila akses gagal digunakan atau tabel menambah beban koordinasi.\nSpecific Disagreement (Dissent) & Pencegahan False Consensus: Untuk menghindari kesepakatan semu (false consensus) ketika ketua menyetujui rencana uji coba, anggota diberikan ruang menyatakan keberatan atau syarat teknis sebelum keputusan dikunci. Catatan ketidaksetujuan/syarat yang muncul: apabila pembaruan di tabel dirasa lebih lambat daripada membalas chat saat kondisi mendesak, pembaruan boleh ditunda hingga sesi terdekat atau memicu stop rule tanpa dianggap melanggar komitmen.\nCatatan Batasan Bukti: Dokumen ini disusun dari catatan deliberasi koordinasi kelompok tanpa melampirkan rekaman audio, transkrip pihak ketiga, atau form anonim terpisah pada berkas ini.",
+    "section": "Negotiation Evidence, Agreement/Dissent, dan Relationship Review",
+    "text": "Negotiation Evidence, Agreement/Dissent, dan Relationship Review\n\nBukti Negosiasi & Penanganan Dissent (Keberatan)\nDalam sesi deliberasi, Dimas (Reviewer) sempat menyatakan keberatan (dissent) karena menilai pembaruan berbasis tahap saja berisiko membuat draf masuk terlalu mepet dengan sesi peninjauan H-1. Fasilitator merespons dengan memvalidasi kebutuhan ruang pemeriksaan Dimas dan menambahkan batas penanda status “Siap Review” pada H-1 siang, sehingga proses peninjauan tetap terstruktur tanpa mewajibkan laporan harian.\n\n\nAgreement Eksplisit Lintas Pihak\n\nScope: Penerapan tabel pelacak tiga kolom (Bagian, PIC, Status) berbasis tahap (Belum dimulai, Proses, Selesai) dan sesi pemeriksaan H-1 pada satu siklus tugas kelompok.\nOwner & Action:\n\nSaya (Fasilitator & Penyusun Alur): Menyiapkan tabel tiga kolom dan catatan ringkas pembagian tahap sebelum siklus dimulai.\nRaka (Koordinator): Menyelaraskan urutan prioritas bagian dan memantau status di tabel tanpa melakukan penagihan harian berulang.\nBagas & Tari (PIC Bagian): Memperbarui status bagian masing-masing setiap kali berpindah tahap dan menandai kesiapan draf sebelum sesi H-1.\nDimas (Reviewer): Melakukan peninjauan konsistensi isi dan format pada sesi H-1 berdasarkan status yang sudah diperbarui.\nNadia (Dukungan Beban): Membantu bagian spesifik yang disepakati bersama apabila muncul kendala yang diinformasikan lebih awal sebelum H-1.\n\nStop Rule: Jika akses tabel bermasalah, status tidak diperbarui hingga H-1, atau anggota menilai alur tabel menambah beban koordinasi, penggunaan tabel dihentikan dan dikembalikan ke pesan tersemat pada evaluasi H-1.\n\n\n\nRelationship Review (Evaluasi Relasi)\nDeliberasi ditutup tanpa pihak yang merasa ditekan atau diabaikan (zero coercion). Nadia yang awalnya bersikap defensif menyatakan lebih tenang karena batas bantuan dan waktu pemberitahuan disepakati jelas sejak awal, sementara Bagas dan Dimas merasa ritme kerja masing-masing dihormati.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#refleksi-penggunaan-ai-feedback",
-    "href": "portfolio/week-11.html#refleksi-penggunaan-ai-feedback",
-    "title": "Multi-Person Negotiation Challenge",
-    "section": "Refleksi, Penggunaan AI, & Feedback",
-    "text": "Refleksi, Penggunaan AI, & Feedback\n\nRefleksi Fasilitasi: Memisahkan position dari interest serta menetapkan common ground spesifik membantu mencegah perdebatan pro-kontra alat menjadi kesepakatan yang kaku. Mengecek potensi keberatan secara eksplisit juga penting agar persetujuan ketua tidak otomatis dianggap mewakili seluruh anggota (false consensus).\nPenggunaan AI: AI digunakan untuk membantu menyusun struktur pemetaan stakeholder, membandingkan matriks trade-off opsi, dan merapikan rumusan agreement serta dissent. Pada draf awal, AI sempat menuliskan seolah seluruh pihak mencapai konsensus penuh tanpa hambatan; bagian tersebut disesuaikan agar tetap mencatat syarat, potensi friction pembaruan, dan batas bukti yang ada. AI tidak menetapkan keputusan maupun menggantikan fasilitasi manusia.",
-    "crumbs": [
-      "Beranda",
-      "Multi-Person Negotiation Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-11.html#self-assessment-1",
-    "href": "portfolio/week-11.html#self-assessment-1",
+    "objectID": "portfolio/week-11.html#self-assessment",
+    "href": "portfolio/week-11.html#self-assessment",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Self-Assessment",
-    "text": "Self-Assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence & Kelemahan Jujur\n\n\n\n\nPerson & Character\n4\nPeran, objective, authority, state TAIDA awal, serta posisi vs kepentingan ketua (R), PIC (A, D), dan fasilitator dipetakan jelas\n\n\nObjective & State\n4\nTiga kriteria common ground spesifik dan keragaman state TAIDA memandu penilaian opsi secara terarah\n\n\nRepertoire, Language & AI\n4\nTiga opsi, matriks trade-off, stop rule, pencatatan dissent, serta penyesuaian draf AI dinyatakan secara terbuka\n\n\nResponse & Adaptation\n3\nRuang pengecekan keberatan dan stop rule disiapkan untuk mencegah false consensus, namun belum disertai bukti dinamika pihak ketiga atau transkrip eksternal\n\n\nAgreement, Action & Relationship\n3\nScope, owner, deadline H-1, review, dan dissent dirumuskan jelas, namun belum dilengkapi bukti eksekusi/review terverifikasi pihak ketiga\n\n\n\nTotal Skor: 18/20 — Lanjut.",
+    "text": "Self-Assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence Singkat\n\n\n\n\nPerson & Character\n4\nMemetakan kelima peran beserta kekhawatiran dan batas waktunya (termasuk anggota pendukung yang sering terabaikan).\n\n\nObjective & State\n3\nMengidentifikasi keragaman posisi TAIDA awal (Target hingga Desire) dan mengarahkannya menuju konsensus tindakan.\n\n\nRepertoire, Language & AI\n4\nMemisahkan posisi kaku dari kepentingan mendasar secara objektif serta menyusun trade-off antaropsi secara terukur.\n\n\nResponse & Adaptation\n4\nMengakomodasi keberatan terkait waktu review H-1 melalui penanda tahap dan stop rule kembali ke pesan tersemat.\n\n\nAgreement, Action & Relationship\n3\nMenghasilkan pembagian komitmen lintas lima peran dengan stop rule jelas sambil menjaga kejelasan batas dan relasi tim.\n\n\n\nTotal Skor: 18/20 — Unggul.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#konteks-performance-1",
-    "href": "portfolio/week-11.html#konteks-performance-1",
+    "objectID": "portfolio/week-11.html#identitas-simulasi-kelompok",
+    "href": "portfolio/week-11.html#identitas-simulasi-kelompok",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "👥 Identitas Simulasi & Kelompok",
+    "text": "👥 Identitas Simulasi & Kelompok\n\nNama Projek/Skenario Kasus: Penyelarasan Alur Progres & Pemeriksaan H-1 Tugas Kelompok\nNama Kelompok / Kelas: Kelompok 04 / Kelas KIPP-02\nAnggota Kelompok & Peran yang Dimainkan:\n\nSaya (Peran: Fasilitator / Moderator Meja Bundar)\nRaka (Peran: Pemangku Kepentingan A — Koordinator Kelompok)\nBagas (Peran: Pemangku Kepentingan B — PIC Bagian Teknis/Konten)\nDimas (Peran: Pemangku Kepentingan C — Reviewer Kualitas & Format)\nTari (Peran: Pemangku Kepentingan D — PIC Bagian Data/Lampiran)\nNadia (Peran: Pemangku Kepentingan E — Anggota Dukungan Beban)",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#evidence-1",
-    "href": "portfolio/week-11.html#evidence-1",
+    "objectID": "portfolio/week-11.html#bagian-1-memetakan-jaring-pemangku-kepentingan-stakeholder-mapping",
+    "href": "portfolio/week-11.html#bagian-1-memetakan-jaring-pemangku-kepentingan-stakeholder-mapping",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "📌 BAGIAN 1: Memetakan Jaring Pemangku Kepentingan (Stakeholder Mapping)",
+    "text": "📌 BAGIAN 1: Memetakan Jaring Pemangku Kepentingan (Stakeholder Mapping)\n\n\n\n\n\n\n\n\n\n\n\nPemangku Kepentingan\n🛑 POSISI (Tuntutan Kaku/Solusi Sepihak yang Disuarakan)\n🔑 KEPENTINGAN (Kebutuhan Batin, Rasa Aman, atau Harapan Nyata)\n⚠️ KENDALA & BATASAN (Wewenang, Anggaran, Waktu, Aturan)\n💎 NILAI (Mengapa masa depan ini berharga bagi perannya?)\n📈 Keadaan TAIDA Awal\n\n\n\n\nA: Koordinator (Raka)\n“Wajib ada laporan progres singkat tiap sore supaya aku tahu posisi semuanya.”\nKepastian alur berjalan tanpa harus menagih progres satu per satu menjelang tenggat.\nMemiliki tanggungan bagian sendiri dan waktu terbatas saat jadwal kuliah padat.\nKetenangan koordinasi dan kelancaran penyatuan tugas tepat waktu.\nDesire (D) (Ingin alur terpantau tertib, tapi waspada jika menambah beban harian)\n\n\nB: Pelaksana Konten (Bagas)\n“Jangan minta update sebelum bagianku selesai; fokus aja ke hasil akhir.”\nRuang fokus mendalam saat menyusun bagian inti tanpa interupsi pelaporan prematur.\nJadwal kuliah/latihan padat dan butuh waktu riset sebelum memastikan bagian siap.\nKualitas bagian inti terjaga tanpa terpecah oleh pembaruan yang belum matang.\nInterest (I) (Tertarik pada kejelasan alur, belum konsisten memperbarui status di tengah sesi)\n\n\nC: Reviewer (Dimas)\n“Draf harus sudah masuk H-2 malam supaya bisa dicek tuntas.”\nWaktu yang memadai untuk memeriksa konsistensi dan format sebelum pengumpulan.\nEfektivitas review bergantung pada kesiapan draf sebelum H-1.\nHasil akhir rapi dan minim kesalahan format menjelang penyerahan.\nDesire (D) (Bersemangat menata alur review yang terukur dan tidak terburu-buru)\n\n\nD: Pelaksana Data (Tari)\n“Kasih tahu jam pasti draf utama beres baru aku susun bagian data.”\nKepastian urutan kerja agar tidak mengulang penyesuaian akibat perubahan struktur.\nBergantung pada kesiapan draf awal dan terikat tenggat tugas mata kuliah lain.\nEfisiensi pengerjaan lampiran/data tanpa revisi berulang yang sia-sia.\nAttention (A) (Sadar pentingnya sinkronisasi, tapi berhati-hati pada perubahan mendadak)\n\n\nE: Pihak Terdampak (Nadia)\n“Jangan minta tolong tambal bagian mendadak pas udah mepet H-1.”\nBatas beban kerja yang jelas dan pemberitahuan awal bila membutuhkan bantuan.\nWaktu belajar dan persiapan ujian terbatas; jarang dilibatkan sejak awal penentuan alur.\nKeseimbangan waktu pribadi dan rasa dihargai sebagai bagian tim.\nTarget (T) (Defensif; khawatir diminta menambal bagian mendadak tanpa batas jelas)",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#analisis-komunikasi-1",
-    "href": "portfolio/week-11.html#analisis-komunikasi-1",
+    "objectID": "portfolio/week-11.html#bagian-2-proses-deliberasi-menggali-kepentingan-tersembunyi-the-hidden-agenda",
+    "href": "portfolio/week-11.html#bagian-2-proses-deliberasi-menggali-kepentingan-tersembunyi-the-hidden-agenda",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "📌 BAGIAN 2: Proses Deliberasi — Menggali Kepentingan Tersembunyi (The Hidden Agenda)",
+    "text": "📌 BAGIAN 2: Proses Deliberasi — Menggali Kepentingan Tersembunyi (The Hidden Agenda)\n\nCatatan Temuan Kepentingan Tersembunyi (Diisi oleh Fasilitator):\n\nTemuan pada Koordinator: Dorongan meminta laporan harian bukan karena ingin mengontrol secara kaku, melainkan kekhawatiran harus menambal atau menagih secara panik pada malam pengumpulan jika ada bagian yang ternyata belum disentuh.\nTemuan pada Pelaksana Konten & Data: Keengganan melapor lebih awal berakar dari kekhawatiran statusnya disalahartikan sebagai lamban padahal sedang memproses bagian yang belum siap tampil, serta risiko mengulang kerja bila draf berubah.\nTemuan pada Anggota Dukungan: Sikap defensif muncul karena khawatir dimintai bantuan mendadak di saat waktu sendiri sedang terpakai, sehingga kejelasan batas dan pemberitahuan lebih awal menjadi kunci rasa aman.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#penggunaan-ai-1",
-    "href": "portfolio/week-11.html#penggunaan-ai-1",
+    "objectID": "portfolio/week-11.html#bagian-3-menciptakan-pilihan-solusi-tanpa-menilai-brainstorming-sandbox",
+    "href": "portfolio/week-11.html#bagian-3-menciptakan-pilihan-solusi-tanpa-menilai-brainstorming-sandbox",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "📌 BAGIAN 3: Menciptakan Pilihan Solusi Tanpa Menilai (Brainstorming Sandbox)",
+    "text": "📌 BAGIAN 3: Menciptakan Pilihan Solusi Tanpa Menilai (Brainstorming Sandbox)\n\nIde Alternatif 1 (Menjembatani Koordinator & Pelaksana):\nMenggunakan tabel tiga kolom (Bagian, PIC, Status) dengan pembaruan hanya saat berpindah tahap (Belum dimulai, Proses, Selesai), sehingga visibilitas tetap ada tanpa kewajiban laporan harian.\nIde Alternatif 2 (Menjembatani Pelaksana & Reviewer):\nMenetapkan titik pemeriksaan terfokus pada H-1 dengan menandai bagian yang berstatus Proses vs Selesai, sehingga reviewer tidak perlu mengecek ulang bagian yang belum siap.\nIde Alternatif 3 (Menjembatani Anggota Dukungan & Tim):\nMenyepakati aturan pemberitahuan kendala paling lambat H-2 apabila ada bagian yang berpotensi tertahan, agar bantuan dapat diatur secara proporsional.\nIde Alternatif 4 (Orisinal Kelompok — Pilot Satu Siklus + Stop Rule):\nUji coba dijalankan pada satu siklus tugas terlebih dahulu dengan stop rule kembali ke pesan tersemat apabila akses bermasalah atau pembaruan menambah beban kerja.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#feedback-dan-tindak-lanjut-1",
-    "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut-1",
+    "objectID": "portfolio/week-11.html#bagian-4-perumusan-dokumen-kesepakatan-bersama",
+    "href": "portfolio/week-11.html#bagian-4-perumusan-dokumen-kesepakatan-bersama",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "📌 BAGIAN 4: Perumusan Dokumen Kesepakatan Bersama",
+    "text": "📌 BAGIAN 4: Perumusan Dokumen Kesepakatan Bersama\n\n\n\n\n\n\n\n\n\n\nSIAPA (Penanggung Jawab Utama)\nMELAKUKAN APA (Tindakan Spesifik & Jelas)\nKAPAN (Tenggat Waktu Konkret)\nPRASYARAT & SYARAT (Sumber daya/kondisi yang harus ada)\nUKURAN SELESAI (Kapan tugas ini dinyatakan 100% tuntas?)\n\n\n\n\nPihak A (Raka — Koordinator)\nMenyelaraskan prioritas bagian dan memantau status di tabel tiga kolom tanpa menagih harian berulang.\nSepanjang siklus tugas & evaluasi H-1\nTabel tiga kolom tersedia dan pembagian bagian telah disepakati.\nUrutan bagian jelas dan seluruh status terbaca pada sesi pemeriksaan H-1.\n\n\nPihak B (Bagas — Pelaksana Konten)\nMemperbarui kolom Status bagian konten saat berpindah tahap (Belum dimulai → Proses → Selesai).\nSaat berganti tahap sebelum H-1\nAkses tabel aktif dan draf bagian inti dikerjakan sesuai urutan prioritas.\nStatus bagian konten mutakhir saat pemeriksaan H-1 untuk diteruskan ke review/gabung.\n\n\nPihak C (Dimas — Reviewer)\nMeninjau konsistensi struktur, bahasa, dan kelengkapan bagian berdasarkan status di tabel.\nSesi pemeriksaan H-1 sebelum tenggat\nBagian yang ditandai siap telah diperbarui statusnya di tabel.\nCatatan perbaikan/penyatuan draf tersampaikan jelas pada sesi H-1.\n\n\nPihak D (Tari — Pelaksana Data)\nMenyesuaikan dan memperbarui status bagian data/lampiran setelah draf bagian terkait mencapai tahap siap.\nSaat perpindahan tahap menjelang H-1\nDraf bagian rujukan tersedia dan tabel status diperbarui oleh PIC terkait.\nBagian data/lampiran selaras dengan draf utama dan berstatus Selesai sebelum finalisasi.\n\n\nPihak E (Nadia — Dukungan Beban)\nMembantu bagian tertentu bila ada hambatan kritis yang diinformasikan lebih awal sebelum H-1.\nSebelum H-1 (sesuai kesepakatan awal)\nInformasi kendala disampaikan lebih awal dan kapasitas waktu sudah dicek bersama.\nKendala bagian teratasi tanpa memaksa kerja lembur mendadak di jam akhir.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#self-assessment-2",
-    "href": "portfolio/week-11.html#self-assessment-2",
+    "objectID": "portfolio/week-11.html#bagian-5-evaluasi-jalur-ganda-dual-track-evaluation",
+    "href": "portfolio/week-11.html#bagian-5-evaluasi-jalur-ganda-dual-track-evaluation",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai\n\n\n\n\n\n\n\n\nCatatanPenilaian Asesor\n\n\n\nSkor: - / 20 Evidence yang mendukung: - Prioritas perbaikan: - Keputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "📌 BAGIAN 5: Evaluasi Jalur Ganda (Dual-Track Evaluation)",
+    "text": "📌 BAGIAN 5: Evaluasi Jalur Ganda (Dual-Track Evaluation)\n\n1. JALUR TUGAS (Apakah target tindakan tercapai secara efektif?)\n\nSkor Kelompok (1 s.d. 5): 4.5 / 5\nBukti Nyata: Kesepakatan bersama berhasil menyelaraskan lima kepentingan yang semula berbeda menjadi alur pemantauan berbasis tahap dengan checkpoint H-1 dan stop rule kembali ke pesan tersemat. Pembagian peran jelas, tidak mewajibkan laporan harian yang membebani, dan memiliki ukuran selesai yang konkret.\n\n\n\n2. JALUR RELASI (Apakah rasa hormat, martabat batin, dan kerja sama terpelihara?)\n\nSkor Kelompok (1 s.d. 5): 4.5 / 5\nBukti Nyata: Tidak ada pihak yang dipaksakan mengikuti aturan yang merugikan waktunya. Keberatan mengenai waktu review dan batas bantuan didengar secara terbuka sehingga menghasilkan kesepakatan yang saling menghormati otonomi kerja serta menjaga kekompakan tim.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#lembar-refleksi-akhir-fasilitator-300-kata",
+    "href": "portfolio/week-11.html#lembar-refleksi-akhir-fasilitator-300-kata",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "🖋️ Lembar Refleksi Akhir Fasilitator (300 kata)",
+    "text": "🖋️ Lembar Refleksi Akhir Fasilitator (300 kata)\nMemimpin deliberasi yang melibatkan lima pemangku kepentingan dengan latar belakang peran, ritme kerja, dan batas waktu yang berbeda memberikan pelajaran bahwa kebuntuan koordinasi sering kali muncul karena perdebatan berada pada level posisi, bukan kepentingan. Pada menit-menit awal diskusi, suasana sempat terasa tegang ketika usulan pelaporan progres rutin diperhadapkan dengan kekhawatiran bertambahnya beban kerja di tengah padatnya jadwal kuliah dan persiapan ujian.\nTitik balik terjadi ketika saya menggali alasan di balik sikap berhati-hati anggota pendukung dan pelaksana bagian. Alih-alih menganggap keengganan melapor rutin sebagai kurangnya komitmen, pertanyaan terbuka menunjukkan bahwa mereka sebenarnya ingin menjaga kualitas hasil kerja sekaligus menghindari gangguan fokus dan bantuan yang datang terlalu mendadak. Pemetaan kepentingan ini membantu seluruh pihak melihat bahwa tujuan akhirnya sama: tugas selesai dengan rapi tanpa menguras energi secara sia-sia.\nSebagai fasilitator, tantangan utama adalah menahan diri untuk tidak terburu-buru memaksakan satu format sebelum seluruh kepentingan dasar terpetakan. Dengan menyusun opsi yang menimbang trade-off secara jujur, kelompok sepakat menguji alur tabel tiga kolom berbasis perpindahan tahap yang dilengkapi pemeriksaan H-1 serta stop rule kembali ke pesan tersemat apabila justru menambah beban. Kesepakatan ini tidak hanya membuat pemantauan lebih terarah, tetapi juga menjaga rasa saling percaya dan otonomi setiap anggota tim sepanjang proses berlangsung.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
