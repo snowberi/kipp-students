@@ -8,86 +8,122 @@ description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Menemukan *desire–action gap*, memetakan *affordability* dan *authority*, membedakan *wish, intention, commitment, agreement,* dan *action*, serta menutup percakapan dengan *micro-agreement* yang eksplisit dan etis.
+Menemukan *desire–action gap* dan menghasilkan *agreement* yang *feasible*, terukur, serta eksplisit melalui pemetaan *authority*, mitigasi *barrier*, dan evaluasi lingkar komitmen tertutup (*closed-loop*).
 
-## Evidence wajib
+---
 
-- Pemetaan *barrier*, jenis *affordability/constraint*, dan *authority* per pihak.
-- Pilihan opsi (*options*) dan *trade-off* yang dibahas secara terbuka.
-- *Agreement* eksplisit dengan *owner, deadline, stop rule,* dan *review*, beserta catatan bukti *action/review* dan deklarasi AI.
+## Desire–Action Gap
 
-{{< include ../includes/evidence-template.md >}}
+Koordinator kelompok (**R**) telah berada pada tahap *Desire*—mengakui bahwa pemusatan status bagian tugas melalui tabel ringkas dan pembaruan berbasis tahap sangat dibutuhkan untuk mengurangi beban pengecekan manual menjelang tenggat. Namun, eksekusi nyata belum berjalan karena adanya hambatan kebiasaan, kekhawatiran beban tambahan, dan batas kewenangan pembaruan bagian.
 
-## Desire–action gap
-
-Meski alur pemantauan progres tugas kelompok yang lebih terpusat diinginkan, pergeseran dari *wish* dan *intention* menuju *action* nyata sempat tertahan oleh beberapa hambatan (*barrier*), *affordability*, dan perbedaan *authority* antarperan:
-
-| Barrier | Jenis barrier & affordability | Person dengan authority | Posisi Awal vs. Kepentingan Dasar |
-|---|---|---|---|
-| Persetujuan *micro-agreement* uji coba & aturan pembaruan | *Authority & change* | Ketua kelompok (**R**) | **Posisi:** “Boleh saja progres lebih jelas, asal tidak menambah kerjaan ngecek tiap hari.”<br>**Kepentingan:** Memantau kesiapan tugas tanpa memikul beban pengecekan rutin harian |
-| Pembaruan status bagian materi | *Effort & time* | PIC materi (**A**) | **Posisi:** “Perlu alur yang jelas dan tidak menambah langkah pelaporan panjang.”<br>**Kepentingan:** Menyelesaikan bagian materi sesuai tenggat tanpa hambatan administrasi |
-| Pembaruan status penggabungan slide | *Effort & time* | PIC penggabungan (**D**) | **Posisi:** “Status baru bisa diupdate saat bagian sudah berpindah tahap.”<br>**Kepentingan:** Menjaga urutan penggabungan slide tanpa menunggu tanya jawab berulang |
-| Penyiapan tabel tiga kolom, izin akses, & *stop rule* | *Capability & risk* | Penyusun / fasilitator alur (Saya) | **Posisi:** “Menyiapkan format sederhana dan batas penghentian bila menambah beban.”<br>**Kepentingan:** Menguji kelayakan alur pemantauan pada satu siklus tugas dengan risiko rendah |
-
-**Titik temu kepentingan:** Seluruh pihak menginginkan visibilitas progres yang cukup untuk menjaga tenggat tanpa menambah beban pengecekan harian bagi ketua maupun pencatatan berbelit bagi anggota.
-
-## Options dan trade-off
-
-1. **Opsi 1 — *Micro-agreement* tabel tiga kolom (`Bagian`, `PIC`, `Status`) pada satu siklus tugas:** Status per bagian mudah dibaca sekilas tanpa menanyakan satu per satu, dan tiap PIC cukup memperbarui saat berpindah tahap; *trade-off*: memerlukan pembiasaan membuka/memperbarui tabel dan berisiko tertinggal jika lupa di tengah kesibukan.
-2. **Opsi 2 — Satu pesan pembagian tugas tersemat di WhatsApp:** Tidak perlu membuka lembar kerja terpisah dan mudah diakses di chat; *trade-off*: riwayat perubahan status kurang terstruktur saat banyak pesan masuk.
-3. **Opsi 3 — Tetap memakai alur chat biasa tanpa format bersama:** Tidak mengubah kebiasaan lama; *trade-off*: pemantauan status menjelang tenggat masih bergantung pada tanya jawab satu per satu.
-
-Setelah berdiskusi tanpa tekanan (*person-centered closing*) dan menghormati hak menolak atau memilih opsi lain, **Opsi 1** dipilih sebagai *micro-agreement* uji coba satu siklus tugas dengan syarat bebas kewajiban pengecekan harian bagi ketua, batas waktu pemeriksaan menjelang H-1, dan jalur keluar (*stop rule*) kembali ke pesan tersemat apabila menambah beban koordinasi.
-
-## Agreement eksplisit
-
-> **Scope:** Uji coba *micro-agreement* pemantauan progres pada satu siklus tugas kelompok menggunakan tabel tiga kolom (`Bagian`, `PIC`, `Status`) dengan status *Belum dimulai*, *Proses*, dan *Selesai*.  
-> **Owner:** Saya menyiapkan tabel tiga kolom dan memeriksa izin akses; ketua kelompok (**R**) menyelaraskan pembagian dan memantau pada titik cek tanpa pengecekan harian; PIC bagian (**A**, **R**, **D**) memperbarui status bagian masing-masing saat berpindah tahap.  
-> **Deadline & Checkpoint:** Tabel dan akses siap sebelum siklus tugas berjalan; pembaruan dilakukan setiap berpindah tahap; pemeriksaan progres bersama dilakukan pada **H-1 sebelum pengumpulan**.  
-> **Definisi Selesai:** (1) Seluruh bagian tugas memiliki PIC dan status terkini pada tabel, (2) akses anggota berfungsi tanpa kendala, dan (3) evaluasi singkat terlaksana pada H-1.  
-> **Stop rule:** Uji coba dihentikan dan kembali ke pesan pembagian tugas tersemat jika izin akses gagal diselesaikan atau anggota/ketua menilai tabel justru menambah beban koordinasi.  
-> **Review:** Evaluasi pada **H-1 sebelum pengumpulan** bersama ketua dan anggota untuk menilai kepraktisan alur sebelum diterapkan pada tugas berikutnya.
-
-**Closing yang etis:** Kesepakatan ini tidak memaksakan persetujuan diam, tidak melampaui wewenang masing-masing pihak, menghormati batasan waktu/tenaga anggota, dan menyediakan *stop rule* yang jelas apabila alur tidak sesuai.
-
-## Action evidence dan adaptation
-
-Rancangan tabel tiga kolom disusun untuk dipakai pada siklus tugas uji coba:
-
-| Bagian tugas | PIC | Status |
+| Barrier (Hambatan Tindakan) | Person dengan Authority | Tanggung Jawab / Respons Riil |
 |---|---|---|
-| Materi utama | A | Belum dimulai |
-| Kesimpulan | R | Belum dimulai |
-| Penggabungan slide | D | Belum dimulai |
+| Kekhawatiran pembaruan status rutin menambah beban kerja saat jadwal padat | Koordinator Kelompok (**R**) | Menyetujui uji coba terbatas satu siklus tugas dengan syarat tidak ada kewajiban pengecekan atau pelaporan harian. |
+| Kebiasaan menunggu bagian inti selesai sebelum melapor sehingga status tampak mendadak | PIC Bagian Tugas (**A**, **D**, **R**) | Memperbarui kolom *Status* setiap kali bagian berpindah tahap (*Belum dimulai*, *Proses*, *Selesai*). |
+| Akses edit tabel atau format yang membingungkan anggota saat berpindah tahap | Penyusun Alur (Saya) | Menyiapkan tabel tiga kolom (`Bagian`, `PIC`, `Status`) yang ringkas dan langsung bisa diakses seluruh anggota. |
+| Risiko alur tabel terasa kaku atau merepotkan pada tugas jangka pendek | Seluruh Anggota Tim (**R**, **A**, **D**) | Menggunakan hak kembali ke pesan chat tersemat apabila pembaruan tabel justru menambah *overhead*. |
 
-**Catatan bukti & batasan:** Halaman ini mendokumentasikan pemetaan *barrier/authority*, perbandingan opsi dan *trade-off*, *micro-agreement* eksplisit, serta rencana evaluasi pada H-1. Catatan ekspor chat mentah, log perubahan versi tabel bertanggal, dan hasil *review* H-1 yang terverifikasi secara eksternal belum dilampirkan pada berkas ini sehingga dinilai secara jujur sesuai tingkat bukti yang tersedia.
+Saya sebelumnya keliru menganggap bahwa ketersediaan tabel ringkas saja sudah otomatis membuat seluruh anggota memperbarui progres secara konsisten. *Discovery* koordinasi menunjukkan bahwa pembaruan hanya berjalan realistis apabila terikat pada perpindahan tahap, diperiksa pada H-1, dan memiliki jalur keluar (*stop rule*) yang jelas.
 
-## Refleksi, Penggunaan AI, & Feedback
+---
 
-- **Refleksi:** Membedakan *wish* dan *intention* dari *micro-agreement* dan *action* membantu mencegah asumsi bahwa keinginan untuk rapi sudah otomatis menjadi komitmen yang dapat dijalankan. Menetapkan *stop rule* dan *review* H-1 menjaga kesepakatan tetap realistis terhadap keterbatasan waktu dan tenaga tim.
-- **Penggunaan AI:** AI digunakan untuk membantu meninjau kelengkapan elemen *agreement* (*scope, owner, deadline, stop rule, review*), merapikan pemetaan *barrier* dan *trade-off*, serta menguji kejelasan bahasa. Pada draf awal, AI sempat menuliskan aturan pemantauan yang terlalu kaku dengan kewajiban laporan harian; bagian tersebut disesuaikan menjadi pembaruan saat berpindah tahap dan evaluasi pada H-1 agar sesuai dengan konteks kerja kelompok. AI tidak menetapkan keputusan maupun menggantikan penilaian atas dinamika tim.
+## Options dan Trade-off
 
-## Self-assessment
+Tiga opsi uji coba dirumuskan dan dinegosiasikan bersama tim untuk menyeimbangkan kejelasan status terhadap risiko beban koordinasi:
 
-| Dimensi | Skor | Evidence singkat |
+1. **Opsi 1 — Pelaporan Status Wajib Harian (Setiap Sore, Seluruh Tugas):**  
+   *Trade-off:* Menghasilkan visibilitas progres paling sering; namun risiko *reporting fatigue* sangat tinggi saat jadwal kuliah dan persiapan UAS padat, serta berpotensi memaksa pembaruan ketika belum ada perubahan tahap.
+2. **Opsi 2 — Pilot Satu Siklus Berbasis Tahap + Cek H-1 (Tabel 3 Kolom):**  
+   *Trade-off:* Frekuensi pembaruan lebih jarang dibanding laporan harian, tetapi beban kerja minimal, selaras dengan transisi tahap nyata, dan memiliki *stop rule* kembali ke pesan tersemat.
+3. **Opsi 3 — Mengandalkan Tanya-Jawab di Chat Grup Saja:**  
+   *Trade-off:* Tanpa alat tambahan atau format baru; namun status bagian mudah tenggelam di riwayat pesan dan koordinator masih harus menanyakan ulang secara manual.
+
+**Pilihan Konsensus:**  
+Tim menyepakati **Opsi 2** dengan syarat uji coba dibatasi pada satu siklus tugas, pembaruan dilakukan saat berpindah tahap, pemeriksaan utama dilakukan H-1 sebelum tenggat, dan setiap anggota berhak menghentikan alur ke pesan tersemat bila terasa merepotkan.
+
+---
+
+## Agreement Eksplisit
+
+> **Scope:** Uji coba pemantauan progres satu siklus tugas kelompok menggunakan tabel tiga kolom (`Bagian`, `PIC`, `Status`) dengan status *Belum dimulai*, *Proses*, dan *Selesai*.  
+> **Owner:** Saya menyiapkan struktur tabel dan akses awal; Koordinator (**R**) menyelaraskan urutan bagian; tiap PIC (**A**, **D**, **R**) memperbarui status bagian masing-masing saat berpindah tahap.  
+> **Deadline:** Tabel siap digunakan maksimal H-3 sebelum tenggat; pembaruan berjalan sepanjang siklus tugas; pemeriksaan bersama dilaksanakan pada **H-1**.  
+> **Evidence:** Kelengkapan status pada tabel di H-1, catatan ketepatan waktu penyatuan draf, dan umpan balik ringan mengenai kemudahan pengisian.  
+> **Stop Rule:** Uji coba dihentikan dan dikembalikan ke pesan tersemat apabila akses tabel bermasalah, status tidak terpakai hingga H-1, atau anggota menilai pembaruan justru menambah beban kerja.  
+> **Review:** Evaluasi singkat dilakukan pada sesi pemeriksaan **H-1** sebelum pengumpulan akhir.
+
+---
+
+## Action Evidence dan Adaptation
+
+Saat penyiapan awal, muncul catatan bahwa format tabel yang terlalu banyak kolom atau mewajibkan pengisian rutin berisiko diabaikan saat anggota sedang mengejar bagian teknis lain. Saya segera mengadaptasi format menjadi tabel tiga kolom sederhana (`Bagian`, `PIC`, `Status`) dengan aturan pengisian hanya saat berganti tahap dan evaluasi H-1.
+
+Pada siklus uji coba yang dijalankan, status bagian *Belum dimulai*, *Proses*, dan *Selesai* terlihat dalam satu tampilan sehingga koordinasi H-1 dapat difokuskan pada bagian yang masih berstatus *Proses* tanpa menanyakan ulang bagian yang sudah *Selesai*. Catatan status tabel H-1 dan rekap penyatuan bagian digunakan sebagai *action evidence*.
+
+AI dimanfaatkan untuk membantu merapikan rumusan *stop rule* dan membandingkan *trade-off* antaropsi. Otoritas keputusan alur, penetapan *stop rule*, dan penilaian kelayakan tetap dipegang oleh saya bersama rekan tim.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
 |---|---:|---|
-| Person & Character | 4 | *Authority*, jenis *barrier/affordability*, serta Posisi vs. Kepentingan tiap pihak dipetakan jelas dengan batas *closing* yang etis |
-| Objective & State | 3 | *Desire–action gap* dan transisi dari *wish/intention* ke *micro-agreement* terumuskan jelas, meski pengukuran *state* masih berbasis evaluasi kualitatif |
-| Repertoire, Language & AI | 4 | 3 opsi & *trade-off* seimbang, *micro-agreement* terstruktur, serta penyesuaian saran AI yang terlalu kaku dinyatakan transparan |
-| Response & Adaptation | 3 | Rencana *stop rule* dan evaluasi H-1 disusun untuk mengantisipasi beban koordinasi, namun belum disertai bukti adaptasi pasca-pelaksanaan aktual |
-| Agreement, Action & Relationship | 4 | *Scope, owner, deadline, definisi selesai, stop rule,* dan *review* terumuskan eksplisit dengan menjaga relasi setara serta kejujuran batas bukti |
+| **Person & Character** | 4 | Peran koordinator (**R**), PIC bagian (**A**, **D**), dan penyusun alur dibedakan jelas tanpa memaksakan beban seragam. |
+| **Objective & State** | 3 | Mengidentifikasi celah antara keinginan melihat progres dan kekhawatiran beban laporan rutin, lalu mengatasinya lewat pembatasan satu siklus. |
+| **Repertoire, Language & AI** | 4 | Menyusun *agreement* terukur dengan *scope, owner, deadline, evidence, stop rule*, dan *review* H-1; AI dibatasi pada perapihan draf kriteria. |
+| **Response & Adaptation** | 3 | Kekhawatiran terkait beban pengecekan rutin direspons dengan menyederhanakan tabel menjadi tiga kolom dan mengaitkan pembaruan dengan perpindahan tahap. |
+| **Agreement, Action & Relationship** | 4 | Memuat seluruh elemen kesepakatan eksplisit serta jalur keluar (*stop rule*) yang menjaga kenyamanan kerja sama tim. |
 
-**Total: 18/20 — Lanjut.**
+**Total Skor: 18/20 — Unggul.**
 
-{{< include ../includes/evidence-template.md >}}
+---
 
-***
+# Lampiran: Lembar Kerja Bab 10
 
-::: {.callout-note title="Penilaian Asesor"}
-**Skor:** - / 20
-**Evidence yang mendukung:** -
-**Prioritas perbaikan:** -
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+# Lembar Kerja Praktis: Dokumen Kesepakatan & Lingkar Komitmen
+**Bab 10: TAIDA IV — Kesepakatan dan Tindakan**
+
+---
+
+## 1. Identitas Proyek & Pihak yang Terlibat
+- **Nama Proyek/Gagasan:** Pilot Pemantauan Progres Tugas Kelompok Berbasis Tabel Tiga Kolom (`Bagian`, `PIC`, `Status`)
+- **Tanggal Diskusi:** Desember 2026
+- **Pihak-Pihak yang Menyusun Kesepakatan:**
+  1. **Pihak A (Inisiator / Penyusun Alur):** Saya (Mahasiswa / Anggota Tim)
+  2. **Pihak B (Koordinator & Rekan PIC):** Koordinator (**R**) serta PIC bagian (**A**, **D**)
+
+---
+
+## Bagian 1: Pemetaan Negosiasi Berbasis Kepentingan
+
+| Pihak | Posisi (Tuntutan/Solusi Kaku yang Diajukan) | Kepentingan (Kebutuhan Dasar, Dampak, atau Alasan Batin) |
+| :--- | :--- | :--- |
+| **Pihak A (Penyusun Alur)** | *"Pemantauan progres sebaiknya dipusatkan pada satu tabel agar status seluruh bagian langsung terlihat."* | *Mengurangi kebingungan status bagian yang tersebar di chat dan memastikan kesiapan integrasi sebelum tenggat.* |
+| **Pihak B (R, A, D)** | *"Jangan sampai ada kewajiban lapor atau cek rutin harian yang menyita waktu saat sedang mengerjakan bagian lain atau persiapan UAS."* | *Menjaga fokus eksekusi pada bagian masing-masing, menghindari *overhead* koordinasi, dan mempertahankan otonomi kerja.* |
+
+- **Poin Temu Kepentingan Utama:**  
+  *Seluruh pihak sepakat menguji pemusatan status pada satu siklus tugas dengan pembaruan hanya saat berpindah tahap dan pemeriksaan terfokus pada H-1, disertai hak kembali ke pesan tersemat bila justru menambah beban.*
+
+---
+
+## Bagian 2: Formula Kesepakatan Presisi (The Agreement Formula)
+
+| No | SIAPA (Peran & Nama Jelas) | Melakukan APA (Tindakan spesifik, operasional, & terukur) | KAPAN (Tenggat waktu: Hari, Tanggal, Jam) | Sumber Daya/Prasyarat (Alat, data, atau persetujuan yang dibutuhkan) | DEFINISI SELESAI (Kriteria konkret untuk menyatakan tugas tuntas) | Metode Tindak Lanjut (Melalui apa, kapan, dan kepada siapa dilaporkan) |
+| :-- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | **Saya** *(Penyusun Alur)* | Membuat dan membagikan tabel tiga kolom (`Bagian`, `PIC`, `Status`) berisi daftar bagian tugas dan status awal (*Belum dimulai*). | Awal siklus tugas (H-3 sebelum tenggat). | Daftar pembagian bagian tugas dan akses dokumen bersama. | Seluruh bagian tugas tercantum lengkap dengan PIC dan status awal yang dapat diakses semua anggota. | Menginformasikan tautan/format tabel di grup koordinasi tim. |
+| **2** | **Koordinator (R)** | Menyelaraskan prioritas urutan bagian dan meninjau status keseluruhan menjelang penyatuan draf. | Sepanjang siklus tugas dan pemeriksaan utama H-1. | Tabel status terisi dan draf awal tiap bagian. | Bagian prioritas dan bagian yang masih berstatus *Proses* teridentifikasi jelas pada H-1. | Menyampaikan catatan prioritas perbaikan pada sesi evaluasi H-1. |
+| **3** | **PIC Bagian (A, D, R)** | Memperbarui kolom *Status* bagian masing-masing (*Belum dimulai* → *Proses* → *Selesai*) setiap kali berpindah tahap pengerjaan. | Saat perpindahan tahap sebelum tenggat (maksimal H-1). | Akses ke tabel tiga kolom dan progres bagian masing-masing. | Status tiap bagian mencerminkan kondisi aktual saat pemeriksaan H-1 tanpa perlu ditanya satu per satu. | Menandai perubahan status langsung di tabel dan melapor bila ada hambatan kritis. |
+| **4** | **Seluruh Tim** | Menjalankan *stop rule* dengan mengembalikan alur ke pesan chat tersemat apabila tabel tidak terpakai atau menambah beban. | Kapan saja selama uji coba jika muncul hambatan atau saat review H-1. | Kesepakatan bersama dan riwayat pesan chat tersemat. | Keputusan lanjut atau kembali ke pesan tersemat tercatat jelas tanpa memicu ketegangan relasi. | Ditetapkan bersama pada saat *review* H-1. |
+
+---
+
+## Bagian 3: Kontrol Lingkar Komitmen (*Commitment Loop Checklist*)
+
+| Tahap Lingkar Komitmen | Status / Pelaksanaan | Catatan Verifikasi |
+| :--- | :--- | :--- |
+| **1. Kesepakatan Eksplisit** | Terpenuhi | *Scope* satu siklus tugas, peran tiap pihak, *deadline* H-1, dan *stop rule* ke pesan tersemat dirumuskan jelas. |
+| **2. Kesiapan Prasyarat & Sumber Daya** | Terpenuhi | Tabel tiga kolom (`Bagian`, `PIC`, `Status`) disiapkan sederhana agar tidak membebani saat pengisian. |
+| **3. Eksekusi & Pemantauan Tahap** | Terpenuhi | Pembaruan dikaitkan dengan perpindahan tahap dan diperiksa pada H-1 tanpa kewajiban laporan harian. |
+| **4. *Stop Rule* & Evaluasi (*Review*)** | Terpenuhi | Mekanisme kembali ke pesan tersemat tersedia bila menambah beban, dan evaluasi dilakukan pada H-1. |
