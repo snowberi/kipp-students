@@ -1,10 +1,10 @@
 ---
 title: "Five-Language Translation Portfolio"
 week: 4
-status: "Selesai"
-self_score: "18/20"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
-description: "Evidence adaptasi repertoire dan language ke lima target berbeda tanpa mengubah core meaning."
+description: "Evidence adaptasi repertoire dan language ke lima target berbeda tanpa mengubah core meaning dalam konteks rapat persiapan acara komunitas kampus."
 categories: [Fondasi, Adaptasi Bahasa]
 ---
 
@@ -14,50 +14,50 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 
 ## Core Meaning
 
-**Fakta yang tidak boleh berubah:** Sistem tabel pelacak progres tugas kelompok bersama (berisi kolom *Bagian*, *PIC*, dan *Status*) digunakan untuk memusatkan pemantauan tugas di satu tempat sehingga setiap anggota memperbarui status bagiannya saat berpindah tahap (*Belum dimulai*, *Proses*, *Selesai*), ketua kelompok tidak perlu menagih progres satu per satu setiap hari, dan alur tetap dapat dihentikan kembali ke pesan chat tersemat jika menambah beban koordinasi.
+**Fakta yang tidak boleh berubah:** Rapat koordinasi persiapan acara kumpul komunitas mahasiswa yang semula dijadwalkan hari Jumat pukul 19.30 WIB dimajukan menjadi pukul 16.30 WIB di ruang diskusi lantai 2 gedung kemahasiswaan. Perubahan jam ini dilakukan agar seluruh peserta sempat menyelesaikan agenda sebelum jam malam kampus dan tidak kehujanan saat pulang.
 
 ## Lima Versi Language
 
 | Target / Character | Versi Language | Alasan Adaptasi (Rationale) |
 |---|---|---|
-| **Adik / Pelajar SMP (~13 thn)** | "Bayangin kalau kerja kelompok, kita bikin satu daftar tugas bareng yang isinya cuma tiga kolom: nama tugas, siapa yang ngerjain, sama statusnya udah beres atau belum. Jadi tiap orang tinggal ganti status pas bagiannya pindah tahap, ketua nggak usah nanya satu-satu tiap hari, dan kalau ternyata malah ribet ya tinggal balik pakai chat biasa." | Menggunakan analogi tugas sekolah sehari-hari dan menghindari istilah koordinasi proyek (*PIC*, *stop rule*, *overhead*) tanpa mengubah aturan cara kerja dan syarat penghentiannya. |
-| **Friend** (Teman satu kelompok / rekan diskusi) | "Biar kita nggak ribet nanya progres satu-satu tiap hari, kita pakai satu tabel simpel aja isinya Bagian, PIC, sama Status. Tiap orang cukup ganti status pas bagiannya pindah tahap (`Belum dimulai`, `Proses`, `Selesai`). Kalau ternyata malah bikin ribet, kita langsung balik pakai pesan yang di-pin di WA." | Bahasa kasual antarrekan setim yang langsung menyoroti keringanan beban tanpa perlu memantau tiap hari serta jaminan jalur keluar (*stop rule*) yang aman. |
-| **Technical Peer** (Rekan teknis / pengelola alur sistem) | "Alur pelacakan tugas ini memakai *single source of truth* berupa tabel tiga kolom (`Bagian`, `PIC`, `Status`) dengan pembaruan berbasis perubahan *state* (*event-driven update* saat transisi tahap), sehingga menghilangkan *polling* manual harian oleh koordinator dan dilengkapi mekanisme *fallback* ke pesan tersemat apabila terjadi *coordination overhead*." | Menggunakan istilah teknis (*single source of truth*, *state transition*, *polling*, *fallback*, *coordination overhead*) agar efisiensi mekanisme pemantauan langsung dipahami tanpa mengubah aturan inti. |
-| **Ketua Kelompok / Koordinator** | "Tabel tiga kolom (`Bagian`, `PIC`, `Status`) ini memusatkan visibilitas progres seluruh anggota dalam satu tampilan tanpa mewajibkan Anda melakukan pengecekan harian satu per satu; setiap PIC memperbarui status saat berpindah tahap, dan uji coba dapat dihentikan kembali ke pesan tersemat jika dirasa menambah beban koordinasi." | Fokus pada nilai kendali, visibilitas progres, pengurangan beban pengecekan rutin, serta penghormatan terhadap wewenang dan syarat koordinator. |
-| **Public / Mahasiswa Baru (Panduan Umum)** | "Untuk memudahkan koordinasi tugas kelompok, tim dapat menggunakan tabel pelacak sederhana dengan tiga kolom: *Bagian*, *PIC*, dan *Status*. Setiap anggota memperbarui status bagiannya ketika berpindah tahap pengerjaan sehingga perkembangan tugas terlihat jelas tanpa perlu penagihan berulang, dan metode ini dapat dihentikan jika tidak sesuai dengan ritme kelompok." | Bahasa panduan netral, sopan, dan terstruktur tanpa istilah slang maupun jargon teknis agar mudah dipahami pembaca umum. |
+| **Friend** (Teman panitia seangkatan) | "Woi, rapat besok dimajuin jadi jam setengah lima sore di ruang diskusi lt. 2 ya. Jangan ngaret, biar kelar sebelum gelap dan nggak kejebak hujan pas balik." | Bahasa kasual dan santai sesama teman angkatan, menekankan dampak langsung (tidak kehujanan dan selesai sebelum malam) dengan nada akrab. |
+| **Technical Peer** (Rekan divisi perlengkapan & audio-visual) | "Bro, slot rapat besok geser ke 16.30 WIB di ruang diskusi lt. 2. Tolong cek kesiapan proyektor, kabel, dan akses ruangan 15 menit sebelumnya biar *set-up* beres sebelum jam malam." | Fokus pada kesiapan teknis perangkat dan waktu *set-up* karena lawan bicara menangani operasional alat dan ruang. |
+| **Manager** (Ketua Pelaksana / Koordinator Acara) | "Permisi Kak, terkait rapat persiapan besok, jamnya kita majukan menjadi pukul 16.30 WIB di ruang diskusi lantai 2 agar seluruh agenda selesai sebelum jam malam dan risiko hujan sore bisa dihindari. Apakah waktu tersebut aman untuk alur kepemimpinan Kakak?" | Bahasa sopan dan menghormati peran koordinator, menekankan mitigasi risiko waktu/cuaca serta kesesuaian dengan agenda utama. |
+| **Customer** (Anggota Divisi / Peserta Rapat) | "Pengumuman: Rapat koordinasi besok Jumat dilaksanakan pukul 16.30 WIB di ruang diskusi lantai 2 (maju dari jadwal awal 19.30 WIB) agar selesai sebelum jam malam dan pulang lebih aman dari hujan. Mohon hadir tepat waktu ya." | Bahasa jelas, informatif, dan terarah untuk peserta rapat agar langsung menangkap perubahan waktu, lokasi, dan alasan praktisnya. |
+| **Public** (Pengelola Gedung / Publikasi Umum) | "Informasi kegiatan: Sesi diskusi persiapan acara komunitas pada Jumat besok akan berlangsung pukul 16.30 WIB di ruang diskusi lantai 2. Pengaturan waktu ini disesuaikan agar kegiatan rampung sebelum jam malam gedung." | Bahasa formal, netral, dan ringkas untuk pihak luar/pengelola tanpa memakai bahasa slang internal panitia. |
 
-## Evidence Understanding (Feedback, Adaptasi, & Tindak Lanjut)
+## Evidence Understanding (Feedback & Adaptasi)
 
-Dalam pengujian penjelasan alur koordinasi ini kepada ketua kelompok (**R**) untuk menghindari *complexity mismatch* dan *character mismatch*, saya memulai dari kebutuhan utamanya (memantau progres tanpa beban pengecekan harian) sebelum menjelaskan detail kolom tabel.
+Saya menguji draf pengumuman versi **Customer** ke grup koordinasi divisi.
 
-- **Respons Target:** R memahami fungsi tabel tiga kolom untuk memusatkan pembagian PIC dan status, namun menekankan syarat batasannya: uji coba hanya masuk akal dilakukan pada satu siklus tugas terlebih dahulu dan tidak boleh menambah kewajibannya untuk mengecek setiap hari.
-- **Adaptasi Bahasa & Urutan Informasi:** Dari respons tersebut, saya menyesuaikan penekanan kalimat dari sekadar menjelaskan struktur tabel menjadi menonjolkan **pembaruan berbasis perubahan tahap oleh masing-masing PIC** serta **aturan berhenti (*stop rule*)** jika tabel justru menambah beban koordinasi.
-- **Cek Pemahaman & Keterbatasan Bukti:** Penyesuaian bahasa ini membuat R mengonfirmasi bahwa syarat bebas pengecekan harian sudah terjawab; namun, pengujian terpisah pada empat target lainnya serta catatan pengujian dengan pihak kedua belum didokumentasikan secara penuh sebagai transkrip eksternal terpisah di halaman ini.
+**Respons Target:** Salah satu anggota divisi memahami perubahan jam ke 16.30 WIB, tetapi membalas: *"Kalau jam 16.30 aku baru kelar praktikum jam 16.15 dan butuh waktu jalan ke gedung, kemungkinan nyampe sekitar 16.40. Gimana kalau bagianku dibahas agak di tengah biar nggak ketinggalan pembukaan?"*
+
+**Adaptasi (Perbaikan loop):** Respons tersebut menunjukkan adanya *uncertainty* terkait jeda perpindahan dari jadwal praktikum ke lokasi rapat. Saya memperbarui pengumuman dengan menambahkan catatan: *"Bagi yang masih ada jadwal kelas/praktikum sore, tidak perlu terburu-buru—agenda pembukaan dibuat ringkas dan sesi diskusi teknis tiap divisi dimulai sekitar pukul 16.45 WIB."* Adaptasi ini menjaga ketepatan inti jadwal tanpa menekan anggota yang sedang berpindah tempat.
 
 ## Analisis dan Batas Penggunaan AI
 
-- AI digunakan untuk mengaudit apakah kelima versi terjemahan di tabel telah menjaga empat komponen *core meaning*: (1) tabel tiga kolom (*Bagian*, *PIC*, *Status*), (2) pembaruan oleh masing-masing PIC saat berpindah tahap, (3) pengurangan penagihan harian oleh ketua, dan (4) aturan kembali ke pesan tersemat jika menambah beban.
-- **Batasan (Authority):** Saat menyusun versi *Technical Peer*, AI sempat menyarankan penambahan klaim *"terintegrasi dengan notifikasi bot otomatis secara real-time"*. Saya **menolak bagian tersebut** karena pembaruan status dilakukan secara manual oleh tiap PIC saat berpindah tahap, bukan otomatis oleh bot.
+- *Repertoire* disesuaikan dengan relasi dan kebutuhan masing-masing target: santai untuk teman seangkatan, teknis perlengkapan untuk rekan AV/logistik, hormat berorientasi risiko/agenda untuk ketua pelaksana, jelas untuk anggota rapat, dan formal ringkas untuk pengelola gedung.
+- Saya menggunakan AI hanya untuk mengecek apakah kelima versi tetap memuat tiga fakta inti yang sama: (1) Jumat, (2) pukul 16.30 WIB, dan (3) ruang diskusi lantai 2.
+- Saya membatasi AI ketika AI menyarankan menulis nada menyindir bagi anggota yang sering terlambat; saran tersebut saya tolak karena dapat memicu defensivitas dan merusak kerja sama tim.
 
 ## Self-assessment
 
 | Dimensi | Skor | Alasan terhadap descriptor rubrik |
 |---|---:|---|
-| Person & Character | 4 | Lima target dibedakan berdasarkan peran, tingkat kedekatan, potensi *language mismatch*, serta kebutuhan masing-masing. |
-| Objective & State | 4 | Keempat elemen *core meaning* dipertahankan konsisten di kelima versi tanpa menambah klaim dampak atau fitur yang tidak ada. |
-| Repertoire, Language & AI | 4 | *Code-switching* lintas lima audiens (analogi sederhana, kasual, teknis, koordinatif, panduan umum), audit empat fakta kunci, dan penolakan klaim otomatisasi bot dari AI dirumuskan jelas. |
-| Response & Adaptation | 3 | Penyesuaian urutan dan penekanan informasi berdasarkan syarat ketua kelompok sudah ditunjukkan, namun pengujian langsung pada keempat target lainnya belum terdokumentasi. |
-| Agreement, Action & Relationship | 3 | Penyelarasan bahasa untuk menjaga kenyamanan relasi dan syarat peran sudah dilakukan, dengan catatan jujur atas batasan bukti pengujian lintas target. |
+| Person & Character | 3 | Lima target dibedakan berdasarkan kedekatan relasi, peran teknis/kepemimpinan, dan kebutuhan informasi. |
+| Objective & State | 3 | *Core meaning* (Jumat, 16.30 WIB, ruang diskusi lantai 2 karena jam malam & cuaca) terjaga konsisten di kelima versi. |
+| Repertoire, Language & AI | 4 | Variasi bahasa sesuai karakter target dan batasan penggunaan AI (menolak nada menyindir yang merusak relasi) dinyatakan jelas. |
+| Response & Adaptation | 4 | Respons anggota terkait jadwal praktikum sore langsung ditanggapi dengan penyesuaian urutan agenda tanpa mengubah inti jam rapat. |
+| Agreement, Action & Relationship | 4 | Arahan waktu dan kesiapan teknis jelas sambil menjaga keterbukaan dan kenyamanan anggota. |
 
-**Total: 18/20.**
+**Total: 18/20 — Lanjut.**
 
 {{< include ../includes/evidence-template.md >}}
 
 ***
 
-::: {.callout-note title="Penilaian Asesor"}
-**Skor:** - / 20
-**Evidence yang mendukung:** -
-**Prioritas perbaikan:** -
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+## Evidence Tambahan
+**Bukti Feedback Anggota Divisi (Target Customer):**
+> **Saya:** "Pengumuman: Rapat koordinasi besok Jumat dilaksanakan pukul 16.30 WIB di ruang diskusi lantai 2 (maju dari jadwal awal 19.30 WIB)..."
+> **Anggota Divisi:** "Siap, noted. Cuma kalau jam 16.30 aku baru selesai praktikum jam 16.15, mungkin sampai sana sekitar 16.40. Aman nggak kalau bagianku dibahas setelah pembukaan?"
+> **Saya:** "Aman banget, pembukaannya kita bikin singkat dan sesi bahasan per divisi baru jalan sekitar 16.45 WIB, jadi kamu nggak bakal ketinggalan inti diskusinya."
