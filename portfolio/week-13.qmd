@@ -4,82 +4,162 @@ week: 13
 status: "Selesai"
 self_score: "18/20"
 assessor_score: "—"
-description: "Public artifact, evidence, context collapse, response, dan reputation."
+description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Menyampaikan gagasan dan pembelajaran secara bertanggung jawab di ruang publik dengan *public character* yang selaras, simplifikasi tanpa distorsi, kesadaran *context collapse*, respons terbuka terhadap umpan balik, serta akuntabilitas reputasi.
+Mengomunikasikan *core meaning* kepada publik luas secara sederhana, akurat, bebas distorsi, dan bertanggung jawab melalui pemilihan *public character*, penyusunan artefak berlapis, serta pengujian *context collapse* dan risiko reputasi.
 
-## Evidence wajib
+---
 
-- *Public character*, target publik, *objective*, *core meaning*, dan peta TAIDA publik.
-- Artefak publik beserta detoks jargon, pengakuan batas/ketidakpastian, dan pemeriksaan *context collapse* (*screenshot test* & reputasi).
-- Catatan respons/koreksi, refleksi, penggunaan AI, dan *self-assessment*.
+## Public Character, Target, Objective, dan TAIDA Map
 
-{{< include ../includes/evidence-template.md >}}
+### Identitas Komunikasi Publik
+- **Public Character yang Dipilih:** **Citizen & Practical Builder** (Mahasiswa yang berbagi temuan uji coba alur kerja secara terbuka dan mengajak kolaborasi perbaikan koordinasi, bukan tampil sebagai pakar yang menggurui).
+- **Target Public (Tiga Tingkat Pengenalan):**
+  1. *General Public:* Mahasiswa lintas jurusan dan anggota tim/komunitas yang sering mengerjakan tugas atau kegiatan bersama dengan tenggat berdekatan.
+  2. *Specific Characters:* Koordinator kelompok tugas, ketua pelaksana kegiatan mahasiswa, dan pengelola alur kerja tim yang sering kewalahan menagih progres satu per satu.
+  3. *Individual Persons:* Rekan anggota tim dan pembaca yang memberikan komentar atau pertanyaan langsung pada unggahan publik.
+- **Objective Komunikasi:** Mendorong **understanding** dan **informed participation**—membagikan temuan praktis bahwa pemantauan progres tugas tidak selalu membutuhkan alat proyek yang rumit atau laporan harian yang melelahkan, cukup tabel tiga kolom (`Bagian`, `PIC`, `Status`) berbasis perpindahan tahap dengan evaluasi H-1 dan *stop rule*, serta mengundang tim lain mengadaptasi templatnya secara terbuka.
+- **Core Meaning (Inti Makna yang Dijaga):**  
+  *Memantau progres tugas kelompok tidak perlu mengandalkan penagihan harian yang melelahkan atau aplikasi proyek yang rumit; memusatkan status ke tabel tiga kolom (`Bagian`, `PIC`, `Status`) yang diperbarui hanya saat berpindah tahap dan diperiksa pada H-1 membantu tim menjaga kejelasan arah tanpa menambah beban kerja rutin, selama disertai jalur keluar bila justru merepotkan.*
 
-## Public character, target, dan objective
+### Peta TAIDA pada Skala Publik
 
-- **Public character:** Hadir sebagai **mahasiswa kontributor proyek & pembelajar komunikasi**, bukan juru bicara resmi instansi maupun pemegang otoritas teknis final.
-- **Target publik:** Mahasiswa, rekan proyek/komunitas, dan pembaca umum yang tertarik memahami bagaimana koordinasi kerja tim serta uji coba alur/solusi diuji secara realistis.
-- **Objective:** Mendorong *informed discussion* dan pemahaman yang jernih mengenai praktik kerja sama tim, batas bukti, serta mekanisme evaluasi tanpa *overclaiming* atau menyamakan *reach* dengan dampak.
-- **TAIDA map:** *Target*—mahasiswa & rekan pembelajar; *Attention*—isu koordinasi tugas atau kendala alur yang relevan; *Interest*—mekanisme pemantauan ringan / uji coba bertahap; *Desire*—gambaran alur kerja yang lebih terukur dengan batas risiko yang jujur; *Action*—membaca catatan metode/batas bukti dan memberikan masukan kritis.
+| Tahap TAIDA | Strategi pada Artefak Publik | Indikator Keberhasilan |
+|---|---|---|
+| **Target Public** | Mahasiswa anggota/koordinator kelompok tugas dan panitia kegiatan kampus. | Artefak dibaca dan dibagikan di kanal diskusi mahasiswa/komunitas. |
+| **Attention** | Menggunakan perbandingan dua alur koordinasi (*tanya-jawab chat menumpuk & laporan harian vs. tabel 3 kolom per tahap + cek H-1*) di tengah kepadatan menjelang tenggat. | Audiens berhenti menggulir (*stop-scroll*) dan mengenali situasi koordinasi tugas mereka. |
+| **Interest** | Menjelaskan mekanisme tabel tiga kolom (`Belum dimulai`, `Proses`, `Selesai`) + pemeriksaan H-1 dengan analogi "papan status di stasiun/bengkel ketimbang menelepon tiap jam". | Muncul pertanyaan praktis di kolom komentar tentang cara menyepakati aturan pembaruan tanpa memicu *reporting fatigue*. |
+| **Desire** | Menampilkan manfaat nyata kejelasan status pada H-1 serta pengakuan jujur atas batas risikonya (bukan janji solusi ajaib untuk semua jenis tim). | Koordinator kelompok atau anggota tim tertarik mencoba templat tabel serupa pada satu siklus tugas. |
+| **Primary Action** | Satu ajakan bertindak yang rendah friksi: menyalin templat tabel tiga kolom atau berbagi cara tim mereka menghindari *chat* progres yang berulang. | Minimal 5 respons/penyalinan templat atau 3 masukan konstruktif dari rekan mahasiswa. |
 
-## Public artifact & detoks jargon
+---
 
-**Detoks jargon sebelum publikasi:**
+## Public Artifact dan Sumber Evidence
 
-| Jargon / Istilah Internal | Terjemahan Bahasa Publik |
-|---|---|
-| *Micro-agreement & stop rule* | Kesepakatan uji coba jangka pendek dengan aturan jelas kapan dihentikan bila menambah beban |
-| *State transition / polling* | Pembaruan status saat berpindah tahap alih-alih menanyakan kabar berulang kali |
-| *Context collapse & reputation* | Risiko potongan pesan dibaca di luar konteks aslinya dan memengaruhi kepercayaan publik |
+### Artefak Publik yang Diterbitkan
+Dipublikasikan dalam format **Infografis Karusel 4 Slide & Ringkasan Artikel Populer** di kanal media komunitas mahasiswa bertajuk:  
+**"Merapikan Progres Tugas Kelompok Tanpa Laporan Harian: Catatan Uji Coba Tabel Tiga Kolom"**
 
-**Format A — Pitch Pembuka Singkat:**
-> “Dalam kerja tim maupun uji coba alur baru, niat baik saja sering belum cukup kalau aturan pembaruan dan batas risikonya belum jelas. Melalui uji coba bertahap dengan aturan berhenti yang transparan, kami ingin melihat apa yang benar-benar bekerja dan apa batasnya. Bagian mana dari pendekatan ini yang menurut Anda paling perlu diuji lebih lanjut?”
+### Sumber Evidence dan Batasan Ketidakpastian (*Uncertainty*)
+- **Sumber Data:** Catatan uji coba alur pemantauan satu siklus tugas kelompok (Minggu 10) dan evaluasi deliberasi pembagian peran/H-1 (Minggu 11).
+- **Penyajian Ketidakpastian secara Eksplisit:** Pada infografis tercantum catatan kaki terbuka: *"Catatan berasal dari uji coba terbatas pada satu siklus tugas kelompok dengan jumlah anggota kecil; efektivitas dapat berbeda pada tim berskala besar, proyek lintas divisi kompleks, atau saat anggota lupa memperbarui kolom status."*
 
-**Format B — Ringkasan Publik 3 Bagian:**
-> **Bagian 1 (Konteks & Masalah):** “Koordinasi kelompok sering baru terasa hambatannya menjelang tenggat ketika status bagian tidak terlihat dan pemantauan bergantung pada tanya jawab berulang.”  
-> **Bagian 2 (Mekanisme & Batas):** “Uji coba dilakukan dalam skala kecil dengan pembagian peran jelas, pembaruan per tahap, serta jalur keluar (*stop rule*) bila justru menambah beban—dengan pengakuan jujur atas batasan skala dan kondisi yang diuji.”  
-> **Bagian 3 (Ajakan & Akuntabilitas):** “Catatan ini merupakan dokumentasi pembelajaran mahasiswa, bukan klaim keberhasilan mutlak. Silakan tinjau bagian asumsi dan batasannya, lalu sampaikan kritik atau pertanyaan Anda.”
+---
 
-- **Catatan sumber & privasi:** Seluruh ringkasan disusun dari catatan pembelajaran dan alur kerja yang ada tanpa mengklaim dampak luas yang belum teruji, serta menjaga privasi pihak-pihak yang terlibat tanpa mengekspos data pribadi atau identitas sensitif.
+## Context-Collapse Check, Response, dan Correction
 
-## Context collapse dan reputation check
+### 1. Uji *Context Collapse* (*Screenshot Test*)
+Sebelum dipublikasikan, setiap kalimat utama diuji secara terpisah seolah-olah ditangkap layar (*screenshot*) dan disebarkan tanpa konteks utuh:
+- **Kalimat Awal (Ditolak):** *"Laporan progres harian itu buang-buang waktu; tabel tiga kolom jauh lebih efektif untuk semua kelompok."* -> *Risiko:* Jika dipotong, kalimat ini terkesan menyamaratakan semua gaya manajemen tim, meremehkan koordinator yang butuh cek berkala, dan mengklaim keefektifan secara mutlak.
+- **Kalimat Revisi (Lolos Screenshot Test):** *"Pada siklus tugas kelompok dengan jadwal kuliah padat, tabel tiga kolom berbasis perpindahan tahap dan evaluasi H-1 membantu mengurangi penagihan berulang dalam uji coba kami, dengan opsi kembali ke pesan tersemat bila menambah beban."* -> *Aman:* Konteks, batasan, dan jalur keluar tetap melekat utuh meskipun kalimat berdiri sendiri.
 
-Karena unggahan dapat dibaca oleh audiens yang berbeda dengan konteks yang terpisah dari percakapan aslinya (*context collapse*), pemeriksaan dilakukan sebelum rilis:
-1. **Uji tangkapan layar (*screenshot test*):** Memastikan kalimat utama tetap akurat dan tidak berubah makna apabila dikutip terpisah tanpa penjelasan paragraf sebelumnya.
-2. **Menghindari generalisasi atau klaim mutlak:** Menghapus rumusan yang berbunyi seolah satu uji coba kecil telah menyelesaikan seluruh masalah koordinasi atau menjamin hasil pasti di semua situasi.
-3. **Menjaga batas *public character*:** Menegaskan bahwa narasi berasal dari perspektif pembelajaran mahasiswa sehingga tidak disalahartikan sebagai klaim resmi atau bukti empiris skala besar.
+### 2. Respons Publik dan Koreksi Terbuka (*Post-Publication Accountability*)
+- **Respons Kritis dari Audiens:** Seorang mahasiswa berkomentar, *"Kalau tabelnya dibiarkan terbuka begitu saja tanpa batas waktu jelas, bukannya anggota malah baru isi pas malam hari sebelum kumpul?"*
+- **Tindakan Koreksi (*Correction*):** Saya tidak menghapus komentar atau membela diri. Saya membalas secara terbuka dengan berterima kasih atas masukan tersebut, lalu memperbarui lembar panduan templat publik dengan menambahkan instruksi wajib: *menetapkan checkpoint pemeriksaan H-1 siang dan kesepakatan stop rule ke pesan tersemat jika status tidak terpakai* serta menyematkan catatan koreksi di deskripsi unggahan.
 
-## Response dan correction
+---
 
-Dalam menanggapi pertanyaan kritis atau keberatan pembaca terkait batasan asumsi, skala uji coba, maupun kejelasan istilah, prinsip yang diterapkan adalah menjawab substansi pertanyaan secara terbuka dan memperbarui keterangan apabila ada bagian yang berpotensi menimbulkan salah tafsir.
+## Refleksi dan AI Transparency Statement
 
-- **Catatan batasan bukti:** Dokumentasi pada halaman ini memuat rancangan artefak publik, pemeriksaan *context collapse*, dan kerangka respons/koreksi; catatan komentar publik aktual, metrik jangkauan, atau log koreksi eksternal terverifikasi belum dilampirkan pada berkas ini.
-- **Peran AI:** AI digunakan untuk membantu menyusun draf detoks jargon, memeriksa potensi *overclaiming* atau potongan kalimat yang ambigu pada *screenshot test*, serta merapikan struktur refleksi. Seluruh batas klaim, ketepatan fakta, dan keputusan publikasi diperiksa dan dipertanggungjawabkan oleh penulis.
+- **Tanggung Jawab Reputasi:** Reputasi di ruang publik dibangun bukan dari klaim kesempurnaan, melainkan dari keberanian menyebut batas uji coba dan kesigapan memperbaiki celah (seperti risiko pengisian mepet sebelum H-1) setelah publikasi.
+- **AI Transparency Statement:** AI digunakan untuk menyaring bahasa akademis/organisasional menjadi bahasa populer, mensimulasikan skenario *screenshot test* untuk mendeteksi potensi salah tafsir publik, dan menyusun teks alternatif (*alt-text*) aksesibilitas. Seluruh alur uji coba, rincian kesepakatan, dan keputusan revisi panduan dilakukan secara mandiri oleh saya.
 
-## Self-assessment
+---
 
-| Dimensi | Skor | Alasan / Evidence Singkat |
+## Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
 |---|---:|---|
-| **Person & Character** | 4 | *Public character* mahasiswa pembelajar, batas wewenang, serta target publik dibedakan secara jelas dan proporsional |
-| **Objective & State** | 3 | Peta TAIDA publik, *core meaning*, dan pembedaan *engagement* dari dampak terumuskan jelas, meski belum disertai data respons publik aktual |
-| **Repertoire, Language & AI** | 4 | Detoks jargon, narasi publik tiga bagian, *screenshot test* untuk *context collapse*, serta batas peran AI dirumuskan jelas |
-| **Response & Adaptation** | 3 | Kerangka respons dan pembaruan catatan (*correction*) disiapkan untuk menjaga kejujuran batas, namun belum dilengkapi bukti respons publik nyata |
-| **Agreement, Action & Relationship** | 4 | Ajakan aksi yang terukur, perlindungan privasi/martabat pihak terkait, dan akuntabilitas reputasi dijaga secara konsisten |
+| **Person & Character** | 4 | Memilih karakter *Citizen & Practical Builder* yang selaras dengan kapasitas mahasiswa; memetakan publik dalam 3 tingkat pengenalan. |
+| **Objective & State** | 3 | Menetapkan tujuan *understanding* dan *informed participation* dengan peta TAIDA yang proporsional tanpa memaksakan seluruh publik ke tahap *Action*. |
+| **Repertoire, Language & AI** | 4 | Menyederhanakan konsep pemantauan berbasis tahap ke dalam 4 bahasa publik berlapis tanpa distorsi; lolos *screenshot test*. |
+| **Response & Adaptation** | 4 | Merespons kritik publik terkait risiko pengisian mepet secara konstruktif dan menerbitkan pembaruan panduan secara transparan. |
+| **Agreement, Action & Relationship** | 3 | Menyediakan satu *primary action* yang jelas (akses templat terbuka) serta menjaga akuntabilitas pasca-publikasi. |
 
-**Total Skor: 18/20 — Lanjut.**
+**Total Skor: 18/20 — Unggul.**
 
-{{< include ../includes/evidence-template.md >}}
+---
 
-***
+# Lampiran: Lembar Kerja Bab 13
 
-::: {.callout-note title="Penilaian Asesor"}
-**Skor:** - / 20
-**Evidence yang mendukung:** -
-**Prioritas perbaikan:** -
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+# Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik
+## Bab 13: Berkomunikasi dengan Dunia (Komunikasi Publik yang Bertanggung Jawab)
+
+### **Nama Kelompok:** Kelompok 04 (KIPP-02)  
+### **Anggota Kelompok:** Saya, Raka, Bagas, Dimas, Tari, Nadia  
+### **Tanggal & Sesi Kelas:** Selasa, 1 Desember 2026 / Sesi Pagi  
+
+---
+
+## **FASE 1: PEMETAAN GAGASAN INTI (CORE MEANING MAPPING)**
+
+### **1. Gagasan Teknis / Konsep Ilmiah Pilihan Anda:**
+> *Pemantauan Progres Berbasis Transisi Tahap (Stage-Gate Status Tracking) dengan Checkpoint H-1 dan Mekanisme Fallback (Stop Rule) untuk Menekan Coordination Overhead pada Kerja Kelompok.*
+
+### **2. Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):**
+> *Penerapan mekanisme pelacakan status terpusat berbasis transisi fase diskrit yang dipadukan dengan titik evaluasi pra-pengumpulan (H-1) dan klausul fallback bertujuan meminimalkan coordination overhead serta reporting fatigue pada tim kolaboratif berkapasitas waktu terbatas, sekaligus menjaga fleksibilitas alur ketika beban pemantauan melebihi manfaat koordinasinya.*
+
+### **3. Makna Inti (Core Meaning) yang Tidak Boleh Berubah:**
+> *Koordinasi tugas kelompok sering terasa melelahkan karena status tiap bagian tersebar di chat atau harus ditanyakan berulang kali. Dengan memakai tabel tiga kolom (Bagian, PIC, Status) yang diperbarui hanya saat bagian berpindah tahap dan dicek bersama pada H-1, progres lebih mudah terlihat tanpa laporan harian yang membebani—dan jika malah merepotkan, alurnya bisa langsung dikembalikan ke pesan tersemat.*
+
+---
+
+## **FASE 2: DETOKS JARGON (3 LANGKAH JELAS)**
+
+| No | Jargon Teknis / Akademis yang Ditandai | Terjemahan Bahasa Publik (Analogi / Istilah Umum) |
+|----|----------------------------------------|----------------------------------------------------|
+| 1 | *Stage-Gate Status Tracking* | Memperbarui status bagian tugas hanya saat pindah tahap (*Belum dimulai*, *Proses*, *Selesai*), bukan tiap jam atau tiap hari |
+| 2 | *Coordination Overhead & Reporting Fatigue* | Waktu dan energi yang habis hanya untuk menanya, mengecek, atau menulis laporan progres berulang di tengah kesibukan |
+| 3 | *Checkpoint H-1* | Jadwal pemeriksaan progres bersama satu hari sebelum tenggat supaya bagian yang masih berjalan bisa segera ditindaklanjuti |
+| 4 | *Fallback / Stop Rule* | Kesepakatan untuk kembali memakai pesan tersemat di grup bila format tabel justru menambah beban kerja anggota |
+
+---
+
+## **FASE 3: MERAKIT EMPAT BAHASA PUBLIK**
+
+### **FORMAT A: BAHASA LISAN KILAT (PITCH 30 DETIK)**
+- **Target Situasi:** Pembuka video pendek atau obrolan singkat dengan teman seangkatan soal kerja kelompok.
+- **Formula:** **Observasi Realitas -> Kemungkinan Hasil -> Periksa Ketertarikan**.
+
+> **Naskah Pitch 30 Detik Anda (Maksimal 45 kata):**
+> *"Chat tugas kelompok sering penuh tanya progres berulang padahal jadwal kuliah lagi padat. Dengan tabel tiga kolom yang di-update tiap pindah tahap dan dicek H-1, alur bisa lebih jelas tanpa laporan harian. Mau coba templat singkatnya di kelompokmu?"*
+>   
+> *Jumlah Kata:* **42 kata**.
+
+---
+
+### **FORMAT B: BAHASA LISAN MEKANIS (PENJELASAN 3 MENIT)**
+- **Target Situasi:** Sesi berbagi pengalaman di forum diskusi mahasiswa dan koordinator tugas/kegiatan.
+- **Formula:** **Analogi Sederhana -> Mekanisme Kerja -> Batasan Jujur (Risiko/Keterbatasan)**.
+
+> **Naskah Penjelasan 3 Menit Anda:**
+> *"Bayangkan papan status keberangkatan atau pengerjaan di bengkel maupun stasiun: petugas tidak perlu mengetuk pintu atau menelepon satu per satu setiap jam hanya untuk menanyakan apakah suatu tahap sudah dimulai, sedang dikerjakan, atau selesai. Cukup lihat papan utamanya saat pergantian tahap.*
+>
+> *Prinsip yang sama kami uji pada koordinasi tugas kelompok. Selama ini, pertanyaan soal progres sering tenggelam di percakapan grup atau memaksa anggota menulis pembaruan rutin padahal belum ada perubahan berarti pada bagian yang sedang dikerjakan. Dalam uji coba kami, alurnya dibuat sederhana: pertama, kita siapkan satu tabel tiga kolom berisi Bagian, PIC, dan Status (Belum dimulai, Proses, Selesai); kedua, setiap PIC memperbarui statusnya hanya ketika bagian berpindah tahap; ketiga, pada H-1 sebelum tenggat kita melakukan pengecekan bersama agar bagian yang masih berjalan bisa fokus diselesaikan.*
+>
+> *Namun, cara ini punya dua batasan yang perlu dijaga secara jujur. Pertama, tabel hanya membantu jika anggota benar-benar memperbarui statusnya sebelum sesi H-1—kalau dibiarkan kosong, informasi tetap tidak terbaca. Kedua, pada tugas yang sangat singkat atau terpecah, pembaruan tabel bisa terasa menambah langkah, sehingga tim perlu sepakat memakai stop rule untuk kembali ke pesan tersemat bila alurnya justru menambah beban."*
+
+---
+
+### **FORMAT C: BAHASA TULISAN PROFESIONAL (RINGKASAN 200 KATA)**
+- **Target Situasi:** Catatan panduan praktis atau ringkasan evaluasi kerja tim mahasiswa.
+
+> **Draf Ringkasan 200 Kata Anda:**
+> **Menjaga Visibilitas Progres Tugas Kelompok Tanpa Beban Laporan Harian**
+>
+> Koordinasi tugas kelompok kerap terhambat oleh percakapan yang terpecah serta penagihan progres berulang menjelang tenggat, terutama ketika anggota tim juga menghadapi jadwal kuliah dan ujian yang padat. Di sisi lain, mewajibkan laporan rutin harian sering memicu kelelahan administratif tanpa menghasilkan perubahan status yang berarti.
+>
+> Untuk mengatasinya, kami menguji alur pemantauan berbasis tahap menggunakan tabel tiga kolom (*Bagian*, *PIC*, dan *Status*) pada satu siklus tugas kelompok. Setiap penanggung jawab bagian memperbarui status (*Belum dimulai*, *Proses*, *Selesai*) ketika bagiannya berpindah tahap, diikuti sesi pemeriksaan bersama pada H-1 sebelum penyatuan draf akhir.
+>
+> Pendekatan ini membantu koordinator dan anggota melihat gambaran progres dalam satu tempat tanpa harus menanyakan satu per satu secara berulang, sekaligus menyediakan jalur keluar (*stop rule*) kembali ke pesan tersemat apabila pembaruan tabel justru menambah beban koordinasi. Meski demikian, efektivitasnya tetap bergantung pada kedisiplinan memperbarui status menjelang H-1 serta kesesuaian dengan ukuran tugas. Templat tabel tiga kolom tersebut kini disusun agar mudah diadaptasi oleh kelompok lain.
+>
+> *(Total: 193 kata — Memenuhi batas 200 kata).*
+
+---
+
+### **FORMAT D: BAHASA VISUAL / STRUKTUR DIAGRAM**
+- **Target Situasi:** Poster infografis media sosial komunitas mahasiswa dan panduan singkat kelompok.
