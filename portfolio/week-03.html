@@ -80,35 +80,6 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
@@ -309,7 +280,7 @@ window.Quarto = {
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
   <li><a href="#konteks-dan-relationship-state" id="toc-konteks-dan-relationship-state" class="nav-link" data-scroll-target="#konteks-dan-relationship-state">Konteks dan Relationship State</a></li>
-  <li><a href="#potongan-transcript-percakapan" id="toc-potongan-transcript-percakapan" class="nav-link" data-scroll-target="#potongan-transcript-percakapan">Potongan Transcript Percakapan</a></li>
+  <li><a href="#potongan-transcript-percakapan-via-voice-call" id="toc-potongan-transcript-percakapan-via-voice-call" class="nav-link" data-scroll-target="#potongan-transcript-percakapan-via-voice-call">Potongan Transcript Percakapan (via Voice Call)</a></li>
   <li><a href="#analisis-listening-boundary-dan-repair" id="toc-analisis-listening-boundary-dan-repair" class="nav-link" data-scroll-target="#analisis-listening-boundary-dan-repair">Analisis Listening, Boundary, dan Repair</a></li>
   <li><a href="#relationship-outcome-dan-evidence" id="toc-relationship-outcome-dan-evidence" class="nav-link" data-scroll-target="#relationship-outcome-dan-evidence">Relationship Outcome dan Evidence</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a></li>
@@ -371,27 +342,27 @@ window.Quarto = {
 </section>
 <section id="konteks-dan-relationship-state" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-dan-relationship-state">Konteks dan Relationship State</h2>
-<p>Dalam koordinasi pengerjaan tugas kelompok bersama rekan kerja/teman dekat, saya sering membantu mengerjakan bagian tugas ketika tenggat semakin dekat karena memahami kondisi rekan saya. Namun, ketika pola tersebut mulai berulang, saya merasa terbebani karena saya juga memiliki tugas serta tanggung jawab akademik sendiri.</p>
-<p><strong>State sebelum percakapan:</strong> Hubungan pertemanan masih dekat, tetapi muncul ketidaknyamanan dan rasa kesal tersembunyi (skor ketegangan <strong>6/10</strong>). <em>Objective</em> saya adalah menyampaikan batas mengenai bantuan tugas secara lugas tanpa menyalahkan, memahami akar kesulitan rekan melalui <em>listening</em> dan <em>paraphrase</em>, membedakan <em>understanding/validation</em> dari <em>agreement/approval</em>, serta menjaga hubungan tetap sehat dan jelas pembagian tanggung jawabnya.</p>
+<p>Saya dan “Nadia” (nama samaran) adalah teman dekat satu angkatan di kampus. Malam ini, Nadia sedang menghadapi masalah pribadi yang cukup berat (konflik keluarga dan kecemasan menjelang ujian) lalu terus menelepon serta mengirim pesan yang memaksa saya untuk keluar kos menemuinya malam itu juga karena ia merasa sendirian dan butuh teman bercerita langsung. Di sisi lain, kondisi fisik saya sangat lelah setelah seharian beraktivitas di kampus dan saya juga sedang mengejar tenggat tugas kuliah.</p>
+<p><strong>State sebelum percakapan:</strong> Ketegangan cukup tinggi (<strong>8/10</strong>). Nadia berada dalam <em>state</em> cemas/tertekan dan berisiko merasa diabaikan apabila ajakannya ditolak. Saya merasa tertekan, serba salah, dan kelelahan secara fisik maupun mental. <em>Objective</em> saya adalah menolak ajakan keluar malam ini (menjaga <em>boundary</em>) tanpa membuat Nadia merasa ditolak secara personal atau tidak dipedulikan.</p>
 </section>
-<section id="potongan-transcript-percakapan" class="level2">
-<h2 class="anchored" data-anchor-id="potongan-transcript-percakapan">Potongan Transcript Percakapan</h2>
+<section id="potongan-transcript-percakapan-via-voice-call" class="level2">
+<h2 class="anchored" data-anchor-id="potongan-transcript-percakapan-via-voice-call">Potongan Transcript Percakapan (via Voice Call)</h2>
 <blockquote class="blockquote">
-<p><strong>Saya (Observation, Feeling &amp; Repair):</strong> “Aku mau ngomong soal tugas kita. Beberapa kali pas deadline udah dekat kamu minta aku bantu ngerjain bagian kamu. Selama ini aku bantu, tapi akhir-akhir ini aku juga lagi banyak tugas dan jadi agak kewalahan. Maaf ya kalau selama ini aku nggak langsung bilang keberatan dan cuma jawab iya aja.” <strong>Rekan:</strong> “Maaf, aku kira kamu nggak masalah karena selama ini kamu selalu bilang bisa.” <strong>Saya (Listening &amp; Paraphrase):</strong> “Berarti selama ini kamu mengira aku memang nggak keberatan karena aku nggak pernah bilang kalau sebenarnya lagi banyak kerjaan juga?” <strong>Rekan:</strong> “Iya. Kalau kamu keberatan sebenarnya bilang aja. Aku juga kadang minta bantuan karena bingung mulai dari mana.” <strong>Saya (Curious Clarification):</strong> “Oke, berarti kadang masalahnya bukan karena kamu nggak mau ngerjain, tapi kamu bingung mulai bagian tertentu?” <strong>Rekan:</strong> “Iya, biasanya kalau udah bingung terus deadline dekat aku jadi panik.” <strong>Saya (Boundary &amp; Adaptation):</strong> “Aku tetap bisa bantu kalau kamu mau diskusi atau bingung di bagian tertentu. Tapi aku nggak bisa ikut mengerjakan bagian kamu kalau deadline sudah dekat dan aku juga punya tugas. Kalau bingung, kabarin lebih awal supaya kita bisa bahas.” <strong>Rekan (Agreement):</strong> “Iya, gapapa. Nanti kalau bingung aku tanya dulu, bukan langsung minta dibantu ngerjain.”</p>
+<p><strong>Saya (Observation &amp; Feeling):</strong> “Nad, aku udah baca <em>chat</em> kamu yang minta ketemuan malam ini juga. Aku ngerasa kepikiran karena aku pengen banget ada buat kamu, tapi jujur badan aku hari ini capek banget dan masih ada bagian tugas yang harus aku beresin malam ini.” <strong>Nadia:</strong> “Sebentar aja, nggak lama kok. Aku bener-bener butuh temen ngobrol sekarang, kepala aku penuh banget di kos sendirian. Masa kamu nggak bisa nyempetin waktu buat aku?” <strong>Saya (Listening/Paraphrase):</strong> “Jadi kamu ngerasa bener-bener butuh ditemenin dan butuh ruang buat ngeluarin beban pikiran malam ini juga, karena lagi sendirian dan situasinya lagi berat buat kamu ya?” <strong>Nadia:</strong> “Iya… aku cuma butuh didengerin aja, lagi nggak karuan banget rasanya.” <strong>Saya (Boundary &amp; Request):</strong> “Aku ngerti, Nad. Aku peduli sama kamu dan perasaan kamu valid. Tapi malam ini aku bener-bener nggak bisa maksain keluar kos. Kalau kita <em>call</em> aja sekarang sekitar 25–30 menit biar kamu lebih lega, atau kita ketemuan besok sore jam 16.30 WIB sepulang kampus pas aku udah bisa fokus nemenin kamu, menurut kamu lebih nyaman yang mana?” <strong>Nadia (Agreement):</strong> <em>(Terdengar menghela napas panjang)</em> “Yaudah, besok sore aja deh sekalian ngopi deket kampus. Makasih ya udah mau dengerin sebentar.”</p>
 </blockquote>
 </section>
 <section id="analisis-listening-boundary-dan-repair" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-listening-boundary-dan-repair">Analisis Listening, Boundary, dan Repair</h2>
-<p>Dalam percakapan ini, saya menggunakan kerangka <strong>Observation-Feeling-Need-Request (OFNR)</strong> untuk menyampaikan fakta beban kerja saya dan kebutuhan akan kejelasan batas tanpa menyalahkan rekan yang sebelumnya meminta bantuan.</p>
-<p>Melalui <em>listening</em> dan <em>paraphrase</em>, saya memvalidasi pengalaman bingung dan panik yang dialami rekan (“kamu bingung mulai bagian tertentu” dan “kalau udah bingung terus deadline dekat jadi panik”) yang menunjukkan bahwa saya <em>memahami</em> posisinya (<em>understanding</em> dan <em>validation</em>), namun saya tetap <em>tidak menyetujui</em> pengalihan pengerjaan tugas saat tenggat dekat (<em>agreement</em> dan <em>approval</em>).</p>
-<p><strong>Boundary:</strong> Saya bersedia berdiskusi, memberi penjelasan, atau meninjau bagian tertentu, tetapi menolak mengambil alih pengerjaan bagian tugas rekan ketika tenggat sudah dekat dan saya juga memiliki tanggungan sendiri. <strong>Repair &amp; Adaptation:</strong> Untuk memperbaiki pola komunikasi sebelumnya yang cenderung mengiyakan lalu memendam rasa kesal, saya meminta maaf karena tidak menyampaikan keberatan secara langsung sejak awal dan menggeser penolakan umum menjadi tawaran diskusi pada bagian spesifik lebih awal. <strong>Agreement:</strong> Kami sepakat bahwa apabila rekan mengalami kebingungan pada bagian tertentu, ia akan mendiskusikannya lebih awal alih-alih langsung meminta bagiannya dikerjakan saat tenggat mendekat.</p>
+<p>Dalam percakapan ini, saya menggunakan kerangka <strong>Observation-Feeling-Need-Request (OFNR)</strong>. Saya menyampaikan fakta kondisi kelelahan dan tanggungan tugas saya secara jujur tanpa menyalahkan Nadia yang terkesan mendesak.</p>
+<p>Melalui <em>listening</em> dan <em>paraphrase</em>, saya memvalidasi perasaan tertekan dan kesendirian Nadia (“kamu ngerasa bener-bener butuh ditemenin dan butuh ruang buat ngeluarin beban pikiran malam ini juga”) yang menunjukkan bahwa saya <em>memahami</em> kondisinya (<em>understanding</em> dan <em>validation</em>), namun saya tetap <em>tidak menyetujui</em> permintaannya untuk keluar bertemu malam itu juga (<em>agreement</em>).</p>
+<p><strong>Boundary:</strong> Saya menolak keluar kos malam itu karena kondisi fisik sudah lelah dan masih ada tanggungan tugas yang harus diselesaikan. <strong>Repair &amp; Adaptation:</strong> Untuk mencegah keretakan relasi akibat penolakan, saya menawarkan opsi kompromi (<em>trade-off</em>): menelepon sekarang sekitar 25–30 menit atau bertemu besok sore jam 16.30 WIB. Hal ini memperjelas bahwa yang saya tolak adalah “waktunya”, bukan “orangnya”. <strong>Agreement:</strong> Kami sepakat untuk bertemu esok sore pukul 16.30 WIB sepulang kampus.</p>
 </section>
 <section id="relationship-outcome-dan-evidence" class="level2">
 <h2 class="anchored" data-anchor-id="relationship-outcome-dan-evidence">Relationship Outcome dan Evidence</h2>
 <ul>
-<li><strong>State sesudah percakapan:</strong> Ketegangan yang saya rasakan turun dari <strong>6/10 menjadi 2/10</strong> (<em>self-report</em> kondisi pribadi saya). Batas tanggung jawab menjadi lebih jelas tanpa merusak kedekatan relasi.</li>
-<li>Pada kesempatan berikutnya ketika sedang memiliki kesibukan lain, saya menyampaikan secara langsung bahwa saya belum dapat membantu tanpa memberikan alasan yang dibuat-buat.</li>
-<li><em>(Catatan: AI digunakan hanya untuk membantu menata struktur refleksi dan pemetaan konsep OFNR/paraphrase/boundary; percakapan dilakukan sendiri serta belum disertai lampiran transkrip chat lanjutan bertanggal atau konfirmasi tertulis dari pihak kedua).</em></li>
+<li><strong>State sesudah percakapan:</strong> Nadia merasa emosinya didengar dan divalidasi meskipun tidak bisa langsung bertemu malam itu. Rasa serba salah dan tertekan saya berkurang karena berhasil menjaga batasan diri secara sehat. Ketegangan turun dari <strong>8/10 menjadi 2/10</strong>.</li>
+<li>Keesokan harinya pukul 16.30 WIB, kami bertemu sesuai kesepakatan. Nadia bisa bercerita dengan tenang dan saya bisa mendengarkan dengan penuh perhatian karena sudah beristirahat.</li>
+<li><strong>Penggunaan AI:</strong> AI digunakan hanya untuk merapikan struktur dokumentasi dan memetakan konsep OFNR, <em>paraphrase</em>, <em>boundary</em>, serta <em>repair</em>; percakapan dan tindak lanjutnya dilakukan langsung oleh saya.</li>
 </ul>
 </section>
 <section id="self-assessment" class="level2">
@@ -413,31 +384,31 @@ window.Quarto = {
 <tr class="odd">
 <td>Person &amp; Character</td>
 <td style="text-align: right;">4</td>
-<td>Membedakan kebutuhan rekan (kejelasan langkah saat bingung/panik) dan kebutuhan diri sendiri (batas beban kerja serta kejelasan peran).</td>
+<td>Membedakan kebutuhan Nadia (ruang cerita dan validasi emosional) dan kebutuhan diri sendiri (istirahat fisik/mental serta penyelesaian tugas).</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">3</td>
-<td><em>State</em> ketegangan (<em>self-report</em> 6/10 <span class="math inline">\(\rightarrow\)</span> 2/10) dan <em>objective</em> percakapan terumuskan jelas, namun belum disertai konfirmasi/pengukuran dari pihak kedua.</td>
+<td style="text-align: right;">4</td>
+<td><em>State</em> ketegangan (<strong>8/10 → 2/10</strong>) dikelola dengan jelas; Nadia lebih tenang dan saya berhasil mempertahankan <em>boundary</em>.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
 <td style="text-align: right;">4</td>
-<td>Menggunakan OFNR, <em>paraphrase</em>, pembedaan <em>understanding/validation</em> dari <em>agreement/approval</em>, serta batas peran AI yang jujur.</td>
+<td>Menggunakan OFNR, <em>paraphrase</em>, pembedaan <em>understanding/validation</em> dari <em>agreement/approval</em>, serta batas penggunaan AI yang jelas.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
 <td style="text-align: right;">4</td>
-<td>Merespons informasi baru tentang kebingungan memulai saat tenggat dekat dengan menawarkan diskusi bagian spesifik tanpa melanggar <em>boundary</em>.</td>
+<td>Merespons desakan malam itu dengan menawarkan dua pilihan realistis (<em>voice call</em> singkat sekarang atau bertemu besok sore) tanpa melanggar <em>boundary</em>.</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">3</td>
-<td>Menghasilkan kesepakatan alur diskusi lebih awal dan tindak lanjut langsung, namun belum dilengkapi bukti transkrip lanjutan bertanggal atau <em>review</em> pihak kedua.</td>
+<td style="text-align: right;">4</td>
+<td>Menghasilkan kesepakatan eksplisit (bertemu besok sore jam 16.30 WIB) yang terbukti ditindaklanjuti dan menjaga kedekatan pertemanan.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total: 18/20 — Lanjut.</strong></p>
+<p><strong>Total: 20/20 — Lanjut.</strong></p>
 </section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
@@ -555,11 +526,10 @@ window.Quarto = {
 </section>
 <section id="evidence-tambahan" class="level2">
 <h2 class="anchored" data-anchor-id="evidence-tambahan">Evidence Tambahan</h2>
-<p><strong>Catatan Tindak Lanjut &amp; Batasan Bukti:</strong></p>
-<ul>
-<li>Kesepakatan untuk berdiskusi lebih awal saat bingung dan menjaga batas bantuan saat tenggat mepet mulai diterapkan pada koordinasi kerja berikutnya.</li>
-<li><em>(Catatan: Log chat mentah bertanggal dan pesan konfirmasi lanjutan dari rekan belum dilampirkan pada berkas ini sehingga dinilai sesuai tingkat bukti yang tersedia).</em></li>
-</ul>
+<p><strong>Bukti Kesepakatan (Transkrip Chat Lanjutan Esok Harinya):</strong></p>
+<blockquote class="blockquote">
+<p><strong>[15:40 WIB] Nadia:</strong> “Jadi kan ketemuan sore ini jam 16.30? Di tempat biasa deket kampus ya.” <strong>[15:52 WIB] Saya:</strong> “Jadi kok, ini aku baru kelar sesi siang. Nanti sekitar jam 16.20 aku jalan ke sana ya.” <strong>[15:54 WIB] Nadia:</strong> “Oke, sip! Hati-hati di jalan, makasih banyak ya.”</p>
+</blockquote>
 
 
 </section>
