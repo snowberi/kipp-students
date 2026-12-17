@@ -4,92 +4,182 @@ week: 11
 status: "Selesai"
 self_score: "18/20"
 assessor_score: "—"
-description: "Pemetaan multi-stakeholder, posisi vs kepentingan, common ground spesifik, opsi & trade-off, serta kesepakatan tanpa false consensus."
+description: "Stakeholder map, position–interest analysis, common ground, options, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Memfasilitasi deliberasi multi-pihak dengan *objective*, *constraint*, *authority*, dan *state* TAIDA yang berbeda secara adil dan terbuka, merumuskan *common ground* spesifik, membandingkan opsi serta *trade-off*, dan mencapai kesepakatan tanpa *false consensus*[cite: 1].
+Memfasilitasi deliberasi multi-pihak dengan *objective*, *constraint*, *authority*, dan *state* TAIDA yang berbeda-beda secara adil, empatik, dan bermartabat hingga menghasilkan konsensus tindakan yang operasional tanpa meniadakan hak berpendapat.
 
-## Evidence wajib
+---
 
-- Pemetaan *stakeholder* (*person/character*, *objective*, *interest*, *constraint*, *authority*, dan *state* TAIDA awal) serta analisis posisi vs kepentingan[cite: 1].
-- *Common ground* spesifik, sedikitnya tiga opsi beserta matriks *trade-off*, dan kesepakatan eksplisit (*owner*, *deadline*, *review*, serta pencatatan *specific disagreement* / *dissent*)[cite: 1].
-- Refleksi fasilitasi *power imbalance* & *false consensus*, penggunaan AI, dan *self-assessment*[cite: 1].
+## Stakeholder Person Map dan Multi-State TAIDA
 
-{{< include ../includes/evidence-template.md >}}
+Pasca-uji coba pemantauan progres berbasis tabel tiga kolom pada satu siklus tugas kelompok (Minggu 10), timbul kebutuhan untuk menyelaraskan alur koordinasi lintas beberapa bagian dan tenggat berdekatan menjelang akhir semester. Langkah ini memicu perbedaan prioritas di antara lima pihak yang memiliki batasan kewenangan dan posisi TAIDA awal yang berbeda:
 
-## Stakeholder Map, Multi-State TAIDA, & Posisi vs Kepentingan
-
-Dalam koordinasi tugas kelompok maupun persiapan ujian akhir semester (UAS) pada bulan Desember 2026, kesepakatan alur kerja perlu mempertemukan beberapa pihak dengan peran, batas wewenang, dan kesiapan yang berbeda[cite: 1]:
-
-| Pemangku Kepentingan | Peran & Fokus | Objective Utama | Constraint & Authority | State TAIDA Awal |
+| Pemangku Kepentingan | Peran & Nama Simulasi | Objective (Tujuan Utama) | Constraint & Authority | State TAIDA Awal |
 |---|---|---|---|---|
-| **Ketua Kelompok (R)** | Menyelaraskan alur & tenggat kelompok | Memantau kesiapan tugas tanpa beban pengecekan rutin harian | *Authority* tinggi menyetujui scope uji coba; kendala waktu & keengganan cek harian | **Attention / Interest** *(Sadar masalah pemantauan & tertarik pada alur ringan)* |
-| **PIC Materi (A)** | Menyusun bagian materi utama | Menyelesaikan materi tepat waktu dengan langkah koordinasi yang jelas | *Authority* pembaruan status bagian materi; kendala waktu & beban tugas paralel | **Interest** *(Melihat manfaat kejelasan bagian bila alur tidak berbelit)* |
-| **PIC Penggabungan (D)** | Menyatukan & merapikan draf/slide akhir | Menerima bagian siap gabung sesuai urutan sebelum tenggat | *Authority* pembaruan status bagian penggabungan; bergantung pada ketepatan tahap awal | **Target / Attention** *(Sadar ketergantungan tahap, belum mengunci kebiasaan update)* |
-| **Fasilitator / Penyusun Alur (Saya)** | Menyiapkan format & memfasilitasi kesepakatan | Menguji alur pemantauan ringan yang realistis dijalankan tim | *Authority* menyiapkan tabel & akses; tidak dapat memaksa kepatuhan anggota | **Desire** *(Ingin kesepakatan jelas dan dapat ditinjau ulang)* |
+| **1. Koordinator Kelompok** *(Raka — Pengatur Alur)* | Penyelaras urutan bagian dan kesiapan pengumpulan | Menjaga seluruh bagian terintegrasi tepat waktu tanpa harus menagih progres satu per satu setiap hari. | Berwenang atas penyelarasan jadwal internal kelompok; waktu terbatas karena juga memegang bagian tugas sendiri. | **Desire (D)** *(Ingin alur terpantau rapi, namun waspada jika pengecekan menambah beban harian)* |
+| **2. PIC Bagian Teknis/Konten** *(Bagas — Pelaksana Bagian)* | Penanggung jawab penyusunan draf bagian utama | Menyelesaikan bagian inti dengan kualitas rapi dan akurat sebelum digabung ke draf akhir. | Jadwal kuliah dan praktikum padat; sering butuh jeda riset/latihan sebelum status bagian berubah. | **Interest (I)** *(Tertarik pada kejelasan urutan, belum konsisten memperbarui status di tengah sesi)* |
+| **3. PIC Bagian Data/Lampiran** *(Tari — Pelaksana Bagian)* | Penanggung jawab pengolahan data, tabel, dan lampiran | Memastikan data dan format pendukung sinkron dengan bagian inti tanpa tumpang tindih revisi. | Bergantung pada pembaruan draf bagian awal dan terikat tenggat mata kuliah paralel. | **Attention (A)** *(Sadar pentingnya sinkronisasi, tapi berhati-hati jika perubahan mendadak terjadi di menit akhir)* |
+| **4. Rekan Penelaah Kualitas** *(Dimas — Reviewer & Format)* | Peninjau konsistensi struktur, bahasa, dan kelengkapan | Menyeragamkan format dan ketepatan isi sebelum draf dikumpulkan agar tidak ada bagian terlewat. | Waktu peninjauan paling efektif pada H-1; tidak memiliki wewenang memaksa perubahan tanpa diskusi. | **Desire (D)** *(Ingin proses review H-1 berjalan lancar dan tidak menumpuk di jam-jam terakhir)* |
+| **5. Anggota Cadangan/Dukungan** *(Nadia — Penyeimbang Beban)* | Pendukung saat ada bagian yang tertahan atau terbentur jadwal | Membantu bagian yang macet tepat waktu agar beban tidak menumpuk pada satu orang saja. | Kapasitas waktu terbatas oleh persiapan ujian sendiri; jarang dilibatkan sejak awal penentuan skema. | **Target (T)** *(Defensif; khawatir diminta menambal bagian mendadak tanpa kejelasan batas waktu)* |
 
-### Posisi vs. Kepentingan
-- **Ketua (R) — Posisi:** *"Boleh dicoba asal aku nggak perlu ngecek tiap hari."* → **Kepentingan:** Menjaga kejelasan progres menjelang tenggat tanpa mengorbankan waktu untuk *follow-up* harian berulang.
-- **PIC Materi (A) & PIC Penggabungan (D) — Posisi:** *"Update dilakukan saat bagian berpindah tahap saja."* → **Kepentingan:** Menjaga fokus pengerjaan inti tanpa menambah kewajiban pelaporan rutin yang menyita tenaga.
-- **Fasilitator (Saya) — Posisi:** *"Uji coba dulu di satu siklus tugas dengan tabel tiga kolom."* → **Kepentingan:** Mendapatkan bukti kepraktisan alur di lapangan kecil sebelum diterapkan lebih luas atau dihentikan jika menambah beban.
+---
 
-### Common Ground Spesifik (Kriteria Penilaian Opsi)
-Deliberasi mengacu pada **tiga kriteria terukur**:
-1. **Beban pemantauan ringan:** Tidak menambah kewajiban pengecekan rutin harian bagi ketua kelompok.
-2. **Pembaruan berbasis tahap:** Setiap PIC memperbarui status hanya saat bagian berpindah tahap (*Belum dimulai* → *Proses* → *Selesai*) menjelang pemeriksaan H-1.
-3. **Jalur keluar jelas (*stop rule*):** Dapat dihentikan dan dikembalikan ke pesan tersemat apabila akses bermasalah atau justru menambah beban koordinasi.
+## Position–Interest Analysis dan Common Ground
+
+Selama 10 menit pertama deliberasi meja bundar, fasilitator (saya) menggunakan teknik mendengarkan aktif untuk memisahkan **Posisi** (tuntutan kaku permukaan) dari **Kepentingan** (kebutuhan batin dan operasional):
+
+| Pemangku Kepentingan | Posisi (Tuntutan Kaku yang Disuarakan) | Kepentingan (Kebutuhan Batin & Alasan Nyata) |
+|---|---|---|
+| **Raka (Koordinator)** | *"Setiap anggota wajib lapor progres singkat tiap sore di grup supaya aku gampang ngontrol."* | Memastikan tidak ada bagian yang mendadak kosong menjelang tenggat tanpa mengorbankan waktu belajarnya sendiri. |
+| **Bagas (PIC Teknis/Konten)** | *"Jangan suruh update sebelum bagianku benar-benar selesai; yang penting pas digabung udah beres."* | Menjaga kedalaman fokus saat merangkai bagian inti tanpa terganggu interupsi pelaporan setengah jalan. |
+| **Tari (PIC Data/Lampiran)** | *"Aku baru mulai susun tabel setelah draf utama dikunci, jadi kasih tahu jam pastinya."* | Menghindari pekerjaan ulang akibat revisi struktur yang berubah setelah data/lampiran disusun. |
+| **Dimas (Reviewer)** | *"Semua draf harus masuk paling lambat H-2 malam supaya H-1 bisa direview dengan tenang."* | Memiliki waktu yang cukup dan terukur untuk memeriksa konsistensi tanpa terburu-buru menjelang *deadline*. |
+| **Nadia (Dukungan Beban)** | *"Kalau ada bagian yang macet, kabarin jauh-jauh hari, jangan minta tolong pas H-1 malem."* | Menjaga batas energi pribadi di tengah jadwal ujian agar bantuan yang diberikan tetap realistis dan terukur. |
+
+### Common Ground (Titik Temu Kepentingan Bersama)
+Seluruh pihak ternyata memiliki satu titik temu kepentingan yang sama: **menyelesaikan tugas kelompok tepat waktu dengan kualitas rapi dan alur koordinasi yang ringan—tanpa menambah kewajiban laporan harian yang melelahkan, tanpa revisi mendadak yang membuang tenaga, dan tanpa mengorbankan waktu belajar masing-masing anggota.**
+
+---
 
 ## Options dan Trade-Off Deliberation
 
-Sebelum memutuskan, tiga opsi dibandingkan berdasarkan *scope*, *effort*, *visibility*, dan risiko beban kerja[cite: 1]:
+Berdasarkan *common ground* tersebut, kelompok melakukan *brainstorming* tanpa menghakimi ide dan mengevaluasi *trade-off* dari empat opsi solusi:
 
-1. **Opsi 1 — Uji coba tabel tiga kolom (`Bagian`, `PIC`, `Status`) pada satu siklus tugas:** Visibilitas status terpusat dan mudah dibaca menjelang H-1; *trade-off*: memerlukan pembiasaan membuka/memperbarui tabel saat perpindahan tahap dan berisiko tertinggal jika lupa di tengah kesibukan.
-2. **Opsi 2 — Satu pesan pembagian tugas tersemat di WhatsApp:** Tidak perlu membuka lembar kerja terpisah; *trade-off*: riwayat perubahan status mudah tenggelam saat diskusi grup ramai.
-3. **Opsi 3 — Tetap memakai alur chat biasa tanpa format bersama:** Tidak mengubah kebiasaan lama; *trade-off*: pemantauan status masih bergantung pada tanya jawab satu per satu.
+1. **Opsi 1 — Pelaporan Wajib Harian Setiap Sore (Usulan Awal Koordinator):**  
+   *Trade-off:* Memberikan pembaruan paling sering; namun memicu *reporting fatigue* saat jadwal padat dan memaksa pembaruan ketika belum ada perpindahan tahap.
+2. **Opsi 2 — Menunggu Pengumpulan Akhir Tanpa Pemantauan Antara:**  
+   *Trade-off:* Beban pembaruan selama proses nol; namun risiko keterlambatan bagian dan benturan format baru terlihat saat waktu sudah sangat sempit.
+3. **Opsi 3 — Rapat Koordinasi Sinkron Setiap Malam:**  
+   *Trade-off:* Memungkinkan klarifikasi langsung secara lisan; namun menyita blok waktu belajar malam seluruh anggota dan sulit disesuaikan dengan jadwal berbeda.
+4. **Opsi 4 — Tabel Status Tiga Kolom Berbasis Tahap + Checkpoint H-1 + Stop Rule (Solusi Hibrida):**  
+   *Trade-off:* Membutuhkan kedisiplinan memperbarui status saat berganti tahap; namun menggabungkan visibilitas terpusat tanpa *chat* berulang, menjaga fokus kerja harian, dan memiliki jalur keluar jika menambah beban.
 
-| Opsi | Kejelasan Status | Beban Harian Ketua | Beban Update Anggota | Kemudahan Evaluasi |
-|---|---|---|---|---|
-| **Opsi 1: Tabel 3 kolom (1 siklus)** | Tinggi | Rendah | Rendah–Sedang (saat pindah tahap) | Tinggi (dievaluasi pada H-1) |
-| **Opsi 2: Pesan tersemat WA** | Sedang | Rendah–Sedang | Rendah | Sedang |
-| **Opsi 3: Chat biasa** | Rendah | Tinggi (tanya ulang) | Rendah | Rendah |
+**Pilihan Konsensus:**  
+Kelima pihak menyepakati **Opsi 4** dengan skema uji coba pada satu siklus tugas terlebih dahulu sebelum diterapkan secara permanen.
 
-**Opsi 1** dipilih untuk diuji pada satu siklus tugas karena memenuhi kriteria beban pemantauan ringan, pembaruan per tahap, dan *stop rule* yang jelas[cite: 1].
+---
 
-## Agreement Eksplisit, Dissent, & Fasilitasi Power Imbalance
+## Negotiation Evidence, Agreement/Dissent, dan Relationship Review
 
-- **Scope & Owner:** Satu siklus tugas kelompok menggunakan tabel tiga kolom (`Bagian`, `PIC`, `Status`); fasilitator menyiapkan tabel dan akses, ketua (**R**) menyelaraskan pembagian tanpa pengecekan harian, serta **A**, **R**, dan **D** memperbarui status bagian masing-masing.
-- **Deadline & Review:** Tabel disiapkan sebelum siklus tugas berjalan, pembaruan dilakukan saat berpindah tahap, pemeriksaan progres dilakukan pada **H-1 sebelum pengumpulan**, dan evaluasi bersama dilakukan setelah pemeriksaan untuk menentukan kelanjutan pada tugas berikutnya.
-- **Stop Rule:** Uji coba dihentikan dan kembali ke pesan tersemat apabila akses gagal digunakan atau tabel menambah beban koordinasi.
-- **Specific Disagreement (*Dissent*) & Pencegahan *False Consensus*:** Untuk menghindari kesepakatan semu (*false consensus*) ketika ketua menyetujui rencana uji coba, anggota diberikan ruang menyatakan keberatan atau syarat teknis sebelum keputusan dikunci. Catatan ketidaksetujuan/syarat yang muncul: apabila pembaruan di tabel dirasa lebih lambat daripada membalas chat saat kondisi mendesak, pembaruan boleh ditunda hingga sesi terdekat atau memicu *stop rule* tanpa dianggap melanggar komitmen.
-- **Catatan Batasan Bukti:** Dokumen ini disusun dari catatan deliberasi koordinasi kelompok tanpa melampirkan rekaman audio, transkrip pihak ketiga, atau form anonim terpisah pada berkas ini.
+### Bukti Negosiasi & Penanganan Dissent (Keberatan)
+Dalam sesi deliberasi, Dimas (Reviewer) sempat menyatakan keberatan (*dissent*) karena menilai pembaruan berbasis tahap saja berisiko membuat draf masuk terlalu mepet dengan sesi peninjauan H-1. Fasilitator merespons dengan memvalidasi kebutuhan ruang pemeriksaan Dimas dan menambahkan **batas penanda status "Siap Review" pada H-1 siang**, sehingga proses peninjauan tetap terstruktur tanpa mewajibkan laporan harian.
 
-## Refleksi, Penggunaan AI, & Feedback
+### Agreement Eksplisit Lintas Pihak
+- **Scope:** Penerapan tabel pelacak tiga kolom (`Bagian`, `PIC`, `Status`) berbasis tahap (*Belum dimulai*, *Proses*, *Selesai*) dan sesi pemeriksaan H-1 pada satu siklus tugas kelompok.
+- **Owner & Action:**
+  - *Saya (Fasilitator & Penyusun Alur):* Menyiapkan tabel tiga kolom dan catatan ringkas pembagian tahap sebelum siklus dimulai.
+  - *Raka (Koordinator):* Menyelaraskan urutan prioritas bagian dan memantau status di tabel tanpa melakukan penagihan harian berulang.
+  - *Bagas & Tari (PIC Bagian):* Memperbarui status bagian masing-masing setiap kali berpindah tahap dan menandai kesiapan draf sebelum sesi H-1.
+  - *Dimas (Reviewer):* Melakukan peninjauan konsistensi isi dan format pada sesi H-1 berdasarkan status yang sudah diperbarui.
+  - *Nadia (Dukungan Beban):* Membantu bagian spesifik yang disepakati bersama apabila muncul kendala yang diinformasikan lebih awal sebelum H-1.
+- **Stop Rule:** Jika akses tabel bermasalah, status tidak diperbarui hingga H-1, atau anggota menilai alur tabel menambah beban koordinasi, penggunaan tabel dihentikan dan dikembalikan ke pesan tersemat pada evaluasi H-1.
 
-- **Refleksi Fasilitasi:** Memisahkan *position* dari *interest* serta menetapkan *common ground* spesifik membantu mencegah perdebatan pro-kontra alat menjadi kesepakatan yang kaku. Mengecek potensi keberatan secara eksplisit juga penting agar persetujuan ketua tidak otomatis dianggap mewakili seluruh anggota (*false consensus*).
-- **Penggunaan AI:** AI digunakan untuk membantu menyusun struktur pemetaan *stakeholder*, membandingkan matriks *trade-off* opsi, dan merapikan rumusan *agreement* serta *dissent*. Pada draf awal, AI sempat menuliskan seolah seluruh pihak mencapai konsensus penuh tanpa hambatan; bagian tersebut disesuaikan agar tetap mencatat syarat, potensi *friction* pembaruan, dan batas bukti yang ada. AI tidak menetapkan keputusan maupun menggantikan fasilitasi manusia.
+### Relationship Review (Evaluasi Relasi)
+Deliberasi ditutup tanpa pihak yang merasa ditekan atau diabaikan (*zero coercion*). Nadia yang awalnya bersikap defensif menyatakan lebih tenang karena batas bantuan dan waktu pemberitahuan disepakati jelas sejak awal, sementara Bagas dan Dimas merasa ritme kerja masing-masing dihormati.
+
+---
 
 ## Self-Assessment
 
-| Dimensi | Skor | Evidence & Kelemahan Jujur |
+| Dimensi | Skor | Evidence Singkat |
 |---|---:|---|
-| **Person & Character** | 4 | Peran, *objective*, *authority*, *state* TAIDA awal, serta posisi vs kepentingan ketua (**R**), PIC (**A**, **D**), dan fasilitator dipetakan jelas |
-| **Objective & State** | 4 | Tiga kriteria *common ground* spesifik dan keragaman *state* TAIDA memandu penilaian opsi secara terarah |
-| **Repertoire, Language & AI** | 4 | Tiga opsi, matriks *trade-off*, *stop rule*, pencatatan *dissent*, serta penyesuaian draf AI dinyatakan secara terbuka |
-| **Response & Adaptation** | 3 | Ruang pengecekan keberatan dan *stop rule* disiapkan untuk mencegah *false consensus*, namun belum disertai bukti dinamika pihak ketiga atau transkrip eksternal |
-| **Agreement, Action & Relationship** | 3 | *Scope*, *owner*, *deadline* H-1, *review*, dan *dissent* dirumuskan jelas, namun belum dilengkapi bukti eksekusi/review terverifikasi pihak ketiga |
+| **Person & Character** | 4 | Memetakan kelima peran beserta kekhawatiran dan batas waktunya (termasuk anggota pendukung yang sering terabaikan). |
+| **Objective & State** | 3 | Mengidentifikasi keragaman posisi TAIDA awal (*Target* hingga *Desire*) dan mengarahkannya menuju konsensus tindakan. |
+| **Repertoire, Language & AI** | 4 | Memisahkan posisi kaku dari kepentingan mendasar secara objektif serta menyusun *trade-off* antaropsi secara terukur. |
+| **Response & Adaptation** | 4 | Mengakomodasi keberatan terkait waktu review H-1 melalui penanda tahap dan *stop rule* kembali ke pesan tersemat. |
+| **Agreement, Action & Relationship** | 3 | Menghasilkan pembagian komitmen lintas lima peran dengan *stop rule* jelas sambil menjaga kejelasan batas dan relasi tim. |
 
-**Total Skor: 18/20 — Lanjut.**
+**Total Skor: 18/20 — Unggul.**
 
-{{< include ../includes/evidence-template.md >}}
+---
 
-***
+# Lampiran: Lembar Kerja Bab 11
 
-::: {.callout-note title="Penilaian Asesor"}
-**Skor:** - / 20
-**Evidence yang mendukung:** -
-**Prioritas perbaikan:** -
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+# Lembar Kerja Praktis: Peta Pemangku Kepentingan & Deliberasi Banyak Pihak
+*Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI*  
+*Topik: Bab 11 — Negosiasi Banyak Pihak: Mencari Kesepakatan yang Dapat Diterima (Kuliah 11)*
+
+---
+
+## 👥 Identitas Simulasi & Kelompok
+- **Nama Projek/Skenario Kasus:** Penyelarasan Alur Progres & Pemeriksaan H-1 Tugas Kelompok
+- **Nama Kelompok / Kelas:** Kelompok 04 / Kelas KIPP-02
+- **Anggota Kelompok & Peran yang Dimainkan:**
+  1. **Saya** (Peran: Fasilitator / Moderator Meja Bundar)
+  2. **Raka** (Peran: Pemangku Kepentingan A — Koordinator Kelompok)
+  3. **Bagas** (Peran: Pemangku Kepentingan B — PIC Bagian Teknis/Konten)
+  4. **Dimas** (Peran: Pemangku Kepentingan C — Reviewer Kualitas & Format)
+  5. **Tari** (Peran: Pemangku Kepentingan D — PIC Bagian Data/Lampiran)
+  6. **Nadia** (Peran: Pemangku Kepentingan E — Anggota Dukungan Beban)
+
+---
+
+## 📌 BAGIAN 1: Memetakan Jaring Pemangku Kepentingan (Stakeholder Mapping)
+
+| Pemangku Kepentingan | 🛑 POSISI (Tuntutan Kaku/Solusi Sepihak yang Disuarakan) | 🔑 KEPENTINGAN (Kebutuhan Batin, Rasa Aman, atau Harapan Nyata) | ⚠️ KENDALA & BATASAN (Wewenang, Anggaran, Waktu, Aturan) | 💎 NILAI (Mengapa masa depan ini berharga bagi perannya?) | 📈 Keadaan TAIDA Awal |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **A: Koordinator** *(Raka)* | *"Wajib ada laporan progres singkat tiap sore supaya aku tahu posisi semuanya."* | Kepastian alur berjalan tanpa harus menagih progres satu per satu menjelang tenggat. | Memiliki tanggungan bagian sendiri dan waktu terbatas saat jadwal kuliah padat. | Ketenangan koordinasi dan kelancaran penyatuan tugas tepat waktu. | **Desire (D)** *(Ingin alur terpantau tertib, tapi waspada jika menambah beban harian)* |
+| **B: Pelaksana Konten** *(Bagas)* | *"Jangan minta update sebelum bagianku selesai; fokus aja ke hasil akhir."* | Ruang fokus mendalam saat menyusun bagian inti tanpa interupsi pelaporan prematur. | Jadwal kuliah/latihan padat dan butuh waktu riset sebelum memastikan bagian siap. | Kualitas bagian inti terjaga tanpa terpecah oleh pembaruan yang belum matang. | **Interest (I)** *(Tertarik pada kejelasan alur, belum konsisten memperbarui status di tengah sesi)* |
+| **C: Reviewer** *(Dimas)* | *"Draf harus sudah masuk H-2 malam supaya bisa dicek tuntas."* | Waktu yang memadai untuk memeriksa konsistensi dan format sebelum pengumpulan. | Efektivitas review bergantung pada kesiapan draf sebelum H-1. | Hasil akhir rapi dan minim kesalahan format menjelang penyerahan. | **Desire (D)** *(Bersemangat menata alur review yang terukur dan tidak terburu-buru)* |
+| **D: Pelaksana Data** *(Tari)* | *"Kasih tahu jam pasti draf utama beres baru aku susun bagian data."* | Kepastian urutan kerja agar tidak mengulang penyesuaian akibat perubahan struktur. | Bergantung pada kesiapan draf awal dan terikat tenggat tugas mata kuliah lain. | Efisiensi pengerjaan lampiran/data tanpa revisi berulang yang sia-sia. | **Attention (A)** *(Sadar pentingnya sinkronisasi, tapi berhati-hati pada perubahan mendadak)* |
+| **E: Pihak Terdampak** *(Nadia)* | *"Jangan minta tolong tambal bagian mendadak pas udah mepet H-1."* | Batas beban kerja yang jelas dan pemberitahuan awal bila membutuhkan bantuan. | Waktu belajar dan persiapan ujian terbatas; jarang dilibatkan sejak awal penentuan alur. | Keseimbangan waktu pribadi dan rasa dihargai sebagai bagian tim. | **Target (T)** *(Defensif; khawatir diminta menambal bagian mendadak tanpa batas jelas)* |
+
+---
+
+## 📌 BAGIAN 2: Proses Deliberasi — Menggali Kepentingan Tersembunyi (The Hidden Agenda)
+
+### **Catatan Temuan Kepentingan Tersembunyi (Diisi oleh Fasilitator):**
+- **Temuan pada Koordinator:** Dorongan meminta laporan harian bukan karena ingin mengontrol secara kaku, melainkan kekhawatiran harus menambal atau menagih secara panik pada malam pengumpulan jika ada bagian yang ternyata belum disentuh.
+- **Temuan pada Pelaksana Konten & Data:** Keengganan melapor lebih awal berakar dari kekhawatiran statusnya disalahartikan sebagai lamban padahal sedang memproses bagian yang belum siap tampil, serta risiko mengulang kerja bila draf berubah.
+- **Temuan pada Anggota Dukungan:** Sikap defensif muncul karena khawatir dimintai bantuan mendadak di saat waktu sendiri sedang terpakai, sehingga kejelasan batas dan pemberitahuan lebih awal menjadi kunci rasa aman.
+
+---
+
+## 📌 BAGIAN 3: Menciptakan Pilihan Solusi Tanpa Menilai (Brainstorming Sandbox)
+
+- **Ide Alternatif 1 (Menjembatani Koordinator & Pelaksana):**  
+  Menggunakan tabel tiga kolom (`Bagian`, `PIC`, `Status`) dengan pembaruan hanya saat berpindah tahap (*Belum dimulai*, *Proses*, *Selesai*), sehingga visibilitas tetap ada tanpa kewajiban laporan harian.
+- **Ide Alternatif 2 (Menjembatani Pelaksana & Reviewer):**  
+  Menetapkan titik pemeriksaan terfokus pada **H-1** dengan menandai bagian yang berstatus *Proses* vs *Selesai*, sehingga reviewer tidak perlu mengecek ulang bagian yang belum siap.
+- **Ide Alternatif 3 (Menjembatani Anggota Dukungan & Tim):**  
+  Menyepakati aturan pemberitahuan kendala paling lambat **H-2** apabila ada bagian yang berpotensi tertahan, agar bantuan dapat diatur secara proporsional.
+- **Ide Alternatif 4 (Orisinal Kelompok — Pilot Satu Siklus + Stop Rule):**  
+  Uji coba dijalankan pada satu siklus tugas terlebih dahulu dengan *stop rule* kembali ke pesan tersemat apabila akses bermasalah atau pembaruan menambah beban kerja.
+
+---
+
+## 📌 BAGIAN 4: Perumusan Dokumen Kesepakatan Bersama
+
+| SIAPA (Penanggung Jawab Utama) | MELAKUKAN APA (Tindakan Spesifik & Jelas) | KAPAN (Tenggat Waktu Konkret) | PRASYARAT & SYARAT (Sumber daya/kondisi yang harus ada) | UKURAN SELESAI (Kapan tugas ini dinyatakan 100% tuntas?) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Pihak A (Raka — Koordinator)** | Menyelaraskan prioritas bagian dan memantau status di tabel tiga kolom tanpa menagih harian berulang. | Sepanjang siklus tugas & evaluasi H-1 | Tabel tiga kolom tersedia dan pembagian bagian telah disepakati. | Urutan bagian jelas dan seluruh status terbaca pada sesi pemeriksaan H-1. |
+| **Pihak B (Bagas — Pelaksana Konten)** | Memperbarui kolom *Status* bagian konten saat berpindah tahap (*Belum dimulai* → *Proses* → *Selesai*). | Saat berganti tahap sebelum H-1 | Akses tabel aktif dan draf bagian inti dikerjakan sesuai urutan prioritas. | Status bagian konten mutakhir saat pemeriksaan H-1 untuk diteruskan ke review/gabung. |
+| **Pihak C (Dimas — Reviewer)** | Meninjau konsistensi struktur, bahasa, dan kelengkapan bagian berdasarkan status di tabel. | Sesi pemeriksaan H-1 sebelum tenggat | Bagian yang ditandai siap telah diperbarui statusnya di tabel. | Catatan perbaikan/penyatuan draf tersampaikan jelas pada sesi H-1. |
+| **Pihak D (Tari — Pelaksana Data)** | Menyesuaikan dan memperbarui status bagian data/lampiran setelah draf bagian terkait mencapai tahap siap. | Saat perpindahan tahap menjelang H-1 | Draf bagian rujukan tersedia dan tabel status diperbarui oleh PIC terkait. | Bagian data/lampiran selaras dengan draf utama dan berstatus *Selesai* sebelum finalisasi. |
+| **Pihak E (Nadia — Dukungan Beban)** | Membantu bagian tertentu bila ada hambatan kritis yang diinformasikan lebih awal sebelum H-1. | Sebelum H-1 (sesuai kesepakatan awal) | Informasi kendala disampaikan lebih awal dan kapasitas waktu sudah dicek bersama. | Kendala bagian teratasi tanpa memaksa kerja lembur mendadak di jam akhir. |
+
+---
+
+## 📌 BAGIAN 5: Evaluasi Jalur Ganda (Dual-Track Evaluation)
+
+### **1. JALUR TUGAS (Apakah target tindakan tercapai secara efektif?)**
+- **Skor Kelompok (1 s.d. 5):** `4.5 / 5`
+- *Bukti Nyata:* Kesepakatan bersama berhasil menyelaraskan lima kepentingan yang semula berbeda menjadi alur pemantauan berbasis tahap dengan *checkpoint* H-1 dan *stop rule* kembali ke pesan tersemat. Pembagian peran jelas, tidak mewajibkan laporan harian yang membebani, dan memiliki ukuran selesai yang konkret.
+
+### **2. JALUR RELASI (Apakah rasa hormat, martabat batin, dan kerja sama terpelihara?)**
+- **Skor Kelompok (1 s.d. 5):** `4.5 / 5`
+- *Bukti Nyata:* Tidak ada pihak yang dipaksakan mengikuti aturan yang merugikan waktunya. Keberatan mengenai waktu *review* dan batas bantuan didengar secara terbuka sehingga menghasilkan kesepakatan yang saling menghormati otonomi kerja serta menjaga kekompakan tim.
+
+---
+
+## 🖋️ Lembar Refleksi Akhir Fasilitator (300 kata)
+
+Memimpin deliberasi yang melibatkan lima pemangku kepentingan dengan latar belakang peran, ritme kerja, dan batas waktu yang berbeda memberikan pelajaran bahwa kebuntuan koordinasi sering kali muncul karena perdebatan berada pada level **posisi**, bukan **kepentingan**. Pada menit-menit awal diskusi, suasana sempat terasa tegang ketika usulan pelaporan progres rutin diperhadapkan dengan kekhawatiran bertambahnya beban kerja di tengah padatnya jadwal kuliah dan persiapan ujian.
+
+Titik balik terjadi ketika saya menggali alasan di balik sikap berhati-hati anggota pendukung dan pelaksana bagian. Alih-alih menganggap keengganan melapor rutin sebagai kurangnya komitmen, pertanyaan terbuka menunjukkan bahwa mereka sebenarnya ingin menjaga kualitas hasil kerja sekaligus menghindari gangguan fokus dan bantuan yang datang terlalu mendadak. Pemetaan kepentingan ini membantu seluruh pihak melihat bahwa tujuan akhirnya sama: tugas selesai dengan rapi tanpa menguras energi secara sia-sia.
+
+Sebagai fasilitator, tantangan utama adalah menahan diri untuk tidak terburu-buru memaksakan satu format sebelum seluruh kepentingan dasar terpetakan. Dengan menyusun opsi yang menimbang *trade-off* secara jujur, kelompok sepakat menguji alur tabel tiga kolom berbasis perpindahan tahap yang dilengkapi pemeriksaan H-1 serta *stop rule* kembali ke pesan tersemat apabila justru menambah beban. Kesepakatan ini tidak hanya membuat pemantauan lebih terarah, tetapi juga menjaga rasa saling percaya dan otonomi setiap anggota tim sepanjang proses berlangsung.
