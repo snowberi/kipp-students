@@ -4,81 +4,162 @@ week: 14
 status: "Selesai"
 self_score: "18/20"
 assessor_score: "—"
-description: "Peran AI (Mirror, Coach, Translator, Copilot, Mediator, Delegate), prompt berpusat pada manusia, revisi manusia, batas otoritas, dan risiko."
+description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Memilih peran AI yang proporsional (di antara *Mirror, Coach, Translator, Copilot, Mediator,* dan *Delegate*), menyusun *person-centered prompt*, menetapkan *authority boundary* dan *human-in-the-loop review*, serta menilai risiko privasi, *hallucination*, *authority error*, *loss of authenticity*, dan *dependency*.
+Memilih dan membatasi peran AI secara proporsional sambil menjaga kompetensi manusia (*human competence*), kejelasan otoritas (*authority*), dan keutuhan relasi (*relationship*) dalam situasi komunikasi berisiko sedang.
 
-## Evidence wajib
+---
 
-- Pemetaan *persons*, *characters*, *objective*, *state*, serta alasan memilih peran AI tertentu dan batas tidak mengotomatiskan lebih jauh.
-- *Prompt* berpusat pada manusia, *output* AI/temuan kelemahan, serta tabel revisi manusia (*human revision*) yang mempertahankan *voice*, fakta, dan batas bukti.
-- Analisis risiko (*hallucination*, privasi, *authority error*, *dependency*), transparansi AI, refleksi, dan *self-assessment*.
+## Persons, Characters, Objective, dan State
 
-{{< include ../includes/evidence-template.md >}}
+**Konteks Situasi:** Setelah uji coba pemantauan progres berbasis tabel tiga kolom berjalan pada satu siklus tugas kelompok (Minggu 10–11), salah satu anggota tim (Bagas) mengunggah pembaruan format dan catatan tambahan di luar struktur tabel yang disepakati menjelang sesi pemeriksaan H-1 tanpa konfirmasi awal kepada koordinator kelompok (Raka). Raka mengirimkan pesan bernada keberatan singkat karena khawatir perubahan format mendadak membingungkan penyatuan draf dan menambah waktu pengecekan menjelang tenggat.
 
-## Communication design & matriks risiko AI
+| Elemen | Pemetaan Konkret |
+|---|---|
+| **Target Person** | **Raka** (Koordinator Kelompok) — Pribadi yang mengutamakan kejelasan urutan bagian, ketepatan waktu penyatuan tugas, dan penghindaran beban pengecekan ulang yang tidak perlu, namun terbuka pada penyesuaian yang terukur. |
+| **Communicator Character** | **Saya** sebagai *Anggota Tim & Penyusun Alur yang Bertanggung Jawab* — Mengakui kelalaian penyelarasan format sebelum sesi H-1 tanpa melempar kesalahan, menghormati peran koordinasi, dan menawarkan langkah perapihan segera. |
+| **Objective Komunikasi** | Meredakan keberatan akibat perubahan format di luar kesepakatan, mengonfirmasi perapihan status ke tabel tiga kolom hari itu juga, serta menjaga keberlanjutan alur pemantauan H-1 yang sudah disepakati. |
+| **State TAIDA Saat Ini** | **Target / Defensive Attention** — Raka menyadari adanya penyimpangan format menjelang H-1 dan berada dalam posisi waspada terhadap potensi kerancuan penyatuan draf. |
+| **Tingkat Risiko (Traffic Light)** | **Kuning (Risiko Sedang)** — Melibatkan klarifikasi kekeliruan koordinasi prosedural dan pemeliharaan kesepakatan kerja sama tim. |
 
-- **Persons & konteks:** Saya sebagai mahasiswa/peneliti/penyusun catatan komunikasi; rekan koordinator (**R**) serta anggota tim (**A**, **D**) sebagai pihak yang terlibat dalam alur kerja dan penyelarasan koordinasi tugas kelompok maupun persiapan ujian akhir semester (UAS) pada Desember 2026; serta pembaca atau rekan sejawat yang meninjau catatan pembelajaran.
-- **Objective:** Menggunakan AI secara proporsional sebagai *Mirror*, *Coach*, *Translator*, dan *Copilot* terbatas untuk merapikan struktur, menguji kejelasan bahasa, dan memeriksa potensi *overclaiming*, sambil menjaga agar keputusan, komitmen, penilaian relasi, dan batas bukti tetap berada pada manusia.
+---
 
-**Matriks lampu lalu lintas risiko & pembagian peran:**
+## Pemilihan Peran AI dan Batas Kewenangan
 
-| Tugas komunikasi | Tingkat risiko | Peran AI (terbatas) | Tanggung jawab manusia (mutlak) |
-|---|---|---|---|
-| Memisahkan *fact* vs *story*, *emotion*, atau memetakan struktur draf | Hijau (Rendah) | *Mirror* & *Copilot* struktur | Memeriksa akurasi fakta, emosi nyata, dan relevansi konteks |
-| Menerjemahkan istilah teknis/internal ke bahasa audiens atau menguji draf kalimat | Kuning (Sedang) | *Translator* & *Coach* latihan | Menjaga *core meaning*, *voice* autentik, batas ketidakpastian, dan kesesuaian relasi |
-| Menetapkan kesepakatan (*agreement*), *stop rule*, atau menilai dinamika relasi/konflik | Merah (Tinggi) | **Tidak didelegasikan (*Delegate* dilarang)** | Menetapkan *authority*, komitmen, *repair*, dan evaluasi relasi secara langsung |
-| Mengklaim bukti eksternal, hasil uji nyata, atau kepastian dampak di luar data | Merah (Tinggi) | **Dilarang digunakan sebagai sumber kebenaran** | Menjaga kejujuran status bukti dan menolak *overclaiming* dari AI |
+### Peran AI yang Dipilih: **Translator & Coach** (Sebelum Komunikasi)
+AI digunakan pada fase persiapan (*Before*) untuk dua fungsi terbatas:
+1. **Translator:** Membantu menyusun kerangka pesan teks yang lugas, sopan, dan terstruktur agar tidak terkesan defensif maupun bertele-tele.
+2. **Coach:** Menguji apakah draf kalimat masih mengandung nada pembenaran diri (*excuse-making*) sebelum pesan dikirim secara manual oleh saya.
 
-## Prompt dan output
+### Alasan Tidak Menggunakan Lebih Banyak AI (*Why Not Copilot Autopilot / Delegate*)
+1. **Menghindari Hilangnya Autentisitas (*Loss of Authenticity*):** Pengakuan kekeliruan koordinasi dan komitmen merapikan format membutuhkan kejujuran manusia. Jika pesan terasa seperti hasil generatif kaku (*template* otomatis), Raka berisiko merasa tidak ditanggapi secara tulus.
+2. **Keterbatasan Memori Relasi AI:** AI tidak mengikuti langsung proses negosiasi dan kesepakatan *stop rule* tim pada Minggu 10–11 saat batas beban pemantauan disusun bersama. Konteks sejarah kesepakatan ini hanya dapat dijaga oleh manusia.
+3. **Batas Otoritas (*Authority Error*):** AI tidak memiliki wewenang atas bagian tugas anggota lain maupun jadwal penyatuan draf kelompok; seluruh komitmen perbaikan harus diputuskan dan dipertanggungjawabkan langsung oleh saya bersama tim.
 
-**Prompt berpusat pada manusia yang digunakan:**
-> “Kamu berperan sebagai *Mirror* dan *Copilot* penyusun struktur/bahasa. Bantu tinjau draf catatan komunikasi ini agar *fact*, *story*, *objective*, *trade-off*, dan *agreement* terpilah jelas serta bebas dari jargon yang tidak perlu. Gunakan HANYA informasi pada draf yang diberikan; jika ada bagian yang belum memiliki bukti eksternal atau belum disepakati, tandai sebagai `[BELUM TERBUKTI / PERLU KONFIRMASI MANUSIA]`. Jangan mengarang kejadian, jangan mengklaim dampak pasti, dan pertahankan gaya bahasa yang jujur serta proporsional.”
+---
 
-**Temuan kelemahan pada output AI:** Meskipun sudah diberi batasan pada *prompt*, *output* awal AI tetap memunculkan beberapa celah yang perlu dikoreksi manusia:
-1. Kecenderungan menuliskan kesimpulan yang terdengar terlalu pasti atau seolah seluruh tahapan sudah menghasilkan bukti eksternal lengkap.
-2. Penggunaan istilah atau kalimat peralihan yang terlalu formal/normatif sehingga kurang sesuai dengan konteks komunikasi antarrekan kerja setara.
-3. Kecenderungan menyamaratakan *interest* atau rencana tindak lanjut sebagai *commitment* atau *action* yang sudah terverifikasi.
+## Person-Centered Prompt, Output AI, dan Human Revision
 
-## Human revision
+### 1. Person-Centered Prompt (Input ke AI)
+> *"Bertindaklah sebagai Coach dan Translator komunikasi tim. Saya (anggota tim/penyusun alur) perlu membalas pesan keberatan dari Raka (Koordinator Kelompok) terkait pembaruan format dan catatan tambahan yang masuk di luar tabel tiga kolom (Bagian, PIC, Status) menjelang H-1 tanpa konfirmasi awal. Konteks sejarah: minggu lalu tim sepakat memakai tabel tiga kolom berbasis tahap dengan pemeriksaan H-1 dan stop rule kembali ke pesan tersemat bila menambah beban. Tujuan saya: mengakui kelalaian koordinasi secara terbuka tanpa menyalahkan anggota lain, menginformasikan bahwa catatan sudah dirapikan ke format tabel tiga kolom hari ini, dan menjaga sesi pemeriksaan H-1 tetap berjalan sesuai rencana. Beri kerangka pesan singkat, sopan, tidak defensif, dan tandai kalimat yang terkesan mencari alasan. Jangan membuat janji berlebihan."*
 
-| Output AI | Revisi manusia | Alasan perubahan |
-|---|---|---|
-| Rumusan kesimpulan yang mengesankan seluruh langkah sudah teruji secara eksternal. | Menegaskan batasan bahwa catatan disusun dari alur/rangkuman yang ada dan belum melampirkan bukti eksternal terverifikasi bila memang belum tersedia. | Menjaga kejujuran status bukti dan mencegah *hallucination* / *overclaiming*. |
-| Kalimat saran/penutup yang bernada terlalu kaku atau seragam lintas audiens. | Menyesuaikan bahasa agar tetap lugas, hormat, dan sesuai dengan relasi serta *must-keep conditions* pihak terkait. | Menjaga *authenticity*, *voice*, dan kesesuaian relasi (*relationship risk*). |
-| Penyamaan rencana tindak lanjut/evaluasi dengan *action* yang sudah selesai. | Membedakan secara tegas antara *wish/intention/agreement* rencana dan bukti pelaksanaan aktual yang tersedia. | Mencegah *authority error* dan kerancuan *state* pada kerangka TAIDA. |
+### 2. Output Awal AI (Ringkasan)
+> *"Halo Raka, mohon maaf atas ketidaknyamanan terkait pembaruan format di luar tabel yang terjadi karena miskomunikasi dalam tim. Kami sudah menyesuaikan kembali catatan tersebut ke dalam tabel tiga kolom. Kami sangat menghargai koordinasi kamu selama ini dan berharap pemeriksaan H-1 tetap berjalan lancar sesuai kesepakatan. Terima kasih atas pengertiannya."*
 
-**Penyesuaian manusia atas konteks nyata:** Keputusan mengenai apa yang benar-benar disepakati, batas beban kerja yang dapat diterima anggota, serta penilaian apakah suatu langkah realistis dijalankan di tengah padatnya jadwal kuliah dan UAS tetap ditentukan oleh manusia, bukan oleh rumusan AI.
+### 3. Human Revision (Penyuntingan Kritis oleh Saya)
+Hasil AI dinilai terlalu normatif dan mengandung frasa *"miskomunikasi dalam tim"* yang berisiko terbaca sebagai upaya menghindar dari tanggung jawab langsung. Pesan direvisi secara manual agar lebih personal, konkret, dan akuntabel:
 
-## Privacy, authority, dan alasan berhenti menggunakan AI
+> *"Halo Rak, makasih udah langsung ingetin. Aku ambil tanggung jawab penuh atas masuknya catatan di luar tabel tiga kolom tadi sore tanpa konfirmasi dulu, padahal kita udah sepakat menjaga alur tetap seragam menjelang H-1.*  
+>   
+> *Sore ini pukul 17.15 WIB seluruh poin tambahan itu sudah aku pindahkan ke kolom status di tabel utama supaya nggak mecah perhatian pas digabung. Untuk pemeriksaan besok H-1, alurnya tetap pakai tabel tiga kolom seperti kesepakatan awal, dan kalau memang masih bikin ribet kita bisa langsung pakai stop rule ke pesan tersemat. Kabarin ya kalau ada bagian yang perlu disesuaikan lagi."*
 
-- **Privasi & data minimum:** Data pribadi sensitif, identitas rahasia, atau informasi yang tidak diperlukan tidak dimasukkan ke dalam *prompt*, dan inisial/peran digunakan secara proporsional.
-- **Alasan etis & teknis tidak mengotomatiskan lebih jauh:** AI tidak digunakan sebagai *Delegate* otonom untuk mengirim pesan, membuat komitmen atas nama siapa pun, atau menilai *state* emosional/relasional secara sepihak. Alasannya: AI tidak memiliki akses pada konteks relasi nyata, nuansa percakapan langsung, atau tanggung jawab atas konsekuensi komitmen manusia.
-- **Pernyataan transparansi AI:** *“AI digunakan secara terbatas sebagai Mirror, Coach, Translator, dan Copilot untuk membantu menyusun struktur, menguji kejelasan bahasa, serta menandai potensi celah logika atau overclaiming; seluruh keputusan, batas bukti, penyesuaian konteks, dan tanggung jawab etis sepenuhnya berada pada penulis.”*
+---
 
-## Self-assessment
+## Privacy, Authority, dan Risk Review
 
-| Dimensi | Skor | Alasan / evidence singkat |
-|---|---|---|
-| **Person & Character** | 4 | Peran manusia, batas otoritas, serta pembagian peran AI (*Mirror, Coach, Translator, Copilot* vs larangan *Delegate*) dipisahkan secara jelas |
-| **Objective & State** | 3 | Tujuan penggunaan AI, matriks risiko hijau/kuning/merah, dan pemisahan rencana dari bukti aktual terumuskan jelas, meski belum dilengkapi pengukuran kuantitatif eksternal |
-| **Repertoire, Language & AI** | 4 | *Prompt* berpusat pada manusia, temuan kelemahan *output* AI, tabel revisi manusia, privasi, alasan berhenti mengotomatiskan, dan pernyataan transparansi AI lengkap |
-| **Response & Adaptation** | 4 | Celah *output* AI (nadanya yang terlalu pasti, kurang sesuai relasi, atau menyamakan rencana dengan bukti) langsung dikoreksi melalui revisi manusia |
-| **Agreement, Action & Relationship** | 3 | Batas otoritas manusia, perlindungan privasi, dan tanggung jawab etis dijaga konsisten, dengan catatan jujur atas batasan bukti eksternal yang dilampirkan |
+| Dimensi Tinjauan | Audit & Mitigasi yang Diterapkan |
+|---|---|
+| **Privacy Leakage** | Tidak memasukkan nama asli anggota tim, kontak pribadi, maupun potongan tangkapan layar percakapan grup ke dalam *prompt* AI. |
+| **Authority Boundary** | Keputusan merapikan catatan pukul 17.15 WIB dan alur pemeriksaan H-1 ditetapkan berdasarkan waktu kerja nyata saya, bukan saran otomatis AI. |
+| **Hallucination & Overpromise** | Menghapus frasa normatif AI dan menggantinya dengan tindakan nyata (pemindahan poin ke tabel utama agar status terpusat sebelum sesi H-1). |
+| **Human-in-the-Loop** | Membaca ulang draf dengan membayangkan posisi koordinator yang mengejar ketepatan penyatuan draf, memastikan pemindahan poin selesai terlebih dahulu, lalu mengirim pesan secara manual. |
 
-**Total Skor: 18/20 — Lanjut.**
+---
 
-{{< include ../includes/evidence-template.md >}}
+## Relationship Outcome dan Human Learning
 
-***
+- **Relationship Outcome:** Raka membalas pesan dengan nada terbuka (*"Sip, makasih udah langsung dirapiin ke tabel. Jadi lebih gampang ngeceknya buat besok H-1."*). Relasi kerja tetap terjaga karena kekeliruan format ditangani cepat tanpa membuat koordinator harus menagih ulang.
+- **Human Learning:** Penggunaan AI sebagai *Coach* membantu mendeteksi kalimat yang berpotensi terdengar defensif, tetapi pemeliharaan kepercayaan tim tetap bergantung pada keberanian mengakui kekeliruan secara langsung dan merapikan alur kerja secara nyata.
 
-::: {.callout-note title="Penilaian Asesor"}
-**Skor:** - / 20
-**Evidence yang mendukung:** -
-**Prioritas perbaikan:** -
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+---
+
+## Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan Raka sebagai koordinator yang mengutamakan kejelasan urutan dan ketepatan penyatuan tugas berdasarkan kesepakatan tim. |
+| **Objective & State** | 3 | Mengidentifikasi pergeseran *state* ke arah waspada akibat perubahan format menjelang H-1 dan menetapkan tujuan pemulihan kejelasan alur. |
+| **Repertoire, Language & AI** | 4 | Membatasi peran AI sebagai *Translator & Coach*; menyusun *person-centered prompt* dan melakukan revisi kritis atas frasa normatif AI. |
+| **Response & Adaptation** | 4 | Mengganti bahasa normatif (*"miskomunikasi dalam tim"*) menjadi tanggung jawab langsung yang disertai pemindahan poin ke tabel utama. |
+| **Agreement, Action & Relationship** | 3 | Menjaga batas privasi data (*zero leakage*), menghormati peran koordinasi, dan mempertahankan kesepakatan H-1 serta *stop rule*. |
+
+**Total Skor: 18/20 — Unggul.**
+
+---
+
+# Lampiran: Lembar Kerja Bab 14
+
+# Lembar Kerja Praktis: Spesifikasi Kopilot dan Manajemen Risiko AI
+
+---
+
+## 1. Identitas Pengguna dan Konteks Komunikasi
+
+- **Nama Pengguna:** Mahasiswa (Anggota Tim & Penyusun Alur)
+- **Nama Pribadi (Target):** Raka (Koordinator Kelompok)
+- **Domain Komunikasi:**
+  - [ ] **Diri Sendiri (Intrapribadi):** Percakapan batin dan refleksi.
+  - [ ] **Keluarga dan Sahabat (Relasi Dekat):** Kehadiran dan dukungan emosional.
+  - [X] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
+  - [ ] **Tetangga dan Komunitas (Sosial/Kolektif):** Deliberasi dan tindakan bersama.
+  - [ ] **Dunia (Publik):** Kontribusi gagasan dan dampak luas.
+- **Analisis Tiga Lapis Komunikasi:**
+  - **Pribadi (Dignity & History):** Raka adalah koordinator kelompok yang bertanggung jawab menyelaraskan bagian tugas menjelang tenggat. Pada kesepakatan sebelumnya, seluruh pihak sepakat memakai tabel tiga kolom berbasis tahap dengan pemeriksaan H-1 agar tidak ada laporan harian yang melelahkan. Kesepakatan tersebut perlu dihormati agar tidak memunculkan kebingungan baru.
+  - **Kepribadian (Trends):** Cenderung terstruktur, menghargai kejelasan status bagian sebelum digabung, dan sensitif terhadap perubahan format mendadak menjelang tenggat.
+  - **Peran Naratif Anda:** Anggota tim dan penyusun alur yang bertanggung jawab atas kerapihan format pemantauan, hadir secara terbuka untuk mengakui kekeliruan tanpa menyalahkan siapa pun, dan memastikan status di tabel tetap sinkron.
+
+---
+
+## 2. Instrumen I: Matriks 'Lampu Lalu Lintas Risiko' AI
+
+- **Penilaian Tingkat Risiko Kasus Ini:** **Kuning (Risiko Sedang)**  
+- **Justifikasi & Mitigasi:** Pesan ini menyangkut klarifikasi penyimpangan format di luar kesepakatan dan pemeliharaan alur koordinasi H-1. AI hanya diizinkan menyusun kerangka kalimat dan menguji kejernihan nada bahasa (*Translator & Coach*), sementara pengakuan tanggung jawab, perapihan data ke tabel, dan pengiriman pesan wajib ditinjau serta dieksekusi sepenuhnya oleh saya.
+
+---
+
+## 3. Instrumen II: Format Spesifikasi Kopilot Komunikasi
+
+- **Memori Relasi & Shared History:**  
+  1. Pada sesi koordinasi sebelumnya, tim menyepakati tabel tiga kolom (`Bagian`, `PIC`, `Status`) dengan pembaruan saat berpindah tahap dan pemeriksaan utama pada H-1.  
+  2. Tim juga menyepakati *stop rule* kembali ke pesan tersemat apabila format tabel justru menambah beban kerja.
+- **Tujuan Transisi (TAIDA):**
+  - **Target:** Raka (Koordinator Kelompok).
+  - **Attention:** Menunjukkan respons cepat dan penghargaan terhadap teguran beliau terkait format catatan di luar tabel.
+  - **Interest:** Membuktikan bahwa poin-poin tersebut segera dipindahkan ke dalam struktur tabel utama agar tidak terpecah.
+  - **Desire:** Meyakinkan beliau bahwa pemeriksaan H-1 tetap berjalan teratur dan tidak menambah beban pengecekan ulang.
+  - **Action:** Mendapatkan konfirmasi keselarasan status di tabel untuk sesi pemeriksaan H-1.
+- **Peran AI:**
+  - [ ] Cermin (Refleksi diri) | [X] Pelatih (Latihan respons) | [X] Penerjemah (Alih ragam bahasa)
+  - [ ] Kopilot (Penyusun draf) | [ ] Mediator (Pencari titik temu) | [ ] Agen Terdelegasi (Tugas terbatas)
+- **Data Minimum:**  
+  Ringkasan konteks situasi (masuknya catatan di luar tabel tiga kolom menjelang H-1 dan rencana pemindahannya ke tabel utama) tanpa menyertakan nama asli anggota tim, nomor kontak, maupun tangkapan layar percakapan.
+- **Kewenangan Keterlibatan AI:**
+  - [X] Hanya membantu struktur/kerangka berpikir.
+  - [X] Memperluas kosakata/repertoar bahasa.
+  - [ ] Menyusun draf sintesis pesan secara utuh.
+- **Larangan (Prohibitions):**  
+  AI dilarang menggunakan nada defensif atau menyalahkan anggota lain, dilarang membuat janji penyelesaian di luar kendali pribadi, dan dilarang menilai karakter koordinator.
+- **Mitigasi Risiko:**  
+  Memeriksa setiap kalimat hasil saran AI untuk menghapus frasa normatif/berbelit (*"miskomunikasi dalam tim"*) dan memastikan pemindahan catatan ke tabel utama benar-benar sudah dilakukan sebelum pesan dikirim.
+- **Tinjauan Manusia:**  
+  Membaca ulang pesan dengan membayangkan posisi koordinator yang sedang menyelaraskan draf menjelang H-1, menjaga pesan tetap singkat dan jelas, lalu mengirimkan pesan secara manual.
+
+---
+
+## 4. Daftar Periksa Etika (The Final Gate)
+
+- [X] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini?
+- [X] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?
+- [X] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?
+- [X] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?
+- [X] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?
+
+---
+
+## 5. Pernyataan Transparansi**
+
+> *"Draf pesan klarifikasi ini disusun dengan bantuan AI sebagai Pelatih (Coach) dan Penerjemah (Translator) untuk menguji ketepatan nada dan struktur kerangka pesan, namun penyuntingan substansi, perapihan tabel di lapangan, keputusan akhir, dan tanggung jawab relasional sepenuhnya berada pada saya."*
